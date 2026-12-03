@@ -50,6 +50,17 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] Saving with an empty name is refused with a clear message.
 - [ ] A year of death earlier than the year of birth is refused.
 
+## Visitor and admin (needs the site on its web address)
+
+- [ ] As a visitor (not signed in): no "+ Add a person", "Edit details" or "+ Add" buttons are visible, and the menu shows "Admin sign-in" and no "Load a backup file".
+- [ ] A wrong token in "Admin sign-in" is refused with a clear message.
+- [ ] A correct token signs in. The Add and Edit buttons appear.
+- [ ] Saving a change shows "Saved to the family tree on GitHub" and creates a commit that changes `data/tree.json`.
+- [ ] After about two minutes, a different phone (visitor) shows the change.
+- [ ] Turn off the internet, save a change: a clear error appears, and the next change retries.
+- [ ] "Sign out of admin" hides the edit buttons again.
+- [ ] The token is not present in any repository file.
+
 ## Connection rule
 
 - [ ] "+ Add a person" from the list with no father, mother or spouse chosen is refused with the connection message.
@@ -65,10 +76,10 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 
 ## Data and backup
 
-- [ ] The list shows 110 people (or the current expected number).
+- [ ] The list shows the expected number of people (110 at the start) and loads from `data/tree.json`.
 - [ ] "Download a backup file" works.
 - [ ] "Load a backup file" restores the tree from that file.
-- [ ] Reloading the page keeps the changes made in the browser.
+- [ ] Reloading the page keeps saved changes (they come from `data/tree.json`).
 
 ## Before a release
 

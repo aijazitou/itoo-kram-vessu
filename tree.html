@@ -28,144 +28,42 @@
     </div>
     <div id="sampleNote"></div>
     <div class="listwrap" id="list"></div>
-    <div class="addbar"><button class="btn primary wide" id="addPerson" type="button">+ Add a person</button></div>
+    <div class="addbar admin-only"><button class="btn primary wide" id="addPerson" type="button">+ Add a person</button></div>
   </aside>
 
   <main class="detail-pane" id="detail" aria-live="polite"></main>
 </div>
 
 <dialog id="editor" aria-labelledby="edTitle"></dialog>
+<dialog id="adminDlg" aria-labelledby="adTitle"><form novalidate>
+  <div class="dhead"><h2 id="adTitle">Admin sign-in</h2><button class="dclose" type="button" data-close aria-label="Close">×</button></div>
+  <div class="dbody">
+    <p class="linknote">Paste your GitHub access token. It stays in this browser only and lets this site save changes to the family tree. Never share it with anyone.</p>
+    <div class="fld"><label for="adToken">GitHub access token</label><input id="adToken" type="password" autocomplete="off" spellcheck="false"></div>
+    <p class="err" id="adErr" role="alert"></p>
+  </div>
+  <div class="dfoot"><button class="btn ghost" type="button" data-close>Cancel</button><button class="btn primary" type="submit">Sign in</button></div>
+</form></dialog>
 <dialog id="menu" aria-labelledby="menuTitle">
   <div class="dhead"><h2 id="menuTitle">Menu</h2><button class="dclose" type="button" data-close aria-label="Close menu">×</button></div>
   <div class="menuitems">
     <button class="btn ghost" type="button" id="mExport">Download a backup file</button>
-    <button class="btn ghost" type="button" id="mImport">Load a backup file</button>
+    <button class="btn ghost admin-only" type="button" id="mImport">Load a backup file</button>
+    <button class="btn ghost" type="button" id="mLocal" hidden>Use changes saved in this browser</button>
     <button class="btn ghost" type="button" id="mEmpty" hidden>Start an empty tree</button>
     <button class="btn ghost" type="button" id="mSample" hidden>Restore the original family</button>
     <a class="btn ghost" href="index.html">About this site</a>
-    <p>Everything you add is saved in this browser on this device only. Download a backup to keep a copy or to open the tree on another phone or laptop.</p>
+    <button class="btn ghost" type="button" id="mAdminIn">Admin sign-in</button>
+    <button class="btn ghost" type="button" id="mAdminOut" hidden>Sign out of admin</button>
+    <p class="admin-only">You are signed in as admin. Every change you save is added to the family tree on GitHub and shows for everyone after about a minute.</p>
+    <p class="visitor-only">This is the shared family tree. Only the admin can change it. To suggest a change, send it to the family admin.</p>
   </div>
 </dialog>
 <input type="file" id="importFile" accept="application/json,.json" hidden>
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script>
-/* ================= the family (starting data; changes you make are saved in the browser) ================= */
-function seed(){return [
- {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
- {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department","parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden."},
- {"id":"p3","name":"Hanifa Bhat","g":"f","born":1960,"died":null,"deceased":false,"place":"Damjan","diedPlace":"","job":"Housewife","parents":[],"spouses":["p2"],"bio":""},
- {"id":"p4","name":"Muzaffar Rasool Yetoo","g":"m","born":1980,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
- {"id":"p5","name":"Akhter Yetoo","g":"m","born":1983,"died":1983,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
- {"id":"p6","name":"Imtiyaz Rasool Yetoo","g":"m","born":1984,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
- {"id":"p7","name":"Mudasir Rasool Yetoo","g":"m","born":1988,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
- {"id":"p8","name":"Inunnoor Rasool Yetoo","g":"f","born":1992,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
- {"id":"p9","name":"Umar Rasool Yetoo","g":"m","born":1997,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
- {"id":"p10","name":"Ahad Bhat","g":"m","born":1905,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p95","p96"],"spouses":["p11"],"bio":""},
- {"id":"p11","name":"Mukhti Yetoo","g":"f","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p87","p86"],"spouses":["p10"],"bio":""},
- {"id":"p12","name":"Ghulam Nabi Yetoo","g":"m","born":1934,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":["p31"],"bio":""},
- {"id":"p13","name":"Saja Yetoo","g":"f","born":1932,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":["p39"],"bio":""},
- {"id":"p14","name":"Ghulam Mohammad Yetoo","g":"m","born":1945,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":["p23"],"bio":""},
- {"id":"p15","name":"Ghulam Mohammad Yetoo","g":"m","born":1950,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":["p16"],"bio":""},
- {"id":"p16","name":"Haneefa Banoo","g":"f","born":1954,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p15"],"bio":""},
- {"id":"p17","name":"Javeed Ahmad Yetoo","g":"m","born":1972,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
- {"id":"p18","name":"Jawahira Yetoo","g":"f","born":1973,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
- {"id":"p19","name":"Jabeena Yetoo","g":"f","born":1975,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
- {"id":"p20","name":"Jawad Yetoo","g":"m","born":1978,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
- {"id":"p21","name":"Jahanara Yetoo","g":"f","born":1985,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
- {"id":"p22","name":"Junaid Yetoo","g":"m","born":1994,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
- {"id":"p23","name":"Raja Banoo Yetoo","g":"f","born":1950,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p14"],"bio":""},
- {"id":"p24","name":"Manzoor Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":[],"bio":""},
- {"id":"p25","name":"Naseema Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":["p68"],"bio":""},
- {"id":"p26","name":"Mohammad Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":["p73"],"bio":""},
- {"id":"p27","name":"Saleema Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":["p78"],"bio":""},
- {"id":"p28","name":"Abdul Rashid Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":["p83"],"bio":""},
- {"id":"p29","name":"Abdul Majeed Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":[],"bio":""},
- {"id":"p30","name":"Abdul Aziz Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":[],"bio":""},
- {"id":"p31","name":"Mubeena Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p12"],"bio":""},
- {"id":"p32","name":"Nisar Ahmad Shoaq","g":"m","born":1962,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p47"],"bio":""},
- {"id":"p33","name":"Parvez Ahmad Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p52"],"bio":""},
- {"id":"p34","name":"Tahira Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p60"],"bio":""},
- {"id":"p35","name":"Iftikhar Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p64"],"bio":""},
- {"id":"p36","name":"Sabzar Ahmad Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p66"],"bio":""},
- {"id":"p37","name":"Khalida Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":[],"bio":""},
- {"id":"p38","name":"Zubair Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":[],"bio":""},
- {"id":"p39","name":"Habeebullah Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p13"],"bio":""},
- {"id":"p40","name":"Zainab Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
- {"id":"p41","name":"Ghulam Mohi-ud-din Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
- {"id":"p42","name":"Mohammad Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
- {"id":"p43","name":"Bashir Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
- {"id":"p44","name":"Nazir Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
- {"id":"p45","name":"Mohammad Shafi Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
- {"id":"p46","name":"Sarvar Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
- {"id":"p47","name":"Parveena Yetoo","g":"f","born":1967,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p32"],"bio":""},
- {"id":"p48","name":"Abid Nisar Yetoo","g":"m","born":1987,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p32","p47"],"spouses":[],"bio":""},
- {"id":"p49","name":"Amir Nisar Yetoo","g":"m","born":1988,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p32","p47"],"spouses":[],"bio":""},
- {"id":"p50","name":"Shafia Nisar Yetoo","g":"f","born":1990,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p32","p47"],"spouses":[],"bio":""},
- {"id":"p51","name":"Rasia Nisar Yetoo","g":"f","born":1992,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p32","p47"],"spouses":[],"bio":""},
- {"id":"p52","name":"Kulsuma Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p33"],"bio":""},
- {"id":"p53","name":"Name not known","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
- {"id":"p54","name":"Kaleema Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
- {"id":"p55","name":"Fakhrun Nissa Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
- {"id":"p56","name":"Samia Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
- {"id":"p57","name":"Irtiza Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
- {"id":"p58","name":"Nasseba Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
- {"id":"p59","name":"Annan Parvaiz Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
- {"id":"p60","name":"Abdul Hameed","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p34"],"bio":""},
- {"id":"p61","name":"Maida Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p60","p34"],"spouses":[],"bio":""},
- {"id":"p62","name":"Musaib Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p60","p34"],"spouses":[],"bio":""},
- {"id":"p63","name":"Minsa Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p60","p34"],"spouses":[],"bio":""},
- {"id":"p64","name":"Roshni Iftikhar","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p35"],"bio":""},
- {"id":"p65","name":"Mutahar Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p35","p64"],"spouses":[],"bio":""},
- {"id":"p66","name":"Waheeda Sabzar","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p36"],"bio":""},
- {"id":"p67","name":"Seerat Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p36","p66"],"spouses":[],"bio":""},
- {"id":"p68","name":"Mushatq Ahmad","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p25"],"bio":""},
- {"id":"p69","name":"Shani","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p68","p25"],"spouses":[],"bio":""},
- {"id":"p70","name":"Aneeq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p68","p25"],"spouses":[],"bio":""},
- {"id":"p71","name":"Gousy","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p68","p25"],"spouses":[],"bio":""},
- {"id":"p72","name":"Amir","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p68","p25"],"spouses":[],"bio":""},
- {"id":"p73","name":"Shameema Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p26"],"bio":""},
- {"id":"p74","name":"Princy Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p26","p73"],"spouses":[],"bio":""},
- {"id":"p75","name":"Naseer Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p26","p73"],"spouses":[],"bio":""},
- {"id":"p76","name":"Suhail Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p26","p73"],"spouses":[],"bio":""},
- {"id":"p77","name":"Shariq Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p26","p73"],"spouses":[],"bio":""},
- {"id":"p78","name":"Faroz Ahmad Kota","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p27"],"bio":""},
- {"id":"p79","name":"Sonu Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p78","p27"],"spouses":[],"bio":""},
- {"id":"p80","name":"Tabu Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p78","p27"],"spouses":[],"bio":""},
- {"id":"p81","name":"Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p78","p27"],"spouses":[],"bio":""},
- {"id":"p82","name":"Irfan","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p78","p27"],"spouses":[],"bio":""},
- {"id":"p83","name":"Rashid","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p28"],"bio":""},
- {"id":"p84","name":"Harun Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p28","p83"],"spouses":[],"bio":""},
- {"id":"p85","name":"Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p28","p83"],"spouses":[],"bio":""},
- {"id":"p86","name":"Khurshi","g":"f","born":1885,"died":1935,"deceased":true,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p87"],"bio":""},
- {"id":"p87","name":"Ismail Yetoo","g":"m","born":1885,"died":1930,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p92","p93"],"spouses":["p86","p88"],"bio":"Ismail Itoo married Khurshi, gave birth to Mukhti. Khurshi died and Ismail Yetoo married Farzi.\nKhurshi was daughter of Ramzan Shekh of Sopar.\n\nFarzi was daughter of Rahim Dar. a less know person from Vessu."},
- {"id":"p88","name":"Farzi Yetoo","g":"f","born":1890,"died":1940,"deceased":true,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p87"],"bio":""},
- {"id":"p89","name":"Qadir Yetoo","g":"m","born":1915,"died":1933,"deceased":true,"place":"Vessu","diedPlace":"Vessu","job":"","parents":["p87","p86"],"spouses":[],"bio":"Qadir died at 18, after two years of marriage. He had married Saja from Khandipura\n\nHe expired while cutting a popular tree."},
- {"id":"p90","name":"Jana","g":"f","born":1930,"died":null,"deceased":false,"place":"Vessu","diedPlace":"","job":"Housewife","parents":["p87","p88"],"spouses":[],"bio":""},
- {"id":"p91","name":"Ghulam Hasan","g":"m","born":1935,"died":1983,"deceased":true,"place":"Vessu","diedPlace":"Vessu","job":"","parents":["p87","p88"],"spouses":[],"bio":"Ghulam Hasan died while cutting a popular tree."},
- {"id":"p92","name":"Karim Yetoo","g":"m","born":1860,"died":null,"deceased":false,"place":"Vessu","diedPlace":"","job":"","parents":["p97","p98"],"spouses":["p93","p94"],"bio":"Karim Itoo was a very renowned person. He used to travel mostly on a horse. He is still remembered as the founder of Karim Itoo's clan.\n\nAssociated with Vessu."},
- {"id":"p93","name":"Name not known","g":"f","born":1870,"died":null,"deceased":true,"place":"Achhabal","diedPlace":"Vessu","job":"Housewife","parents":[],"spouses":["p92"],"bio":"First wife (name not known) of Karim Yetoo died after giving birth to Ismail Itoo. Ismail was brought up by Karim Yetoo next wife Khadim Ded."},
- {"id":"p94","name":"Khadim Ded","g":"f","born":null,"died":null,"deceased":true,"place":"Bachoora","diedPlace":"Vessu","job":"","parents":[],"spouses":["p92"],"bio":"Khadim Ded one of the six daugthers of Ahad Mir from Bachoora. She adopted Ahad Bhat, son of her sister Saba. Saba was married to Ahmad Bhat from Khanyar Srinagar.  \nKhadim Ded was a very pious lady. She wsa also very active and vitty. Mukhti used to talk more about Khadim ded (grandmother) than her own mother, who had died young.\n\nHer mother was from Sugandar Gund Chrad. (Caste Lone)"},
- {"id":"p95","name":"Bhat","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p96"],"bio":""},
- {"id":"p96","name":"Bhat","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p95"],"bio":""},
- {"id":"p97","name":"Ahmad Itoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":["p98"],"bio":""},
- {"id":"p98","name":"Name not known","g":"f","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p97"],"bio":""},
- {"id":"p99","name":"Mohammad Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p97","p98"],"spouses":[],"bio":""},
- {"id":"p100","name":"Rasool Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p97","p98"],"spouses":[],"bio":""},
- {"id":"p101","name":"Wazir Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p97","p98"],"spouses":[],"bio":""},
- {"id":"p102","name":"Rehmat Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p97","p98"],"spouses":[],"bio":"Remat was married to Razaq Khandey as ghar jamayi"},
- {"id":"p103","name":"Iyei Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p109","p110"],"spouses":["p104"],"bio":""},
- {"id":"p104","name":"Name not known","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p103"],"bio":""},
- {"id":"p105","name":"Sidiq Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan"},
- {"id":"p106","name":"Lassu Itoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":[],"bio":"An ancestor of Mugdam clan. He could have been the head of village vessu"},
- {"id":"p107","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":[],"bio":""},
- {"id":"p108","name":"Rahim","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":[],"bio":"He died without giving birth to any child"},
- {"id":"p109","name":"Mugi Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"Achhabal","diedPlace":"Vessu","job":"","parents":[],"spouses":["p110"],"bio":"Nothing is known about his parents. History of Yetoo Clans in village Vessu starts from him only. It is generally believed that he came from Thajwara Achhabal and settled in Vessu. This belief is also supported by the fact that Yetoo,s also live in Thajwar Achhabal. This is also a know fact that Karim Yetoo's first wife was from same place."},
- {"id":"p110","name":"Name not known","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p109"],"bio":""}
-];}
-
 /* ================= storage ================= */
-const KEY='itoo-family-tree-v2', SAMPLE_KEY='itoo-family-tree-sample-v2';
 const THIS_YEAR=new Date().getFullYear();
 const yr=v=>{const n=parseInt(v,10);return Number.isFinite(n)?n:null};
 function norm(p){
@@ -181,18 +79,84 @@ function reindex(){BY=Object.fromEntries(P.map(p=>[p.id,p]))}
 function cleanLinks(){ // drop links that point to missing people
   P.forEach(p=>{p.parents=p.parents.filter(i=>BY[i]&&i!==p.id).slice(0,2);p.spouses=[...new Set(p.spouses.filter(i=>BY[i]&&i!==p.id))]});
 }
+
+/* ================= data lives in the repository: data/tree.json =================
+   Everyone reads the published file. Only the admin (who has pasted a GitHub access token
+   into this browser) can save: each save becomes a commit that updates data/tree.json. */
+const REPO={owner:'aijazitou',repo:'itoo-kram-vessu',branch:'main',path:'data/tree.json'};
+const API=`https://api.github.com/repos/${REPO.owner}/${REPO.repo}/contents/${REPO.path}`;
+const TOKEN_KEY='itoo-admin-token', OLD_KEY='itoo-family-tree-v2';
+let token='';try{token=localStorage.getItem(TOKEN_KEY)||''}catch(e){}
+const isAdmin=()=>!!token;
+const syncAdminUI=()=>{
+  document.body.classList.toggle('is-admin',isAdmin());
+  const has=(()=>{try{return !!localStorage.getItem(OLD_KEY)}catch(e){return false}})();
+  const q=id=>document.getElementById(id);
+  q('mLocal').hidden=!(isAdmin()&&has);
+  q('mAdminIn').hidden=isAdmin();q('mAdminOut').hidden=!isAdmin();
+};
+const ghHeaders=(extra={})=>({Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...extra});
+
+async function fetchPublished(){
+  if(isAdmin()){ /* the admin reads through the API so edits show at once, without waiting for the site to rebuild */
+    try{
+      const r=await fetch(API+'?ref='+REPO.branch+'&_='+Date.now(),{headers:ghHeaders({Accept:'application/vnd.github.raw+json'}),cache:'no-store'});
+      if(r.ok) return await r.json();
+      if(r.status===401){token='';try{localStorage.removeItem(TOKEN_KEY)}catch(e){}syncAdminUI();toast('Your admin sign-in has expired. Sign in again from the menu.')}
+    }catch(e){}
+  }
+  const r=await fetch('data/tree.json?v='+Date.now(),{cache:'no-store'});
+  if(!r.ok) throw new Error('HTTP '+r.status);
+  return r.json();
+}
+async function loadData(){
+  const j=await fetchPublished(), list=Array.isArray(j)?j:j.people;
+  if(!Array.isArray(list)) throw new Error('bad data');
+  P=list.map(norm);reindex();cleanLinks();
+}
+
+/* saving: one commit per save, newest data always wins */
+let dirty=false, chain=Promise.resolve();
+const b64=str=>{const by=new TextEncoder().encode(str);let bin='';for(let i=0;i<by.length;i+=0x8000)bin+=String.fromCharCode.apply(null,by.subarray(i,i+0x8000));return btoa(bin)};
+const serialize=()=>'{\n"app":"itoo-family-tree","version":1,"updated":"'+new Date().toISOString()+'",\n"people":[\n'+P.map(p=>JSON.stringify(p)).join(',\n')+'\n]\n}\n';
+async function commit(){
+  if(!dirty) return;
+  dirty=false;
+  const text=serialize();
+  let lastErr='';
+  for(let attempt=0;attempt<3;attempt++){
+    const g=await fetch(API+'?ref='+REPO.branch+'&_='+Date.now(),{headers:ghHeaders(),cache:'no-store'});
+    let sha;
+    if(g.ok) sha=(await g.json()).sha; else if(g.status!==404){lastErr='read '+g.status;break}
+    const put=await fetch(API,{method:'PUT',headers:ghHeaders({'Content-Type':'application/json'}),
+      body:JSON.stringify({message:`Update family tree (${P.length} people)`,content:b64(text),sha,branch:REPO.branch})});
+    if(put.ok){toast('Saved to the family tree on GitHub.');return}
+    lastErr='write '+put.status;
+    if(put.status===409||put.status===422) continue;   /* someone else committed first: fetch the new version and try again */
+    break;
+  }
+  dirty=true;
+  const bad=/ 401| 403/.test(lastErr);
+  throw new Error(bad?'GitHub refused the save. Check that your token is valid and allowed to write to this repository.':'Could not save to GitHub ('+lastErr+'). Your change is shown here but is not saved yet. Make any change again to retry.');
+}
 function persist(){
-  try{localStorage.setItem(KEY,JSON.stringify(P));localStorage.setItem(SAMPLE_KEY,isSample?'1':'0');return true}
-  catch(e){toast('Could not save. This browser’s storage is full. Remove some photos or download a backup.');return false}
+  if(!isAdmin()){toast('Only the admin can save changes.');return false}
+  dirty=true;
+  chain=chain.then(commit).catch(e=>toast(e.message));
+  return true;
 }
-function loadAll(){
-  try{
-    const raw=localStorage.getItem(KEY);
-    if(raw){P=JSON.parse(raw).map(norm);isSample=localStorage.getItem(SAMPLE_KEY)==='1';reindex();cleanLinks();return}
-  }catch(e){}
-  P=seed().map(norm);isSample=false;reindex();cleanLinks();
+addEventListener('beforeunload',e=>{ if(dirty){e.preventDefault();e.returnValue=''} });
+
+async function boot(){
+  syncAdminUI();
+  document.getElementById('list').innerHTML='<p class="empty">Loading the family tree…</p>';
+  try{await loadData()}
+  catch(e){
+    document.getElementById('list').innerHTML='<div class="empty"><b>The family tree could not load</b>Check your internet connection and reload. Open the site from its web address; it can’t load when opened as a file.</div>';
+    return;
+  }
+  route();
 }
-loadAll();
 
 /* ================= helpers ================= */
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -266,7 +230,7 @@ const tile=(p,rel)=>`<button class="tile" data-id="${p.id}" aria-label="${esc(p.
   ${avatar(p,60)}<span class="rel">${rel}</span><span class="nm">${esc(p.name)}</span>${years(p)?`<span class="yr">${esc(years(p))}</span>`:''}</button>`;
 const sec=(arr,none)=>arr.length?`<div class="grid">${arr.join('')}</div>`:`<p class="none-line">${none}</p>`;
 const head=(t,btn)=>`<div class="sec-head"><h3 class="sec-title">${t}</h3>${btn||''}</div>`;
-const addBtn=(kind,label)=>`<button class="addlink" type="button" data-add="${kind}">+ ${label}</button>`;
+const addBtn=(kind,label)=>`<button class="addlink admin-only" type="button" data-add="${kind}">+ ${label}</button>`;
 
 /* visual tree: parents above, brothers and sisters beside, children below */
 const fnode=(p,me,tag,cls)=>`<button class="ft-node${me?' me':''}${cls?' '+cls:''}" ${me?'disabled aria-current="true"':`data-id="${p.id}"`} aria-label="${esc(p.name)}${tag?', '+tag:''}${me?' (this person)':''}">${avatar(p,44)}<span class="n">${esc(p.name)}</span>${tag?`<span class="tag">${tag}</span>`:''}</button>`;
@@ -294,7 +258,7 @@ function renderPerson(p){
   const spLabel=(x,i)=>{const w=x.g==='m'?'husband':'wife';return sps.length>1?`${ord[i]||i+1+'th'} ${w}`:w[0].toUpperCase()+w.slice(1)};
   const half=x=>isHalf(p,x);
   const status=gone(p)?`Passed away${p.died!=null?' in '+p.died:''}`:'Living';
-  const bioHTML=p.bio?`<p>${esc(p.bio)}</p>`:`<p class="none">No bio has been written for ${esc(first(p))} yet. Use “Edit details” to add one.</p>`;
+  const bioHTML=p.bio?`<p>${esc(p.bio)}</p>`:`<p class="none">No bio has been written for ${esc(first(p))} yet.</p>`;
   return `
   <div class="hero">
     ${avatar(p)}
@@ -313,7 +277,7 @@ function renderPerson(p){
       <div class="fact"><span>${sps.length>1?'Spouses':'Spouse'}</span><b>${sps.length?sps.map(x=>esc(first(x))).join(' and '):'None listed'}</b></div>
       <div class="fact"><span>Children</span><b>${ch.length||'None listed'}</b></div>
     </div>
-    ${head('About '+esc(first(p)),`<button class="addlink" type="button" data-edit="${p.id}">Edit details</button>`)}
+    ${head('About '+esc(first(p)),`<button class="addlink admin-only" type="button" data-edit="${p.id}">Edit details</button>`)}
     <div class="bio">${bioHTML}</div>
     <div class="legend"><span><i class="l"></i>Living</span><span><i class="d"></i>Passed away</span></div>
     </div>
@@ -365,6 +329,7 @@ let FORM=null;
 const opt=(p,sel)=>`<option value="${p.id}"${sel===p.id?' selected':''}>${esc(p.name)}${p.parents.length&&BY[p.parents[0]]?' – child of '+esc(BY[p.parents[0]].name):''}</option>`;
 
 function openEditor({id=null,prefill={},ctx=null,title}){
+  if(!isAdmin()){toast('Only the admin can add or edit people.');return}
   const cur=id?BY[id]:null;
   const d=cur?{...cur}:{name:'',g:'m',born:null,died:null,deceased:false,bio:'',photo:null,parents:[],spouses:[],...prefill};
   FORM={id,ctx,photo:d.photo||null};
@@ -471,6 +436,7 @@ function submitForm(){
 }
 
 function savePerson(data,id,ctx){
+  if(!isAdmin()){toast('Only the admin can save changes.');return null}
   if(!isConnected(data,id,ctx)){toast(NOT_CONNECTED);return null}
   const snapshot=JSON.stringify(P);
   let p;
@@ -492,16 +458,16 @@ function savePerson(data,id,ctx){
       c.parents.forEach(o=>{if(o!==p.id&&BY[o]&&!BY[o].spouses.includes(p.id)&&!p.spouses.length){BY[o].spouses.push(p.id);p.spouses.push(o)}});
     }
   }
-  isSample=false;
   if(!persist()){P=JSON.parse(snapshot).map(norm);reindex();return null}
   go(ctx&&ctx.returnTo?ctx.returnTo:p.id);
   return p;
 }
 
 function deletePerson(id){
+  if(!isAdmin())return;
   P=P.filter(p=>p.id!==id);reindex();
   P.forEach(p=>{p.parents=p.parents.filter(x=>x!==id);p.spouses=p.spouses.filter(x=>x!==id)});
-  isSample=false;persist();
+  persist();
   location.hash='#/';route();
   toast('Person deleted.');
 }
@@ -523,7 +489,7 @@ function resizeImage(file,max=360){
 
 /* ================= menu: backup, restore, reset ================= */
 const menu=document.getElementById('menu');
-function replaceAll(list,sample){P=list.map(norm);reindex();cleanLinks();isSample=sample;persist();location.hash='#/';route()}
+function replaceAll(list,sample){if(!isAdmin())return;P=list.map(norm);reindex();cleanLinks();isSample=sample;persist();location.hash='#/';route()}
 document.getElementById('menuBtn').onclick=()=>menu.showModal();
 menu.querySelector('[data-close]').onclick=()=>menu.close();
 document.getElementById('mExport').onclick=()=>{
@@ -548,7 +514,43 @@ const SHOW_RESET_TOOLS=false;
 if(SHOW_RESET_TOOLS){document.getElementById('mEmpty').hidden=false;document.getElementById('mSample').hidden=false}
 const startEmpty=()=>{ if(!SHOW_RESET_TOOLS)return; if(confirm('Remove everyone and start an empty tree? Download a backup first if you want to keep the current people.')){replaceAll([],false);menu.close()} };
 document.getElementById('mEmpty').onclick=startEmpty;
-document.getElementById('mSample').onclick=()=>{ if(!SHOW_RESET_TOOLS)return; if(confirm('Replace the current tree with the original family list? Changes you made will be lost.')){replaceAll(seed(),false);menu.close()} };
+document.getElementById('mSample').onclick=async()=>{ if(!SHOW_RESET_TOOLS)return; if(confirm('Reload the family tree from GitHub? Changes that are not saved will be lost.')){try{await loadData();location.hash='#/';route();menu.close()}catch(e){toast('Could not reload the tree.')}} };
+
+/* admin sign-in */
+const adminDlg=document.getElementById('adminDlg');
+document.getElementById('mAdminIn').onclick=()=>{menu.close();document.getElementById('adToken').value='';document.getElementById('adErr').textContent='';adminDlg.showModal();document.getElementById('adToken').focus()};
+document.getElementById('mAdminOut').onclick=async()=>{
+  token='';try{localStorage.removeItem(TOKEN_KEY)}catch(e){}
+  menu.close();syncAdminUI();
+  try{await loadData()}catch(e){}
+  route();toast('Signed out of admin.');
+};
+adminDlg.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>adminDlg.close());
+adminDlg.querySelector('form').onsubmit=async e=>{
+  e.preventDefault();
+  const t=document.getElementById('adToken').value.trim(), err=document.getElementById('adErr');
+  if(!t){err.textContent='Paste the token first.';return}
+  err.textContent='Checking…';
+  try{
+    const r=await fetch(`https://api.github.com/repos/${REPO.owner}/${REPO.repo}`,{headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json'}});
+    if(r.status===401){err.textContent='GitHub did not accept this token. Check that you copied all of it and that it has not expired.';return}
+    if(!r.ok){err.textContent='Could not check the token ('+r.status+'). Try again.';return}
+    const j=await r.json();
+    if(!(j.permissions&&j.permissions.push)){err.textContent='This token can read the repository but cannot change it. Create it again with “Contents: Read and write” for this repository.';return}
+  }catch(_){err.textContent='Could not reach GitHub. Check your connection.';return}
+  token=t;try{localStorage.setItem(TOKEN_KEY,t)}catch(_){}
+  adminDlg.close();syncAdminUI();
+  try{await loadData()}catch(_){}
+  route();toast('Signed in as admin.');
+};
+document.getElementById('mLocal').onclick=()=>{
+  try{
+    const list=JSON.parse(localStorage.getItem(OLD_KEY));
+    if(!Array.isArray(list)||!confirm(`Replace the family tree with the ${list.length} people saved in this browser? This saves them to GitHub.`))return;
+    replaceAll(list,false);menu.close();
+  }catch(_){toast('Could not read the changes saved in this browser.')}
+};
+
 
 /* ================= events ================= */
 document.addEventListener('click',e=>{
@@ -580,8 +582,8 @@ document.getElementById('listBtn').onclick=()=>{location.hash='#/'};
 qEl.addEventListener('input',()=>renderList(curId()));
 addEventListener('hashchange',route);
 addEventListener('resize',()=>{ if(isWide()&&!curId()) route() });
-[ed,menu].forEach(d=>d.addEventListener('click',e=>{ if(e.target===d) d.close() })); /* tap outside to close */
-route();
+[ed,menu,adminDlg].forEach(d=>d.addEventListener('click',e=>{ if(e.target===d) d.close() })); /* tap outside to close */
+boot();
 </script>
 </body>
 </html>

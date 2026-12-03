@@ -7,7 +7,8 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India.
 - `index.html`: welcome page with a button to the tree.
 - `tree.html`: the family tree (people, pages, editing).
 - `style.css`: styling for the tree.
-- `family-tree-backup.json`: a copy of the family data. Use "Load a backup file" in the tree menu to restore it.
+- `data/tree.json`: the family data. The site loads it, and the admin's saves update it.
+- `family-tree-backup.json`: an older copy of the family data, kept as a spare.
 
 ## Privacy
 

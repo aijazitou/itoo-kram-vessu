@@ -9,10 +9,11 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 ## Files
 
 - `index.html`: welcome page with a large, centred "View the family tree" button.
-- `tree.html`: the family tree (data, person pages, editing, menu). Opens on the home person.
+- `tree.html`: the family tree (person pages, editing, menu). Opens on the home person. It contains no family data.
+- `data/tree.json`: the family data. This is the single source of truth. The site loads it when it opens.
 - `style.css`: styling for `tree.html`.
-- `family-tree-backup.json`: copy of the family data.
-- All files stay in one folder and work without a build step.
+- `family-tree-backup.json`: an older copy of the family data, kept as a spare.
+- No build step. The site must be opened from a web address (GitHub Pages), because it loads `data/tree.json`; it does not work when opened as a file.
 
 ## Design
 
@@ -44,7 +45,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - The year of death is shown.
 - Do not mention the program the tree was originally made in, anywhere in the site, data or documents.
 - Unknown names appear as "Name not known".
-- The repository stays private. The site must be restricted to the Itoo clan (Cloudflare Access is planned). Do not publish it openly.
+- IMPORTANT: the repository and GitHub Pages site are currently public, so `data/tree.json` can be read by anyone with the link. The site is meant for the Itoo clan only. Restricting access (private repository and Cloudflare Access) is planned and must happen before real private details are added.
 - The family data contains personal details. Do not copy it elsewhere without the owner's consent.
 
 ## Behaviour rules
@@ -52,7 +53,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - The home page is Mugi Yetoo. The leaf button always goes there. On phones a list button shows everyone.
 - Adding a person from a page (spouse, parent, brother or sister, child) fills in the family links automatically.
 - Spouse links are always two-way.
-- Edits are saved in the browser only. Backup download and load must keep working.
+- Backup download must keep working for everyone. Backup load is for the admin only.
 - The menu has an "About this site" link back to `index.html`.
 
 ## Connection rule
@@ -70,6 +71,16 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - "Start an empty tree" and "Restore the original family" are hidden from the menu for now. Members must not be able to wipe or reset the tree.
 - The code is kept. Setting `SHOW_RESET_TOOLS` to `true` in `tree.html` shows the two buttons again. While it is `false`, the actions also do nothing if called.
 - "Download a backup file" and "Load a backup file" stay visible.
+
+## Saving and admin rules
+
+- Visitors can only read the tree. The Add, Edit, Delete and Load-a-backup buttons are hidden for them, and the code refuses those actions too.
+- Only the admin can change the tree. The admin signs in from the menu by pasting a GitHub access token. The token is kept only in that browser (localStorage) and must never be written into any file, committed, or shared.
+- Each save by the admin is one commit to `data/tree.json` on branch `main`, using the GitHub API. The admin reads the data through the API, so changes show at once. Visitors see them after GitHub Pages rebuilds, usually within a minute or two.
+- If a save fails, the site says so and keeps retrying on the next change. The browser warns before leaving with unsaved changes.
+- The token should be a fine-grained token limited to this one repository, with "Contents: Read and write" only, and it should expire (for example after 90 days).
+- Photos are stored inside `data/tree.json` as small pictures (about 360 pixels). Keep them small. If the file grows past about 1 MB, move photos to separate files.
+- Planned next step: when more people need to add details, use an approval flow (a small relay that creates a request for the admin to approve) and keep the same data file.
 
 ## Writing rules
 

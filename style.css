@@ -16,6 +16,8 @@
 }
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
+body:not(.is-admin) .admin-only{display:none!important}
+body.is-admin .visitor-only{display:none!important}
 html{-webkit-text-size-adjust:100%}
 body{font-family:var(--body);background:var(--mist);color:var(--ink);line-height:1.5;min-height:100vh;min-height:100dvh}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
@@ -167,7 +169,7 @@ dialog form{display:flex;flex-direction:column;max-height:92dvh}
 .fld{margin-bottom:18px}
 .fld>label,.fld>.lbl{display:block;font-weight:600;font-size:.92rem;margin-bottom:6px}
 .fld small{display:block;color:var(--soft);font-size:.82rem;margin-top:5px}
-.fld input[type=text],.fld input[type=number],.fld select,.fld textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);min-height:48px}
+.fld input[type=text],.fld input[type=number],.fld input[type=password],.fld select,.fld textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);min-height:48px}
 .fld textarea{min-height:120px;resize:vertical;line-height:1.5}
 .fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--deep-2);box-shadow:0 0 0 3px rgba(196,71,22,.18)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}

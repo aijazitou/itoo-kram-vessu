@@ -104,6 +104,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 ## Open items
 
+- Privacy (private repository and Cloudflare Access): ON HOLD by the owner's decision, to keep the project simple for now. It is not dropped. Revisit it before adding sensitive details, before many people use the site, or when the approval flow is built. Until then, do not add anything to the tree that the owner would not be comfortable having public.
 - Sign-in with Cloudflare Access (owner will set up later).
 - Shared online tree with approval of new people (not built yet).
 - "Suggest a change" button (not built yet).

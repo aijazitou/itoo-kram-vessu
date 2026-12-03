@@ -5,6 +5,7 @@ All notable changes are listed here, newest first.
 ## Unreleased (planned v1.2.0)
 
 - New people must be connected to someone already in the tree (a parent, spouse or child). The form refuses to save otherwise, and an existing person can't be left with no connection.
+- "Start an empty tree" and "Restore the original family" are hidden from the menu. The code is kept behind a switch.
 
 ## v1.1.0: Family tree launch
 

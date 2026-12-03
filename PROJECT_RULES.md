@@ -65,6 +65,12 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - The rule is checked twice: when the form is saved and again inside the save function, so no other route can skip it.
 - This rule keeps people who are not part of the Itoo family from being added as stray entries. It does not check whether a person really belongs to the clan; that needs the approval step planned for the online version.
 
+## Masked features
+
+- "Start an empty tree" and "Restore the original family" are hidden from the menu for now. Members must not be able to wipe or reset the tree.
+- The code is kept. Setting `SHOW_RESET_TOOLS` to `true` in `tree.html` shows the two buttons again. While it is `false`, the actions also do nothing if called.
+- "Download a backup file" and "Load a backup file" stay visible.
+
 ## Writing rules
 
 - Plain, short sentences. Sentence case. Buttons say what they do.

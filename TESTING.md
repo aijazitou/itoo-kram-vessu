@@ -56,7 +56,12 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] The same form with a father, mother or spouse chosen saves.
 - [ ] Adding a spouse, parent, brother or sister, or son or daughter from a person's page saves without extra steps.
 - [ ] Editing a person and removing all their links is refused, unless they have children.
-- [ ] After "Start an empty tree", the first person can be added without a connection.
+- [ ] With `SHOW_RESET_TOOLS` set to `true`, after "Start an empty tree" the first person can be added without a connection. Set it back to `false` afterwards.
+
+## Masked features
+
+- [ ] The menu does not show "Start an empty tree" or "Restore the original family".
+- [ ] The menu still shows the backup download, backup load and "About this site".
 
 ## Data and backup
 

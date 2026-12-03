@@ -40,8 +40,8 @@
   <div class="menuitems">
     <button class="btn ghost" type="button" id="mExport">Download a backup file</button>
     <button class="btn ghost" type="button" id="mImport">Load a backup file</button>
-    <button class="btn ghost" type="button" id="mEmpty">Start an empty tree</button>
-    <button class="btn ghost" type="button" id="mSample">Restore the original family</button>
+    <button class="btn ghost" type="button" id="mEmpty" hidden>Start an empty tree</button>
+    <button class="btn ghost" type="button" id="mSample" hidden>Restore the original family</button>
     <a class="btn ghost" href="index.html">About this site</a>
     <p>Everything you add is saved in this browser on this device only. Download a backup to keep a copy or to open the tree on another phone or laptop.</p>
   </div>
@@ -246,7 +246,7 @@ function avatar(p,size){
 const listEl=document.getElementById('list'), qEl=document.getElementById('q');
 function renderList(cur){
   const q=qEl.value.trim().toLowerCase();
-  document.getElementById('sampleNote').innerHTML=isSample?`<p class="note">This is a sample family. Edit it to try things out, or <button type="button" id="noteEmpty">start your own empty tree</button>.</p>`:'';
+  document.getElementById('sampleNote').innerHTML=(isSample&&SHOW_RESET_TOOLS)?`<p class="note">This is a sample family. Edit it to try things out, or <button type="button" id="noteEmpty">start your own empty tree</button>.</p>`:'';
   if(!P.length){listEl.innerHTML=`<div class="empty"><b>Your tree is empty</b>Add the first person to begin. Then add their spouse, parents and children from their page.</div>`;return}
   const g=genMap(), max=Math.max(...Object.values(g)), rows=[]; let any=false;
   for(let n=0;n<=max;n++){
@@ -543,9 +543,12 @@ document.getElementById('importFile').onchange=async e=>{
     replaceAll(list,false);menu.close();toast('Backup loaded.');
   }catch(_){toast('That file is not a family tree backup. Choose a file you downloaded from this site.')}
 };
-const startEmpty=()=>{ if(confirm('Remove everyone and start an empty tree? Download a backup first if you want to keep the current people.')){replaceAll([],false);menu.close()} };
+/* Reset tools are masked for now. They still work: set SHOW_RESET_TOOLS to true to bring the two menu buttons back. */
+const SHOW_RESET_TOOLS=false;
+if(SHOW_RESET_TOOLS){document.getElementById('mEmpty').hidden=false;document.getElementById('mSample').hidden=false}
+const startEmpty=()=>{ if(!SHOW_RESET_TOOLS)return; if(confirm('Remove everyone and start an empty tree? Download a backup first if you want to keep the current people.')){replaceAll([],false);menu.close()} };
 document.getElementById('mEmpty').onclick=startEmpty;
-document.getElementById('mSample').onclick=()=>{ if(confirm('Replace the current tree with the original family list? Changes you made will be lost.')){replaceAll(seed(),false);menu.close()} };
+document.getElementById('mSample').onclick=()=>{ if(!SHOW_RESET_TOOLS)return; if(confirm('Replace the current tree with the original family list? Changes you made will be lost.')){replaceAll(seed(),false);menu.close()} };
 
 /* ================= events ================= */
 document.addEventListener('click',e=>{

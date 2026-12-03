@@ -1,0 +1,64 @@
+# Testing checklist
+
+Run this after every change, before creating a release. Test on a phone-sized screen and a laptop-sized screen. Tick each item or note what failed.
+
+## Opening the site
+
+- [ ] `index.html` shows the welcome page with the centred "View the family tree" button.
+- [ ] The button opens `tree.html`.
+- [ ] `tree.html` opens straight on Mugi Yetoo's page.
+- [ ] The leaf button returns to Mugi Yetoo. On a phone the list button shows everyone.
+- [ ] "About this site" in the menu returns to the welcome page.
+- [ ] The browser console shows no errors.
+
+## Phone layout (about 375 px wide)
+
+- [ ] The page fits the screen width. It cannot be dragged sideways.
+- [ ] Only the family tree box scrolls sideways, and it starts centred on the person.
+- [ ] Long names and bios wrap and do not widen the page.
+- [ ] Buttons are easy to tap.
+
+## Laptop layout (about 1280 px wide)
+
+- [ ] The list of everyone is on the left, the person on the right.
+- [ ] The header is compact. The photo does not fill the screen.
+- [ ] The tree spans the width. Facts and bio are on the left, lists on the right.
+
+## Person page
+
+- [ ] Order is: photo and name, family tree, facts and bio, then lists.
+- [ ] Parents, brothers and sisters, spouses and children appear in the tree and in the lists.
+- [ ] Tapping anyone opens their page.
+- [ ] A spouse sits in a gold frame with "Husband" or "Wife", and never looks like a sibling.
+- [ ] A person with two spouses shows "First wife" and "Second wife" (try Ismail Yetoo or Karim Yetoo).
+- [ ] Half brothers and half sisters are labelled.
+- [ ] Empty sections say so, for example "No sons or daughters listed".
+- [ ] Living and passed-away people are marked correctly.
+
+## Privacy rules
+
+- [ ] No birth year and no age appear anywhere (header, facts, list, tree, forms for picking people).
+- [ ] The death year still shows for people who passed away.
+- [ ] Search the page text for the original program's name. It must not appear.
+
+## Editing
+
+- [ ] Add a person from the list, then delete them.
+- [ ] Add a spouse, parent, brother or sister, and son or daughter from a person's page. Links are correct on both people.
+- [ ] Edit a person's details, bio and year of birth. The year of birth is saved but not shown.
+- [ ] Add a photo. It appears everywhere that person appears. Remove the photo and the placeholder returns.
+- [ ] Saving with an empty name is refused with a clear message.
+- [ ] A year of death earlier than the year of birth is refused.
+
+## Data and backup
+
+- [ ] The list shows 110 people (or the current expected number).
+- [ ] "Download a backup file" works.
+- [ ] "Load a backup file" restores the tree from that file.
+- [ ] Reloading the page keeps the changes made in the browser.
+
+## Before a release
+
+- [ ] Everything above passes.
+- [ ] `PROJECT_RULES.md` is up to date.
+- [ ] `CHANGELOG.md` has an entry for the version.

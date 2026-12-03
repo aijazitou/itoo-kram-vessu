@@ -11,6 +11,12 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India.
 - `worker/`: the Cloudflare Worker for member suggestions, and `SETUP.md` with the setup steps.
 - `family-tree-backup.json`: an older copy of the family data, kept as a spare.
 
+## How it works
+
+- The family data is in `data/tree.json`. The admin signs in from the menu and every save is committed to that file.
+- Family members with a personal code can suggest new people and edits. Suggestions wait in a Cloudflare Worker until the admin approves them.
+- Rules for the project are in `PROJECT_RULES.md`, checks to run before a release are in `TESTING.md`, and changes by version are in `CHANGELOG.md`.
+
 ## Privacy
 
 This tree holds personal details of family members. Keep the repository private and put the site behind sign-in before sharing it.

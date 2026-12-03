@@ -93,7 +93,9 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - The review screen does not show anyone's year of birth. For edits it only says that the year of birth changed.
 - A suggestion is kept (not deleted) if saving to GitHub fails during approval.
 - Everything uses free plans only: GitHub Pages and Cloudflare Workers and KV. Do not add anything that needs a paid plan.
-- `WORKER_URL` in `tree.html` is empty until the Worker exists. While it is empty, the site works as before and members cannot sign in.
+- `WORKER_URL` in `tree.html` holds the address of the live Worker. If it is ever emptied, the site works as before and members cannot sign in.
+- A member code works on any number of devices. There is no device limit, by choice, to keep things simple. A code that has spread is handled by removing it and creating a new one. Every suggestion still needs the admin's approval.
+- The Worker's settings live in Cloudflare, not in the repository: the KV binding named `KV`, the variable `SITE_ORIGIN`, and the secret `ADMIN_KEY`. Never write `ADMIN_KEY` or any token into a file.
 
 ## Writing rules
 
@@ -119,4 +121,15 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 - Privacy (private repository and Cloudflare Access): ON HOLD by the owner's decision, to keep the project simple for now. It is not dropped. Revisit it before adding sensitive details, before many people use the site, or when the approval flow is built. Until then, do not add anything to the tree that the owner would not be comfortable having public.
 - Cloudflare Access sign-in for the whole site (part of the privacy item above).
-- Suggestions and approval: built in v2.1.0 and waiting for the Worker to be set up (`worker/SETUP.md`).
+- Suggestions and approval: live since v2.1.0.
+
+## Ideas not built (only if needed)
+
+- Move photos out of `data/tree.json` into separate files if the file grows past about 1 MB.
+- Member codes with an expiry date, a "last used" date, or a limit on sign-ins.
+- Phone notification when a suggestion arrives (for example ntfy.sh).
+- Hide "Load a backup file" from the admin menu as well, if it is not needed.
+
+## Current version
+
+- v2.1.0: Member suggestions. Earlier: v2.0.0 Saved family data, v1.1.0 Family tree launch.

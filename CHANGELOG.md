@@ -2,7 +2,7 @@
 
 All notable changes are listed here, newest first.
 
-## Unreleased (planned v2.1.0)
+## v2.1.0: Member suggestions
 
 - Family members with a personal code can suggest new people and edits of details. Nothing appears in the tree until the admin approves it.
 - New "Review suggestions" and "Member codes" screens for the admin.

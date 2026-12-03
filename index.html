@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#C44716">
+<title>Qom-i-ITOO Vessu family tree</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="list">
+<div class="app">
+  <header class="topbar">
+    <button class="iconbtn back" id="back" aria-label="Back to family list"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="brand-title"><h1>Qom-i-ITOO Vessu<small id="count"></small></h1></div>
+    <div class="crumb" id="crumb"></div>
+    <button class="iconbtn" id="home" aria-label="Go to the family list"><svg viewBox="0 0 24 24"><path d="M12 21V11M12 11c0-4 3-6 7-6 0 4-3 6-7 6zM12 15c0-3-2.500-5-6-5 0 3.500 2.500 5 6 5z"/></svg></button>
+    <button class="iconbtn" id="menuBtn" aria-label="Open menu: backup, restore and reset"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="12" cy="19" r="1.3"/></svg></button>
+  </header>
+
+  <aside class="list-pane" aria-label="Everyone in the family">
+    <div class="search">
+      <label><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="search" placeholder="Search by name" autocomplete="off" aria-label="Search by name"></label>
+    </div>
+    <div id="sampleNote"></div>
+    <div class="listwrap" id="list"></div>
+    <div class="addbar"><button class="btn primary wide" id="addPerson" type="button">+ Add a person</button></div>
+  </aside>
+
+  <main class="detail-pane" id="detail" aria-live="polite"></main>
+</div>
+
+<dialog id="editor" aria-labelledby="edTitle"></dialog>
+<dialog id="menu" aria-labelledby="menuTitle">
+  <div class="dhead"><h2 id="menuTitle">Menu</h2><button class="dclose" type="button" data-close aria-label="Close menu">×</button></div>
+  <div class="menuitems">
+    <button class="btn ghost" type="button" id="mExport">Download a backup file</button>
+    <button class="btn ghost" type="button" id="mImport">Load a backup file</button>
+    <button class="btn ghost" type="button" id="mEmpty">Start an empty tree</button>
+    <button class="btn ghost" type="button" id="mSample">Restore the original family</button>
+    <p>Everything you add is saved in this browser on this device only. Download a backup to keep a copy or to open the tree on another phone or laptop.</p>
+  </div>
+</dialog>
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ================= the family (starting data; changes you make are saved in the browser) ================= */
+function seed(){return [
+ {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
+ {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department","parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden."},
+ {"id":"p3","name":"Hanifa Bhat","g":"f","born":1960,"died":null,"deceased":false,"place":"Damjan","diedPlace":"","job":"Housewife","parents":[],"spouses":["p2"],"bio":""},
+ {"id":"p4","name":"Muzaffar Rasool Yetoo","g":"m","born":1980,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
+ {"id":"p5","name":"Akhter Yetoo","g":"m","born":1983,"died":1983,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
+ {"id":"p6","name":"Imtiyaz Rasool Yetoo","g":"m","born":1984,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
+ {"id":"p7","name":"Mudasir Rasool Yetoo","g":"m","born":1988,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
+ {"id":"p8","name":"Inunnoor Rasool Yetoo","g":"f","born":1992,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
+ {"id":"p9","name":"Umar Rasool Yetoo","g":"m","born":1997,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p2","p3"],"spouses":[],"bio":""},
+ {"id":"p10","name":"Ahad Bhat","g":"m","born":1905,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p95","p96"],"spouses":["p11"],"bio":""},
+ {"id":"p11","name":"Mukhti Yetoo","g":"f","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p87","p86"],"spouses":["p10"],"bio":""},
+ {"id":"p12","name":"Ghulam Nabi Yetoo","g":"m","born":1934,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":["p31"],"bio":""},
+ {"id":"p13","name":"Saja Yetoo","g":"f","born":1932,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":["p39"],"bio":""},
+ {"id":"p14","name":"Ghulam Mohammad Yetoo","g":"m","born":1945,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":["p23"],"bio":""},
+ {"id":"p15","name":"Ghulam Mohammad Yetoo","g":"m","born":1950,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":["p16"],"bio":""},
+ {"id":"p16","name":"Haneefa Banoo","g":"f","born":1954,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p15"],"bio":""},
+ {"id":"p17","name":"Javeed Ahmad Yetoo","g":"m","born":1972,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
+ {"id":"p18","name":"Jawahira Yetoo","g":"f","born":1973,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
+ {"id":"p19","name":"Jabeena Yetoo","g":"f","born":1975,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
+ {"id":"p20","name":"Jawad Yetoo","g":"m","born":1978,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
+ {"id":"p21","name":"Jahanara Yetoo","g":"f","born":1985,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
+ {"id":"p22","name":"Junaid Yetoo","g":"m","born":1994,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p15","p16"],"spouses":[],"bio":""},
+ {"id":"p23","name":"Raja Banoo Yetoo","g":"f","born":1950,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p14"],"bio":""},
+ {"id":"p24","name":"Manzoor Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":[],"bio":""},
+ {"id":"p25","name":"Naseema Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":["p68"],"bio":""},
+ {"id":"p26","name":"Mohammad Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":["p73"],"bio":""},
+ {"id":"p27","name":"Saleema Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":["p78"],"bio":""},
+ {"id":"p28","name":"Abdul Rashid Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":["p83"],"bio":""},
+ {"id":"p29","name":"Abdul Majeed Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":[],"bio":""},
+ {"id":"p30","name":"Abdul Aziz Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p14","p23"],"spouses":[],"bio":""},
+ {"id":"p31","name":"Mubeena Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p12"],"bio":""},
+ {"id":"p32","name":"Nisar Ahmad Shoaq","g":"m","born":1962,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p47"],"bio":""},
+ {"id":"p33","name":"Parvez Ahmad Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p52"],"bio":""},
+ {"id":"p34","name":"Tahira Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p60"],"bio":""},
+ {"id":"p35","name":"Iftikhar Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p64"],"bio":""},
+ {"id":"p36","name":"Sabzar Ahmad Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":["p66"],"bio":""},
+ {"id":"p37","name":"Khalida Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":[],"bio":""},
+ {"id":"p38","name":"Zubair Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p12","p31"],"spouses":[],"bio":""},
+ {"id":"p39","name":"Habeebullah Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p13"],"bio":""},
+ {"id":"p40","name":"Zainab Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
+ {"id":"p41","name":"Ghulam Mohi-ud-din Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
+ {"id":"p42","name":"Mohammad Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
+ {"id":"p43","name":"Bashir Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
+ {"id":"p44","name":"Nazir Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
+ {"id":"p45","name":"Mohammad Shafi Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
+ {"id":"p46","name":"Sarvar Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p39","p13"],"spouses":[],"bio":""},
+ {"id":"p47","name":"Parveena Yetoo","g":"f","born":1967,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p32"],"bio":""},
+ {"id":"p48","name":"Abid Nisar Yetoo","g":"m","born":1987,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p32","p47"],"spouses":[],"bio":""},
+ {"id":"p49","name":"Amir Nisar Yetoo","g":"m","born":1988,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p32","p47"],"spouses":[],"bio":""},
+ {"id":"p50","name":"Shafia Nisar Yetoo","g":"f","born":1990,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p32","p47"],"spouses":[],"bio":""},
+ {"id":"p51","name":"Rasia Nisar Yetoo","g":"f","born":1992,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p32","p47"],"spouses":[],"bio":""},
+ {"id":"p52","name":"Kulsuma Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p33"],"bio":""},
+ {"id":"p53","name":"Name not known","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
+ {"id":"p54","name":"Kaleema Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
+ {"id":"p55","name":"Fakhrun Nissa Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
+ {"id":"p56","name":"Samia Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
+ {"id":"p57","name":"Irtiza Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
+ {"id":"p58","name":"Nasseba Parvaiz Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
+ {"id":"p59","name":"Annan Parvaiz Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p33","p52"],"spouses":[],"bio":""},
+ {"id":"p60","name":"Abdul Hameed","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p34"],"bio":""},
+ {"id":"p61","name":"Maida Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p60","p34"],"spouses":[],"bio":""},
+ {"id":"p62","name":"Musaib Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p60","p34"],"spouses":[],"bio":""},
+ {"id":"p63","name":"Minsa Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p60","p34"],"spouses":[],"bio":""},
+ {"id":"p64","name":"Roshni Iftikhar","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p35"],"bio":""},
+ {"id":"p65","name":"Mutahar Shoaq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p35","p64"],"spouses":[],"bio":""},
+ {"id":"p66","name":"Waheeda Sabzar","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p36"],"bio":""},
+ {"id":"p67","name":"Seerat Shoaq","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p36","p66"],"spouses":[],"bio":""},
+ {"id":"p68","name":"Mushatq Ahmad","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p25"],"bio":""},
+ {"id":"p69","name":"Shani","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p68","p25"],"spouses":[],"bio":""},
+ {"id":"p70","name":"Aneeq","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p68","p25"],"spouses":[],"bio":""},
+ {"id":"p71","name":"Gousy","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p68","p25"],"spouses":[],"bio":""},
+ {"id":"p72","name":"Amir","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p68","p25"],"spouses":[],"bio":""},
+ {"id":"p73","name":"Shameema Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p26"],"bio":""},
+ {"id":"p74","name":"Princy Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p26","p73"],"spouses":[],"bio":""},
+ {"id":"p75","name":"Naseer Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p26","p73"],"spouses":[],"bio":""},
+ {"id":"p76","name":"Suhail Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p26","p73"],"spouses":[],"bio":""},
+ {"id":"p77","name":"Shariq Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p26","p73"],"spouses":[],"bio":""},
+ {"id":"p78","name":"Faroz Ahmad Kota","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p27"],"bio":""},
+ {"id":"p79","name":"Sonu Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p78","p27"],"spouses":[],"bio":""},
+ {"id":"p80","name":"Tabu Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p78","p27"],"spouses":[],"bio":""},
+ {"id":"p81","name":"Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p78","p27"],"spouses":[],"bio":""},
+ {"id":"p82","name":"Irfan","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p78","p27"],"spouses":[],"bio":""},
+ {"id":"p83","name":"Rashid","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p28"],"bio":""},
+ {"id":"p84","name":"Harun Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p28","p83"],"spouses":[],"bio":""},
+ {"id":"p85","name":"Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p28","p83"],"spouses":[],"bio":""},
+ {"id":"p86","name":"Khurshi","g":"f","born":1885,"died":1935,"deceased":true,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p87"],"bio":""},
+ {"id":"p87","name":"Ismail Yetoo","g":"m","born":1885,"died":1930,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p92","p93"],"spouses":["p86","p88"],"bio":"Ismail Itoo married Khurshi, gave birth to Mukhti. Khurshi died and Ismail Yetoo married Farzi.\nKhurshi was daughter of Ramzan Shekh of Sopar.\n\nFarzi was daughter of Rahim Dar. a less know person from Vessu."},
+ {"id":"p88","name":"Farzi Yetoo","g":"f","born":1890,"died":1940,"deceased":true,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p87"],"bio":""},
+ {"id":"p89","name":"Qadir Yetoo","g":"m","born":1915,"died":1933,"deceased":true,"place":"Vessu","diedPlace":"Vessu","job":"","parents":["p87","p86"],"spouses":[],"bio":"Qadir died at 18, after two years of marriage. He had married Saja from Khandipura\n\nHe expired while cutting a popular tree."},
+ {"id":"p90","name":"Jana","g":"f","born":1930,"died":null,"deceased":false,"place":"Vessu","diedPlace":"","job":"Housewife","parents":["p87","p88"],"spouses":[],"bio":""},
+ {"id":"p91","name":"Ghulam Hasan","g":"m","born":1935,"died":1983,"deceased":true,"place":"Vessu","diedPlace":"Vessu","job":"","parents":["p87","p88"],"spouses":[],"bio":"Ghulam Hasan died while cutting a popular tree."},
+ {"id":"p92","name":"Karim Yetoo","g":"m","born":1860,"died":null,"deceased":false,"place":"Vessu","diedPlace":"","job":"","parents":["p97","p98"],"spouses":["p93","p94"],"bio":"Karim Itoo was a very renowned person. He used to travel mostly on a horse. He is still remembered as the founder of Karim Itoo's clan.\n\nAssociated with Vessu."},
+ {"id":"p93","name":"Name not known","g":"f","born":1870,"died":null,"deceased":true,"place":"Achhabal","diedPlace":"Vessu","job":"Housewife","parents":[],"spouses":["p92"],"bio":"First wife (name not known) of Karim Yetoo died after giving birth to Ismail Itoo. Ismail was brought up by Karim Yetoo next wife Khadim Ded."},
+ {"id":"p94","name":"Khadim Ded","g":"f","born":null,"died":null,"deceased":true,"place":"Bachoora","diedPlace":"Vessu","job":"","parents":[],"spouses":["p92"],"bio":"Khadim Ded one of the six daugthers of Ahad Mir from Bachoora. She adopted Ahad Bhat, son of her sister Saba. Saba was married to Ahmad Bhat from Khanyar Srinagar.  \nKhadim Ded was a very pious lady. She wsa also very active and vitty. Mukhti used to talk more about Khadim ded (grandmother) than her own mother, who had died young.\n\nHer mother was from Sugandar Gund Chrad. (Caste Lone)"},
+ {"id":"p95","name":"Bhat","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p96"],"bio":""},
+ {"id":"p96","name":"Bhat","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p95"],"bio":""},
+ {"id":"p97","name":"Ahmad Itoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":["p98"],"bio":""},
+ {"id":"p98","name":"Name not known","g":"f","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p97"],"bio":""},
+ {"id":"p99","name":"Mohammad Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p97","p98"],"spouses":[],"bio":""},
+ {"id":"p100","name":"Rasool Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p97","p98"],"spouses":[],"bio":""},
+ {"id":"p101","name":"Wazir Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p97","p98"],"spouses":[],"bio":""},
+ {"id":"p102","name":"Rehmat Yetoo","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p97","p98"],"spouses":[],"bio":"Remat was married to Razaq Khandey as ghar jamayi"},
+ {"id":"p103","name":"Iyei Yetoo","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p109","p110"],"spouses":["p104"],"bio":""},
+ {"id":"p104","name":"Name not known","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p103"],"bio":""},
+ {"id":"p105","name":"Sidiq Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan"},
+ {"id":"p106","name":"Lassu Itoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":[],"bio":"An ancestor of Mugdam clan. He could have been the head of village vessu"},
+ {"id":"p107","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":true,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":[],"bio":""},
+ {"id":"p108","name":"Rahim","g":"m","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":["p103","p104"],"spouses":[],"bio":"He died without giving birth to any child"},
+ {"id":"p109","name":"Mugi Yetoo","g":"m","born":null,"died":null,"deceased":true,"place":"Achhabal","diedPlace":"Vessu","job":"","parents":[],"spouses":["p110"],"bio":"Nothing is known about his parents. History of Yetoo Clans in village Vessu starts from him only. It is generally believed that he came from Thajwara Achhabal and settled in Vessu. This belief is also supported by the fact that Yetoo,s also live in Thajwar Achhabal. This is also a know fact that Karim Yetoo's first wife was from same place."},
+ {"id":"p110","name":"Name not known","g":"f","born":null,"died":null,"deceased":false,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p109"],"bio":""}
+];}
+
+/* ================= storage ================= */
+const KEY='itoo-family-tree-v2', SAMPLE_KEY='itoo-family-tree-sample-v2';
+const THIS_YEAR=new Date().getFullYear();
+const yr=v=>{const n=parseInt(v,10);return Number.isFinite(n)?n:null};
+function norm(p){
+  return {id:String(p.id), name:String(p.name||'Unnamed'), g:p.g==='f'?'f':'m',
+    born:yr(p.born), died:yr(p.died), deceased:p.deceased!=null?!!p.deceased:p.died!=null,
+    parents:Array.isArray(p.parents)?p.parents.filter(Boolean):[],
+    spouses:Array.isArray(p.spouses)?p.spouses.filter(Boolean):(p.spouse?[p.spouse]:[]),
+    bio:String(p.bio||''), photo:p.photo||null,
+    place:String(p.place||''), diedPlace:String(p.diedPlace||''), job:String(p.job||'')};
+}
+let P=[], isSample=false, BY={};
+function reindex(){BY=Object.fromEntries(P.map(p=>[p.id,p]))}
+function cleanLinks(){ // drop links that point to missing people
+  P.forEach(p=>{p.parents=p.parents.filter(i=>BY[i]&&i!==p.id).slice(0,2);p.spouses=[...new Set(p.spouses.filter(i=>BY[i]&&i!==p.id))]});
+}
+function persist(){
+  try{localStorage.setItem(KEY,JSON.stringify(P));localStorage.setItem(SAMPLE_KEY,isSample?'1':'0');return true}
+  catch(e){toast('Could not save. This browser’s storage is full. Remove some photos or download a backup.');return false}
+}
+function loadAll(){
+  try{
+    const raw=localStorage.getItem(KEY);
+    if(raw){P=JSON.parse(raw).map(norm);isSample=localStorage.getItem(SAMPLE_KEY)==='1';reindex();cleanLinks();return}
+  }catch(e){}
+  P=seed().map(norm);isSample=false;reindex();cleanLinks();
+}
+loadAll();
+
+/* ================= helpers ================= */
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kids=id=>P.filter(c=>c.parents.includes(id));
+const isHalf=(a,b)=>!(a.parents.length===b.parents.length&&a.parents.every(x=>b.parents.includes(x)));
+const siblings=p=>P.filter(o=>o.id!==p.id&&o.parents.some(x=>p.parents.includes(x)));
+const gone=p=>p.deceased;
+const age=p=>{ if(p.born==null) return null; const end=gone(p)?p.died:THIS_YEAR; return end==null?null:end-p.born };
+const years=p=>{
+  if(gone(p)) return (p.born==null&&p.died==null)?'Passed away':`${p.born??'?'} – ${p.died??'?'}`;
+  return p.born!=null?`Born ${p.born}`:'';
+};
+const sub=p=>{const y=years(p),a=age(p); return gone(p)?(y||'Passed away'):(p.born!=null?`Born ${p.born} · ${a} years`:'Dates not added')};
+const first=p=>p.name.split(' ')[0];
+function descendants(id){const out=new Set(),q=[id];while(q.length){const c=q.pop();kids(c).forEach(k=>{if(!out.has(k.id)){out.add(k.id);q.push(k.id)}})}return out}
+function genMap(){
+  const g={};
+  const get=(p,seen)=>{
+    if(g[p.id]!=null) return g[p.id];
+    if(seen.has(p.id)) return 0; seen.add(p.id);
+    const ps=p.parents.map(i=>BY[i]).filter(Boolean);
+    let v;
+    if(ps.length) v=Math.max(...ps.map(x=>get(x,seen)))+1;
+    else{const sp=p.spouses.map(i=>BY[i]).find(s=>s&&s.parents.length); v=sp?get(sp,seen):0}
+    return g[p.id]=v;
+  };
+  P.forEach(p=>get(p,new Set()));
+  return g;
+}
+const byBorn=(a,b)=>(a.born??9999)-(b.born??9999)||a.name.localeCompare(b.name);
+const rootId=()=>{if(!P.length)return null;const g=genMap();return [...P].sort((a,b)=>g[a.id]-g[b.id]||byBorn(a,b))[0].id};
+let toastT;
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),3200)}
+
+/* ================= avatar ================= */
+function avatar(p,size){
+  const cls='av'+(gone(p)?' gone':'');
+  const st=size?` style="--s:${size}px"`:'';
+  const dot='<span class="dot"></span>';
+  if(p.photo) return `<span class="${cls}"${st}><img src="${esc(p.photo)}" alt="Photo of ${esc(p.name)}">${dot}</span>`;
+  const m=p.g==='m';
+  const bg=m?'#7FA3C8':'#D98BAE', fg='#FFFFFF';
+  const hair=m?'':`<path d="M30 47c0-17 8-26 20-26s20 9 20 26c0 9 2 15 5 20H25c3-5 5-11 5-20z" fill="#F7D5E4"/>`;
+  return `<span class="${cls}"${st}><svg viewBox="0 0 100 100" role="img" aria-label="${m?'Male':'Female'} placeholder portrait">
+    <rect width="100" height="100" fill="${bg}"/>${hair}
+    <path d="M18 100c0-17 12-26 32-26s32 9 32 26z" fill="${fg}" ${m?'':`stroke="${bg}" stroke-width="2.500"`}/>
+    <circle cx="50" cy="${m?40:43}" r="${m?15:13}" fill="${fg}"/>
+  </svg>${dot}</span>`;
+}
+
+/* ================= list ================= */
+const listEl=document.getElementById('list'), qEl=document.getElementById('q');
+function renderList(cur){
+  const q=qEl.value.trim().toLowerCase();
+  document.getElementById('sampleNote').innerHTML=isSample?`<p class="note">This is a sample family. Edit it to try things out, or <button type="button" id="noteEmpty">start your own empty tree</button>.</p>`:'';
+  if(!P.length){listEl.innerHTML=`<div class="empty"><b>Your tree is empty</b>Add the first person to begin. Then add their spouse, parents and children from their page.</div>`;return}
+  const g=genMap(), max=Math.max(...Object.values(g)), rows=[]; let any=false;
+  for(let n=0;n<=max;n++){
+    const ppl=P.filter(p=>g[p.id]===n&&p.name.toLowerCase().includes(q)).sort(byBorn);
+    if(!ppl.length)continue; any=true;
+    rows.push(`<section class="gen"><h2>Generation ${n+1}</h2>${ppl.map(p=>`
+      <button class="row" data-id="${p.id}" ${p.id===cur?'aria-current="true"':''}>
+        ${avatar(p,48)}
+        <span class="meta"><div class="nm">${esc(p.name)}</div><div class="sub">${esc(sub(p))}</div></span>
+      </button>`).join('')}</section>`);
+  }
+  listEl.innerHTML=any?rows.join(''):`<p class="empty">No one matches “${esc(qEl.value)}”. Check the spelling or clear the search.</p>`;
+}
+
+/* ================= person page ================= */
+const tile=(p,rel)=>`<button class="tile" data-id="${p.id}" aria-label="${esc(p.name)}, ${rel}">
+  ${avatar(p,60)}<span class="rel">${rel}</span><span class="nm">${esc(p.name)}</span><span class="yr">${esc(years(p))}</span></button>`;
+const sec=(arr,none)=>arr.length?`<div class="grid">${arr.join('')}</div>`:`<p class="none-line">${none}</p>`;
+const head=(t,btn)=>`<div class="sec-head"><h3 class="sec-title">${t}</h3>${btn||''}</div>`;
+const addBtn=(kind,label)=>`<button class="addlink" type="button" data-add="${kind}">+ ${label}</button>`;
+
+/* visual tree: parents above, brothers and sisters beside, children below */
+const fnode=(p,me,tag,cls)=>`<button class="ft-node${me?' me':''}${cls?' '+cls:''}" ${me?'disabled aria-current="true"':`data-id="${p.id}"`} aria-label="${esc(p.name)}${tag?', '+tag:''}${me?' (this person)':''}">${avatar(p,44)}<span class="n">${esc(p.name)}</span>${tag?`<span class="tag">${tag}</span>`:''}</button>`;
+function treeHTML(p,par,sps,sib,ch){
+  const link='<span class="ft-link" aria-hidden="true"></span>';
+  const couple=html=>`<div class="ft-couple">${html}</div>`;
+  const parents=par.length?couple(par.map(x=>fnode(x,false,x.g==='m'?'Father':'Mother')).join(link))+'<span class="ft-stem"></span>':'';
+  const ord=['First','Second','Third','Fourth','Fifth'];
+  const spNode=(x,i)=>fnode(x,false,(sps.length>1?ord[i]+' ':'')+(x.g==='m'?(sps.length>1?'husband':'Husband'):(sps.length>1?'wife':'Wife')),'sp');
+  const meNode=fnode(p,true);
+  const parts=sps.length>1?[spNode(sps[0],0),meNode,...sps.slice(1).map((x,i)=>spNode(x,i+1))]:[meNode,...sps.map(spNode)];
+  const unit=`<div class="ft-item">${sps.length?couple(parts.join(link)):`<div class="ft-row">${meNode}</div>`}</div>`;
+  const older=sib.filter(x=>byBorn(x,p)<0), younger=sib.filter(x=>byBorn(x,p)>=0);
+  const item=x=>`<div class="ft-item">${fnode(x)}</div>`;
+  const kidsRow=ch.length?`<span class="ft-stem"></span><div class="ft-row">${ch.map(item).join('')}</div>`:'';
+  const legend=`<p class="ft-legend"><span><i class="g"></i>Husband and wife</span><span><i class="b"></i>Brothers, sisters and children</span></p>`;
+  return `<div class="ftwrap" id="ftwrap"><div class="ft">${parents}<div class="ft-row">${older.map(item).join('')}${unit}${younger.map(item).join('')}</div>${kidsRow}</div></div>${legend}`;
+}
+
+function renderPerson(p){
+  const par=p.parents.map(i=>BY[i]).filter(Boolean);
+  const sps=p.spouses.map(i=>BY[i]).filter(Boolean);
+  const ch=kids(p.id).sort(byBorn), sib=siblings(p).sort(byBorn);
+  const ord=['First','Second','Third','Fourth','Fifth'];
+  const spLabel=(x,i)=>{const w=x.g==='m'?'husband':'wife';return sps.length>1?`${ord[i]||i+1+'th'} ${w}`:w[0].toUpperCase()+w.slice(1)};
+  const half=x=>isHalf(p,x);
+  const a=age(p);
+  const status=gone(p)?`Passed away${p.died!=null?' in '+p.died:''}${a!=null?', aged '+a:''}`:(a!=null?`Living, ${a} years old`:'Living');
+  const bioHTML=p.bio?`<p>${esc(p.bio)}</p>`:`<p class="none">No bio has been written for ${esc(first(p))} yet. Use “Edit details” to add one.</p>`;
+  return `
+  <div class="hero">
+    ${avatar(p)}
+    <h2>${esc(p.name)}</h2>
+    <div><span class="status${gone(p)?' gone':''}"><i></i>${esc(status)}</span></div>
+  </div>
+  <div class="sheet"><div class="inner">
+    ${head('Family tree')}
+    ${treeHTML(p,par,sps,sib,ch)}
+    <div class="cols">
+    <div class="col-a">
+    <div class="facts">
+      <div class="fact"><span>Born</span><b>${[p.born,p.place].filter(Boolean).map(esc).join(', ')||'Not added'}</b></div>
+      <div class="fact"><span>${gone(p)?'Died':'Status'}</span><b>${gone(p)?([p.died,p.diedPlace].filter(Boolean).map(esc).join(', ')||'Not added'):'Living'}</b></div>
+      ${p.job?`<div class="fact"><span>Work</span><b>${esc(p.job)}</b></div>`:''}
+      <div class="fact"><span>${sps.length>1?'Spouses':'Spouse'}</span><b>${sps.length?sps.map(x=>esc(first(x))).join(' and '):'None listed'}</b></div>
+      <div class="fact"><span>Children</span><b>${ch.length||'None listed'}</b></div>
+    </div>
+    ${head('About '+esc(first(p)),`<button class="addlink" type="button" data-edit="${p.id}">Edit details</button>`)}
+    <div class="bio">${bioHTML}</div>
+    <div class="legend"><span><i class="l"></i>Living</span><span><i class="d"></i>Passed away</span></div>
+    </div>
+    <div class="col-b">
+    ${head(sps.length>1?'Spouses':'Spouse',addBtn('spouse',sps.length?'Add another spouse':'Add spouse'))}
+    ${sec(sps.map((x,i)=>tile(x,spLabel(x,i))),'No spouse listed.')}
+    ${head('Parents',par.length<2?addBtn('parent','Add parent'):'')}
+    ${sec(par.map(x=>tile(x,x.g==='m'?'Father':'Mother')),'No parents listed.')}
+    ${head('Brothers and sisters',p.parents.length?addBtn('sibling','Add brother or sister'):'')}
+    ${sec(sib.map(x=>tile(x,(half(x)?'Half-':'')+(x.g==='m'?(half(x)?'brother':'Brother'):(half(x)?'sister':'Sister')))),p.parents.length?'No brothers or sisters listed.':'Add a parent first, then brothers and sisters can be linked.')}
+    ${head('Sons and daughters',addBtn('child','Add son or daughter'))}
+    ${sec(ch.map(x=>tile(x,x.g==='m'?'Son':'Daughter')),'No sons or daughters listed.')}
+    <p class="hint">Tap anyone in the tree or the lists to open their page.</p>
+    </div>
+    </div>
+  </div></div>`;
+}
+
+/* ================= routing ================= */
+const isWide=()=>matchMedia('(min-width:900px)').matches;
+const detail=document.getElementById('detail');
+const curId=()=>{const m=location.hash.match(/^#\/p\/(.+)$/);return m&&BY[m[1]]?m[1]:null};
+function route(){
+  let id=curId();
+  if(!id&&isWide()) id=rootId();
+  document.body.dataset.view=id?'person':'list';
+  renderList(id);
+  document.getElementById('count').textContent=`${P.length} people · ${P.filter(p=>!gone(p)).length} living`;
+  if(id){
+    const p=BY[id];
+    detail.innerHTML=renderPerson(p);
+    document.getElementById('crumb').innerHTML=`<b>${esc(p.name)}</b>`;
+    document.title=p.name+' · Qom-i-ITOO Vessu';
+    detail.scrollTop=0;scrollTo(0,0);
+    const fw=document.getElementById('ftwrap'),me=fw&&fw.querySelector('.me');
+    if(me) fw.scrollLeft=me.offsetLeft+me.offsetWidth/2-fw.clientWidth/2;
+  }else{
+    detail.innerHTML=isWide()?`<div class="welcome"><div><b>Start your family tree</b>Add the first person from the list on the left.</div></div>`:'';
+    document.title='Qom-i-ITOO Vessu family tree';
+  }
+}
+function go(id){ if(location.hash==='#/p/'+id) route(); else location.hash='#/p/'+id }
+
+/* ================= editor ================= */
+const ed=document.getElementById('editor');
+let FORM=null;
+const opt=(p,sel)=>`<option value="${p.id}"${sel===p.id?' selected':''}>${esc(p.name)}${p.born!=null?' ('+p.born+')':''}</option>`;
+
+function openEditor({id=null,prefill={},ctx=null,title}){
+  const cur=id?BY[id]:null;
+  const d=cur?{...cur}:{name:'',g:'m',born:null,died:null,deceased:false,bio:'',photo:null,parents:[],spouses:[],...prefill};
+  FORM={id,ctx,photo:d.photo||null};
+  const blocked=new Set([id].filter(Boolean)); if(id) descendants(id).forEach(x=>blocked.add(x));
+  const fa=d.parents.find(x=>BY[x]?.g==='m')||'', mo=d.parents.find(x=>BY[x]?.g==='f')||'';
+  const pool=P.filter(p=>!blocked.has(p.id)).sort((a,b)=>a.name.localeCompare(b.name));
+  const spPool=P.filter(p=>p.id!==id).sort((a,b)=>a.name.localeCompare(b.name));
+  const spRow=sel=>`<div class="sprow"><select aria-label="Spouse"><option value="">Choose a person</option>${spPool.map(p=>opt(p,sel)).join('')}</select><button class="x" type="button" data-rmsp aria-label="Remove this spouse">×</button></div>`;
+  ed.innerHTML=`<form novalidate>
+    <div class="dhead"><h2 id="edTitle">${esc(title||(id?'Edit '+first(cur):'Add a person'))}</h2><button class="dclose" type="button" data-close aria-label="Close without saving">×</button></div>
+    <div class="dbody">
+      <div class="photo"><div id="pv"></div>
+        <div class="btns">
+          <button class="btn ghost" type="button" id="photoPick">Choose photo</button>
+          <input id="photoIn" type="file" accept="image/*" hidden>
+          <button class="btn ghost" type="button" id="photoRm">Remove photo</button>
+        </div>
+      </div>
+      <div class="fld"><label for="fName">Full name</label><input id="fName" type="text" value="${esc(d.name)}" autocomplete="off" required></div>
+      <div class="fld"><span class="lbl" id="gl">Gender</span>
+        <div class="seg" role="radiogroup" aria-labelledby="gl">
+          <input type="radio" name="g" id="gm" value="m"${d.g==='m'?' checked':''}><label for="gm">Male</label>
+          <input type="radio" name="g" id="gf" value="f"${d.g==='f'?' checked':''}><label for="gf">Female</label>
+        </div></div>
+      <div class="fld"><label for="fBorn">Year of birth</label><input id="fBorn" type="number" inputmode="numeric" min="1000" max="${THIS_YEAR}" value="${d.born??''}" placeholder="For example 1950"><small>Leave empty if you don’t know it.</small></div>
+      <div class="fld"><label for="fPlace">Place of birth</label><input id="fPlace" type="text" value="${esc(d.place||'')}" autocomplete="off"></div>
+      <div class="fld"><label for="fJob">Work</label><input id="fJob" type="text" value="${esc(d.job||'')}" autocomplete="off" placeholder="For example teacher, farmer, housewife"></div>
+      <div class="fld"><span class="lbl" id="sl">Living or passed away</span>
+        <div class="seg" role="radiogroup" aria-labelledby="sl">
+          <input type="radio" name="st" id="sLive" value="live"${d.deceased?'':' checked'}><label for="sLive">Living</label>
+          <input type="radio" name="st" id="sGone" value="gone"${d.deceased?' checked':''}><label for="sGone">Passed away</label>
+        </div></div>
+      <div class="fld" id="diedWrap"${d.deceased?'':' hidden'}><label for="fDied">Year of death</label><input id="fDied" type="number" inputmode="numeric" min="1000" max="${THIS_YEAR}" value="${d.died??''}" placeholder="For example 2009"></div>
+      <div class="fld" id="diedPlaceWrap"${d.deceased?'':' hidden'}><label for="fDiedPlace">Place of death</label><input id="fDiedPlace" type="text" value="${esc(d.diedPlace||'')}" autocomplete="off"></div>
+      <div class="fld"><label for="fBio">Bio</label><textarea id="fBio" placeholder="Where they lived, what they did, what the family remembers about them.">${esc(d.bio)}</textarea></div>
+      <div class="group"><h3>Family links</h3>
+        <div class="fld"><label for="fFa">Father</label><select id="fFa"><option value="">Not listed</option>${pool.filter(p=>p.g==='m').map(p=>opt(p,fa)).join('')}</select></div>
+        <div class="fld"><label for="fMo">Mother</label><select id="fMo"><option value="">Not listed</option>${pool.filter(p=>p.g==='f').map(p=>opt(p,mo)).join('')}</select></div>
+        <div class="fld"><span class="lbl">Spouses</span><div id="spList">${d.spouses.filter(x=>BY[x]).map(spRow).join('')}</div>
+          <button class="btn ghost" type="button" id="spAdd">+ Add a spouse</button><small>Add more than one if needed. The link is added on their page too.</small></div>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+    </div>
+    <div class="dfoot">
+      ${id?'<button class="btn danger" type="button" id="del">Delete</button>':''}
+      <button class="btn ghost" type="button" data-close>Cancel</button>
+      <button class="btn primary" type="submit">Save</button>
+    </div></form>`;
+  const $=s=>ed.querySelector(s);
+  const preview=()=>{$('#pv').innerHTML=avatar({name:$('#fName').value||'New person',g:ed.querySelector('input[name=g]:checked').value,photo:FORM.photo,deceased:false},88)};
+  preview();
+  ed.querySelectorAll('input[name=g]').forEach(r=>r.onchange=preview);
+  $('#fName').oninput=preview;
+  ed.querySelectorAll('input[name=st]').forEach(r=>r.onchange=()=>{const h=ed.querySelector('input[name=st]:checked').value!=='gone';$('#diedWrap').hidden=h;$('#diedPlaceWrap').hidden=h});
+  $('#photoIn').onchange=async e=>{
+    const f=e.target.files[0]; if(!f)return;
+    try{FORM.photo=await resizeImage(f);preview()}catch(_){$('#err').textContent='That file could not be read as a picture. Choose a JPG or PNG photo.'}
+    e.target.value='';
+  };
+  $('#photoPick').onclick=()=>$('#photoIn').click();
+  $('#photoRm').onclick=()=>{FORM.photo=null;preview()};
+  $('#spAdd').onclick=()=>{$('#spList').insertAdjacentHTML('beforeend',spRow(''));$('#spList').lastElementChild.querySelector('select').focus()};
+  $('#spList').onclick=e=>{const b=e.target.closest('[data-rmsp]');if(b)b.parentElement.remove()};
+  if(id) $('#del').onclick=()=>{
+    if(!confirm(`Delete ${cur.name}? They will be removed from the tree. Their children stay in the tree but are no longer linked to them.`))return;
+    deletePerson(id);ed.close();
+  };
+  ed.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>ed.close());
+  $('form').onsubmit=e=>{e.preventDefault();submitForm()};
+  ed.showModal();
+  if(!id) $('#fName').focus();
+}
+
+function submitForm(){
+  const $=s=>ed.querySelector(s), err=m=>{$('#err').textContent=m;$('#err').scrollIntoView({block:'nearest'})};
+  const name=$('#fName').value.trim();
+  if(!name){err('Enter a name.');$('#fName').focus();return}
+  const bornRaw=$('#fBorn').value.trim(), gone_=ed.querySelector('input[name=st]:checked').value==='gone';
+  const diedRaw=gone_?$('#fDied').value.trim():'';
+  const okYear=v=>v===''||(/^\d{4}$/.test(v)&&+v<=THIS_YEAR);
+  if(!okYear(bornRaw)){err('Enter the year of birth as four digits, or leave it empty.');$('#fBorn').focus();return}
+  if(!okYear(diedRaw)){err('Enter the year of death as four digits, or leave it empty.');$('#fDied').focus();return}
+  const born=bornRaw===''?null:+bornRaw, died=diedRaw===''?null:+diedRaw;
+  if(born!=null&&died!=null&&died<born){err('The year of death can’t be before the year of birth.');$('#fDied').focus();return}
+  const spouses=[...new Set([...ed.querySelectorAll('#spList select')].map(s=>s.value).filter(Boolean))];
+  const fa=$('#fFa').value, mo=$('#fMo').value;
+  const data={name,g:ed.querySelector('input[name=g]:checked').value,born,died,deceased:gone_,bio:$('#fBio').value.trim(),photo:FORM.photo,place:$('#fPlace').value.trim(),job:$('#fJob').value.trim(),diedPlace:gone_?$('#fDiedPlace').value.trim():'',
+              parents:[fa,mo].filter(Boolean),spouses};
+  const saved=savePerson(data,FORM.id,FORM.ctx);
+  if(!saved)return;
+  ed.close();
+  toast(FORM.id?'Saved.':`${first(saved)} added.`);
+}
+
+function savePerson(data,id,ctx){
+  const snapshot=JSON.stringify(P);
+  let p;
+  if(id){p=BY[id];Object.assign(p,{name:data.name,g:data.g,born:data.born,died:data.died,deceased:data.deceased,bio:data.bio,photo:data.photo,place:data.place,diedPlace:data.diedPlace,job:data.job,parents:data.parents})}
+  else{
+    const slug=data.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'person';
+    p={id:slug+'-'+Math.random().toString(36).slice(2,6),name:data.name,g:data.g,born:data.born,died:data.died,deceased:data.deceased,bio:data.bio,photo:data.photo,place:data.place,diedPlace:data.diedPlace,job:data.job,parents:data.parents,spouses:[]};
+    P.push(p);BY[p.id]=p;
+  }
+  // spouses are two-way
+  (p.spouses||[]).filter(x=>!data.spouses.includes(x)).forEach(x=>{if(BY[x])BY[x].spouses=BY[x].spouses.filter(s=>s!==p.id)});
+  data.spouses.forEach(x=>{const o=BY[x];if(o&&!o.spouses.includes(p.id))o.spouses.push(p.id)});
+  p.spouses=data.spouses;
+  // "Add parent" from a child's page: link the new person as that child's parent
+  if(ctx&&ctx.childId&&BY[ctx.childId]){
+    const c=BY[ctx.childId];
+    if(!c.parents.includes(p.id)&&c.parents.length<2){
+      c.parents.push(p.id);
+      c.parents.forEach(o=>{if(o!==p.id&&BY[o]&&!BY[o].spouses.includes(p.id)&&!p.spouses.length){BY[o].spouses.push(p.id);p.spouses.push(o)}});
+    }
+  }
+  isSample=false;
+  if(!persist()){P=JSON.parse(snapshot).map(norm);reindex();return null}
+  go(ctx&&ctx.returnTo?ctx.returnTo:p.id);
+  return p;
+}
+
+function deletePerson(id){
+  P=P.filter(p=>p.id!==id);reindex();
+  P.forEach(p=>{p.parents=p.parents.filter(x=>x!==id);p.spouses=p.spouses.filter(x=>x!==id)});
+  isSample=false;persist();
+  location.hash='#/';route();
+  toast('Person deleted.');
+}
+
+/* square crop of the photo, centred slightly high so faces stay in frame */
+function resizeImage(file,max=360){
+  return new Promise((res,rej)=>{
+    const url=URL.createObjectURL(file), img=new Image();
+    img.onload=()=>{
+      const side=Math.min(img.width,img.height), sx=(img.width-side)/2, sy=(img.height-side)*(img.height>img.width?.25:.5);
+      const c=document.createElement('canvas');c.width=c.height=Math.min(max,side);
+      c.getContext('2d').drawImage(img,sx,sy,side,side,0,0,c.width,c.height);
+      URL.revokeObjectURL(url);res(c.toDataURL('image/jpeg',.82));
+    };
+    img.onerror=()=>{URL.revokeObjectURL(url);rej(new Error('bad image'))};
+    img.src=url;
+  });
+}
+
+/* ================= menu: backup, restore, reset ================= */
+const menu=document.getElementById('menu');
+function replaceAll(list,sample){P=list.map(norm);reindex();cleanLinks();isSample=sample;persist();location.hash='#/';route()}
+document.getElementById('menuBtn').onclick=()=>menu.showModal();
+menu.querySelector('[data-close]').onclick=()=>menu.close();
+document.getElementById('mExport').onclick=()=>{
+  const blob=new Blob([JSON.stringify({app:'itoo-family-tree',version:1,people:P},null,1)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='family-tree-backup-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  menu.close();toast('Backup downloaded.');
+};
+document.getElementById('mImport').onclick=()=>document.getElementById('importFile').click();
+document.getElementById('importFile').onchange=async e=>{
+  const f=e.target.files[0];e.target.value='';if(!f)return;
+  try{
+    const j=JSON.parse(await f.text()), list=Array.isArray(j)?j:j.people;
+    if(!Array.isArray(list)||list.some(p=>!p||!p.id||!p.name))throw 0;
+    if(!confirm(`Load ${list.length} people from this file? This replaces the tree currently in this browser.`))return;
+    replaceAll(list,false);menu.close();toast('Backup loaded.');
+  }catch(_){toast('That file is not a family tree backup. Choose a file you downloaded from this site.')}
+};
+const startEmpty=()=>{ if(confirm('Remove everyone and start an empty tree? Download a backup first if you want to keep the current people.')){replaceAll([],false);menu.close()} };
+document.getElementById('mEmpty').onclick=startEmpty;
+document.getElementById('mSample').onclick=()=>{ if(confirm('Replace the current tree with the original family list? Changes you made will be lost.')){replaceAll(seed(),false);menu.close()} };
+
+/* ================= events ================= */
+document.addEventListener('click',e=>{
+  if(e.target.id==='noteEmpty'){startEmpty();return}
+  const add=e.target.closest('[data-add]');
+  if(add){
+    const p=BY[curId()||rootId()]; if(!p)return;
+    const k=add.dataset.add;
+    if(k==='spouse') openEditor({prefill:{g:p.g==='m'?'f':'m',spouses:[p.id]},ctx:{returnTo:p.id},title:`Add a spouse for ${first(p)}`});
+    if(k==='parent'){
+      const other=p.parents.map(i=>BY[i]).filter(Boolean)[0];
+      openEditor({prefill:{g:other?(other.g==='m'?'f':'m'):'m',spouses:other?[other.id]:[]},ctx:{childId:p.id,returnTo:p.id},title:`Add a parent of ${first(p)}`});
+    }
+    if(k==='sibling') openEditor({prefill:{parents:[...p.parents]},ctx:{returnTo:p.id},title:`Add a brother or sister of ${first(p)}`});
+    if(k==='child'){
+      const sp=p.spouses.length===1?BY[p.spouses[0]]:null;
+      const pa=[p.id,sp&&sp.id].filter(Boolean);
+      openEditor({prefill:{parents:pa},ctx:{returnTo:p.id},title:`Add a son or daughter of ${first(p)}`});
+    }
+    return;
+  }
+  const edit=e.target.closest('[data-edit]'); if(edit){openEditor({id:edit.dataset.edit});return}
+  const t=e.target.closest('[data-id]'); if(t) go(t.dataset.id);
+});
+document.getElementById('addPerson').onclick=()=>openEditor({});
+document.getElementById('back').onclick=()=>{history.length>1?history.back():location.hash='#/'};
+document.getElementById('home').onclick=()=>{ if(isWide()){const r=rootId();r?go(r):route()}else{location.hash='#/'} };
+qEl.addEventListener('input',()=>renderList(curId()));
+addEventListener('hashchange',route);
+addEventListener('resize',()=>{ if(isWide()&&!curId()) route() });
+[ed,menu].forEach(d=>d.addEventListener('click',e=>{ if(e.target===d) d.close() })); /* tap outside to close */
+route();
+</script>
+</body>
+</html>

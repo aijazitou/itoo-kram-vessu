@@ -60,6 +60,22 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] Turn off the internet, save a change: a clear error appears, and the next change retries.
 - [ ] "Sign out of admin" hides the edit buttons again.
 - [ ] The token is not present in any repository file.
+- [ ] The ADMIN_KEY is not present in any repository file.
+
+## Suggestions and approval (needs the Worker set up)
+
+- [ ] A visitor sees "Member sign-in" and no add or edit buttons.
+- [ ] A wrong member code is refused with a clear message.
+- [ ] A correct code signs the member in and shows the add and edit buttons. There is no Delete button, no photo buttons, and the Save button says "Send for approval".
+- [ ] A new person with no connection is refused in the form.
+- [ ] After a member sends a suggestion, the tree is unchanged and no commit appears on GitHub.
+- [ ] As admin, the menu button shows a dot and "Review suggestions (N)".
+- [ ] Each card says who sent it and what would change. No birth year is shown.
+- [ ] Approve adds or edits the person, creates one commit to `data/tree.json`, and the card disappears.
+- [ ] Reject removes the card and changes nothing.
+- [ ] "Member codes" can create, copy and remove a code. A removed code stops working.
+- [ ] If saving to GitHub fails during approval, the suggestion stays in the list.
+- [ ] With `WORKER_URL` empty, the site works as before and shows no member options.
 
 ## Connection rule
 

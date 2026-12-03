@@ -12,6 +12,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - `tree.html`: the family tree (person pages, editing, menu). Opens on the home person. It contains no family data.
 - `data/tree.json`: the family data. This is the single source of truth. The site loads it when it opens.
 - `style.css`: styling for `tree.html`.
+- `worker/worker.js`: the Cloudflare Worker that holds suggestions waiting for approval. `worker/SETUP.md` explains how to set it up.
 - `family-tree-backup.json`: an older copy of the family data, kept as a spare.
 - No build step. The site must be opened from a web address (GitHub Pages), because it loads `data/tree.json`; it does not work when opened as a file.
 
@@ -82,6 +83,18 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - Photos are stored inside `data/tree.json` as small pictures (about 360 pixels). Keep them small. If the file grows past about 1 MB, move photos to separate files.
 - Planned next step: when more people need to add details, use an approval flow (a small relay that creates a request for the admin to approve) and keep the same data file.
 
+## Suggestions and approval
+
+- Family members can suggest changes only if the admin gave them a personal member code. One code per person. The admin can remove a code at any time.
+- Members can suggest a new person or an edit of details. They cannot delete anyone, load backups, or add photos. Photos are never sent with a suggestion; the admin adds them.
+- A suggestion never changes the tree. It waits in a private list on Cloudflare (Workers KV) until the admin approves it. Only the admin can approve or reject.
+- Approving applies the change in the admin's browser and saves it to `data/tree.json` with the admin's GitHub token. The Worker never receives that token. The Worker uses a separate secret, ADMIN_KEY, for the review list and member codes.
+- The connection rule applies to suggestions too. The Worker refuses a new person with no parent, spouse or child link, and the admin's approval checks it again against the current tree. A suggestion that points to someone who is no longer in the tree cannot be approved and must be rejected.
+- The review screen does not show anyone's year of birth. For edits it only says that the year of birth changed.
+- A suggestion is kept (not deleted) if saving to GitHub fails during approval.
+- Everything uses free plans only: GitHub Pages and Cloudflare Workers and KV. Do not add anything that needs a paid plan.
+- `WORKER_URL` in `tree.html` is empty until the Worker exists. While it is empty, the site works as before and members cannot sign in.
+
 ## Writing rules
 
 - Plain, short sentences. Sentence case. Buttons say what they do.
@@ -105,6 +118,5 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 ## Open items
 
 - Privacy (private repository and Cloudflare Access): ON HOLD by the owner's decision, to keep the project simple for now. It is not dropped. Revisit it before adding sensitive details, before many people use the site, or when the approval flow is built. Until then, do not add anything to the tree that the owner would not be comfortable having public.
-- Sign-in with Cloudflare Access (owner will set up later).
-- Shared online tree with approval of new people (not built yet).
-- "Suggest a change" button (not built yet).
+- Cloudflare Access sign-in for the whole site (part of the privacy item above).
+- Suggestions and approval: built in v2.1.0 and waiting for the Worker to be set up (`worker/SETUP.md`).

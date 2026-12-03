@@ -17,6 +17,7 @@
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
 body:not(.is-admin) .admin-only{display:none!important}
+body:not(.is-admin):not(.is-member) .edit-ui{display:none!important}
 body.is-admin .visitor-only{display:none!important}
 html{-webkit-text-size-adjust:100%}
 body{font-family:var(--body);background:var(--mist);color:var(--ink);line-height:1.5;min-height:100vh;min-height:100dvh}
@@ -155,6 +156,25 @@ body[data-view="list"] .crumb{display:none}
 .ft-item::after{right:0}
 .ft-item:first-child::before{border-top:0}
 .ft-item:last-child::after{border-top:0}
+
+/* ---------- suggestions: review and member codes ---------- */
+#menuBtn{position:relative}
+#menuBtn.has-pending::after{content:"";position:absolute;top:4px;right:4px;width:11px;height:11px;border-radius:50%;background:var(--sun);border:2px solid var(--deep)}
+.rv{background:var(--paper);border-radius:var(--r);padding:14px;margin-bottom:14px}
+.rv-h b{display:block;font:700 1.05rem var(--display)}
+.rv-h span{display:block;font-size:.84rem;color:var(--soft);margin-bottom:8px}
+.rv dl{display:grid;grid-template-columns:minmax(90px,30%) 1fr;gap:6px 12px;margin:0 0 12px;font-size:.92rem}
+.rv dt{color:var(--soft)}
+.rv dd{margin:0;overflow-wrap:anywhere;white-space:pre-wrap}
+.rv-b{display:flex;gap:10px}
+.rv-b .btn{flex:1;min-height:44px}
+.cd{display:flex;align-items:center;gap:8px;background:var(--paper);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.cd>div{flex:1;min-width:0}
+.cd b{display:block;overflow-wrap:anywhere}
+.cd .code{display:block;font:600 .95rem ui-monospace,Consolas,monospace;letter-spacing:.06em;color:var(--deep-2)}
+.cd .btn{min-height:40px;padding:0 12px;font-size:.88rem}
+#cdForm{margin-top:18px}
+.empty{padding:34px 20px;color:var(--soft);text-align:center}
 
 /* ---------- dialogs (bottom sheet on phones) ---------- */
 dialog{border:0;padding:0;color:var(--ink);background:var(--mist);width:100%;max-width:none;max-height:92dvh;margin:auto 0 0;border-radius:26px 26px 0 0;overflow:hidden}

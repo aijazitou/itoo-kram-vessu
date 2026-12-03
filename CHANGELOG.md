@@ -2,6 +2,13 @@
 
 All notable changes are listed here, newest first.
 
+## Unreleased (planned v2.1.0)
+
+- Family members with a personal code can suggest new people and edits of details. Nothing appears in the tree until the admin approves it.
+- New "Review suggestions" and "Member codes" screens for the admin.
+- A small Cloudflare Worker (`worker/worker.js`) stores waiting suggestions. Free plans only. Setup steps are in `worker/SETUP.md`.
+- Photos are not accepted in suggestions.
+
 ## v2.0.0: Saved family data
 
 - New people must be connected to someone already in the tree (a parent, spouse or child). The form refuses to save otherwise, and an existing person can't be left with no connection.

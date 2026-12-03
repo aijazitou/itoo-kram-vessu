@@ -401,6 +401,7 @@ function openEditor({id=null,prefill={},ctx=null,title}){
       <div class="fld" id="diedPlaceWrap"${d.deceased?'':' hidden'}><label for="fDiedPlace">Place of death</label><input id="fDiedPlace" type="text" value="${esc(d.diedPlace||'')}" autocomplete="off"></div>
       <div class="fld"><label for="fBio">Bio</label><textarea id="fBio" placeholder="Where they lived, what they did, what the family remembers about them.">${esc(d.bio)}</textarea></div>
       <div class="group"><h3>Family links</h3>
+        <p class="linknote">${id?'A person must keep at least one connection: a parent, a spouse or a child.':(P.length?'Required: connect this person to someone already in the tree by choosing a father, mother or spouse.':'This is the first person, so no connection is needed.')}</p>
         <div class="fld"><label for="fFa">Father</label><select id="fFa"><option value="">Not listed</option>${pool.filter(p=>p.g==='m').map(p=>opt(p,fa)).join('')}</select></div>
         <div class="fld"><label for="fMo">Mother</label><select id="fMo"><option value="">Not listed</option>${pool.filter(p=>p.g==='f').map(p=>opt(p,mo)).join('')}</select></div>
         <div class="fld"><span class="lbl">Spouses</span><div id="spList">${d.spouses.filter(x=>BY[x]).map(spRow).join('')}</div>
@@ -438,6 +439,15 @@ function openEditor({id=null,prefill={},ctx=null,title}){
   if(!id) $('#fName').focus();
 }
 
+/* Rule: every person must be connected to someone already in the tree.
+   A connection is a parent, a spouse, a child, or (when adding from a child's page) the child being linked. */
+function isConnected(data,id,ctx){
+  if(!id&&P.length===0) return true;                  /* the very first person starts an empty tree */
+  if(id&&P.length<=1) return true;                    /* a lone person has nobody to connect to */
+  return data.parents.length>0||data.spouses.length>0||!!(ctx&&ctx.childId&&BY[ctx.childId])||!!(id&&kids(id).length);
+}
+const NOT_CONNECTED='This person must be connected to someone already in the tree. Choose a father, mother or spouse below, or add them from the page of a relative.';
+
 function submitForm(){
   const $=s=>ed.querySelector(s), err=m=>{$('#err').textContent=m;$('#err').scrollIntoView({block:'nearest'})};
   const name=$('#fName').value.trim();
@@ -453,6 +463,7 @@ function submitForm(){
   const fa=$('#fFa').value, mo=$('#fMo').value;
   const data={name,g:ed.querySelector('input[name=g]:checked').value,born,died,deceased:gone_,bio:$('#fBio').value.trim(),photo:FORM.photo,place:$('#fPlace').value.trim(),job:$('#fJob').value.trim(),diedPlace:gone_?$('#fDiedPlace').value.trim():'',
               parents:[fa,mo].filter(Boolean),spouses};
+  if(!isConnected(data,FORM.id,FORM.ctx)){err(NOT_CONNECTED);$('#fFa').focus();return}
   const saved=savePerson(data,FORM.id,FORM.ctx);
   if(!saved)return;
   ed.close();
@@ -460,6 +471,7 @@ function submitForm(){
 }
 
 function savePerson(data,id,ctx){
+  if(!isConnected(data,id,ctx)){toast(NOT_CONNECTED);return null}
   const snapshot=JSON.stringify(P);
   let p;
   if(id){p=BY[id];Object.assign(p,{name:data.name,g:data.g,born:data.born,died:data.died,deceased:data.deceased,bio:data.bio,photo:data.photo,place:data.place,diedPlace:data.diedPlace,job:data.job,parents:data.parents})}

@@ -182,6 +182,7 @@ dialog form{display:flex;flex-direction:column;max-height:92dvh}
 .sprow select{flex:1}
 .sprow .x{width:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);font-size:1.2rem;flex:none}
 .group{background:rgba(255,255,255,.55);border:1.5px solid var(--line);border-radius:var(--r);padding:16px 14px 4px;margin-bottom:18px}
+.linknote{font-size:.88rem;color:var(--soft);margin:-4px 0 14px}
 .group h3{font:700 1.02rem var(--display);margin-bottom:12px}
 .err{color:var(--danger);font-weight:600;font-size:.9rem;margin:0 0 12px;min-height:0}
 .menuitems{padding:4px 20px 20px;display:grid;gap:10px}

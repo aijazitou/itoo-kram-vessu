@@ -55,6 +55,16 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - Edits are saved in the browser only. Backup download and load must keep working.
 - The menu has an "About this site" link back to `index.html`.
 
+## Connection rule
+
+- A new person can only be added if they are connected to someone already in the tree. A connection is a parent (father or mother), a spouse, or a child.
+- The form refuses to save a new person with no connection. The message says to choose a father, mother or spouse, or to add the person from the page of a relative.
+- Adding from a person's page (spouse, parent, brother or sister, son or daughter) always satisfies the rule, because the link is filled in automatically.
+- An existing person cannot be edited so that they end up with no connection at all (no parents, no spouse and no children).
+- The only exception is the very first person in an empty tree.
+- The rule is checked twice: when the form is saved and again inside the save function, so no other route can skip it.
+- This rule keeps people who are not part of the Itoo family from being added as stray entries. It does not check whether a person really belongs to the clan; that needs the approval step planned for the online version.
+
 ## Writing rules
 
 - Plain, short sentences. Sentence case. Buttons say what they do.

@@ -50,6 +50,14 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] Saving with an empty name is refused with a clear message.
 - [ ] A year of death earlier than the year of birth is refused.
 
+## Connection rule
+
+- [ ] "+ Add a person" from the list with no father, mother or spouse chosen is refused with the connection message.
+- [ ] The same form with a father, mother or spouse chosen saves.
+- [ ] Adding a spouse, parent, brother or sister, or son or daughter from a person's page saves without extra steps.
+- [ ] Editing a person and removing all their links is refused, unless they have children.
+- [ ] After "Start an empty tree", the first person can be added without a connection.
+
 ## Data and backup
 
 - [ ] The list shows 110 people (or the current expected number).

@@ -2,7 +2,7 @@
 
 All notable changes are listed here, newest first.
 
-## Unreleased (planned v1.2.0)
+## v2.0.0: Saved family data
 
 - New people must be connected to someone already in the tree (a parent, spouse or child). The form refuses to save otherwise, and an existing person can't be left with no connection.
 - The family data now lives in `data/tree.json`. The admin signs in with a GitHub token and every save is committed to that file. Visitors can read but not edit.

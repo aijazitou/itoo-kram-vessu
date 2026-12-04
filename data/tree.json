@@ -103,7 +103,7 @@
 {"id":"p100","name":"Rasool Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p97","p98"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p101","name":"Wazir Yetoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p97","p98"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p102","name":"Rehmat Yetoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p97","p98"],"spouses":[],"bio":"Remat was married to Razaq Khandey as ghar jamayi","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p103","name":"Iyei Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p109","p110"],"spouses":["p104"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p103","name":"Ayi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p109","p110"],"spouses":["p104"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p104","name":"Name not known","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p103"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p105","name":"Sidiq Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p106","name":"Lassu Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"An ancestor of Mugdam clan. He could have been the head of village vessu","photo":null,"place":"","diedPlace":"","job":""},

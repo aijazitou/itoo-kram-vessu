@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:00:42.304Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:13:59.703Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -87,7 +87,7 @@
 {"id":"p84","name":"Harun Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p28","p83"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p85","name":"Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p28","p83"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p86","name":"Khurshi","g":"f","born":1885,"died":1935,"deceased":true,"parents":[],"spouses":["p87"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p87","name":"Ismail Yetoo","g":"m","born":1885,"died":1930,"deceased":true,"parents":["p92","p93"],"spouses":["p86","p88"],"bio":"Ismail Itoo married Khurshi, gave birth to Mukhti. Khurshi died and Ismail Yetoo married Farzi.\nKhurshi was daughter of Ramzan Shekh of Sopar.\n\nFarzi was daughter of Rahim Dar. a less know person from Vessu.","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p87","name":"Ismail Yetoo","g":"m","born":1885,"died":1930,"deceased":true,"parents":["p92","p93"],"spouses":["p86","p88"],"bio":"Ismail Itoo married Khurshi, gave birth to Mukhti and Qadir. Khurshi died and Ismail Yetoo married Farzi.\nKhurshi was daughter of Ramzan Shekh of Sopar.\n\nFarzi was daughter of Rahim Dar, a less know person from Vessu.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p88","name":"Farzi Yetoo","g":"f","born":1890,"died":1940,"deceased":true,"parents":[],"spouses":["p87"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p89","name":"Qadir Yetoo","g":"m","born":1915,"died":1933,"deceased":true,"parents":["p87","p86"],"spouses":[],"bio":"Qadir died at 18, after two years of marriage. He had married Saja from Khandipura\n\nHe expired while cutting a popular tree.","photo":null,"place":"Vessu","diedPlace":"Vessu","job":""},
 {"id":"p90","name":"Jana","g":"f","born":1930,"died":null,"deceased":false,"parents":["p87","p88"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"Housewife"},

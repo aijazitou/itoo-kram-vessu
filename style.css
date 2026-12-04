@@ -40,6 +40,9 @@ body{overflow-x:clip}
 .listbtn{display:none}
 body[data-view="person"] .listbtn{display:grid}
 .brand-title{flex:1;min-width:0}
+.qs{display:none;align-items:center;gap:10px;width:calc(100% - 32px);margin:12px 16px 0;height:48px;padding:0 14px;background:var(--paper);border:1.5px solid var(--line);border-radius:14px;color:var(--soft);font:inherit;font-size:1rem;text-align:left}
+.qs svg{width:18px;height:18px;stroke:var(--soft);fill:none;stroke-width:2;flex:none}
+body[data-view="person"] .qs{display:flex}
 
 .list-pane,.detail-pane{display:none}
 body[data-view="list"] .list-pane{display:flex}
@@ -221,6 +224,7 @@ dialog form{display:flex;flex-direction:column;max-height:92dvh}
   .list-pane{display:flex!important;overflow-y:auto;height:calc(100vh - 60px);min-height:0;border-right:1px solid var(--line)}
   .detail-pane{display:block!important;overflow-y:auto;height:calc(100vh - 60px)}
   .search{top:0}
+  .qs,body[data-view="person"] .qs{display:none!important}
   .back,.listbtn,body[data-view="person"] .listbtn{display:none!important}
   body[data-view="person"] .brand-title{display:block}
   body[data-view="person"] .crumb{display:none}

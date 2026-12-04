@@ -1,9 +1,9 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-04T14:55:29.715Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-04T14:55:32.581Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
-{"id":"p3","name":"Hanifa Bhat","g":"f","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["p2"],"bio":"","photo":null,"place":"Damjan","diedPlace":"","job":"Housewife"},
+{"id":"p3","name":"Hanifa Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["p2"],"bio":"","photo":null,"place":"Damjan","diedPlace":"","job":"Housewife"},
 {"id":"p4","name":"Muzaffar Rasool Yetoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p5","name":"Akhter Yetoo","g":"m","born":1983,"died":1983,"deceased":true,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p6","name":"Imtiyaz Rasool Yetoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

@@ -97,10 +97,24 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - A member code works on any number of devices. There is no device limit, by choice, to keep things simple. A code that has spread is handled by removing it and creating a new one. Every suggestion still needs the admin's approval.
 - The Worker's settings live in Cloudflare, not in the repository: the KV binding named `KV`, the variable `SITE_ORIGIN`, and the secret `ADMIN_KEY`. Never write `ADMIN_KEY` or any token into a file.
 
+## Naming standard
+
+- The surname is spelled only "Itoo" (not Yetoo or Yatoo). Muhammad variants are written "Mohd". Ghulam variants are written "Gh.". Abdul is written in full.
+- "Begum" is added only to a woman who has no surname (for example Jana Begum). A woman who already has a surname keeps it (for example Inunnoor Rasool Itoo).
+- Pet names and notes from the manuscripts go in the bio (for example "Known as Momi").
+- Adopted sons and ghar damaad keep their own family surname (for example Akbar Bhat, Kud Dar, Shaban Bhat), and their children use it too.
+- Existing people were not renamed yet. A list of suggested renames is in the page 5 draft sheet "Names to standardise".
+
+## Manuscript data
+
+- Pages 4 and 5 of the manuscripts were added in one batch (126 people). A spare copy of the data from before is `tree-backup-before-pages-4-5.json`.
+- Held back until confirmed: Suli (Sultan Ahmad) and his five children (Mohd, Zeba, Saja, Mala, Taja). He may be a ghar damaad married to Sara Begum, daughter of Ramzan (son of Mohd).
+- Pages 1 to 3 are still to be done.
+
 ## Writing rules
 
 - Plain, short sentences. Sentence case. Buttons say what they do.
-- Text uses the spelling already in the data (both "Yetoo" and "Itoo" appear). Do not "correct" names without the owner's approval.
+- Do not change existing names without the owner's approval. Older entries still say "Yetoo"; new entries follow the naming standard.
 
 ## Versioning
 

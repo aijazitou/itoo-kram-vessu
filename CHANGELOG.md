@@ -2,6 +2,10 @@
 
 All notable changes are listed here, newest first.
 
+## Unreleased
+
+- 126 more people added from manuscript pages 4 and 5, with notes, places and family links.
+
 ## v2.1.0: Member suggestions
 
 - Family members with a personal code can suggest new people and edits of details. Nothing appears in the tree until the admin approves it.

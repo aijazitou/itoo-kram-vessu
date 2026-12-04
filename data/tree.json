@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:44:29.254Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:44:39.765Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -129,7 +129,7 @@
 {"id":"p126","name":"Amin Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p127","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"Also called Gul.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":[],"bio":"Also called Momi Kak. Wife: Sara.","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p129","name":"Yousuf Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p129","name":"Yousuf Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p128"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p130","name":"Maqbool Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p128"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"Had no children.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p132","name":"Mohd Abdullah Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

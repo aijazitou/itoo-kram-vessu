@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:50:48.285Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-04T16:39:25.111Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -152,7 +152,7 @@
 {"id":"p149","name":"Ali Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p111"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p150","name":"Rusul Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p149"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p151","name":"Name not known","g":"f","born":null,"died":null,"deceased":false,"parents":["p149"],"spouses":["p190"],"bio":"Handicapped. Married Shaban Bhat, who lived with his in-laws as ghar damaad.","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p152","name":"Ahmad Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p190","p151"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p152","name":"Ahmad Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p190","p151"],"spouses":[],"bio":"Ami Bhat","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p153","name":"Rahim Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p190","p151"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p154","name":"Gh. Mohd Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p152"],"spouses":[],"bio":"Known as Momi.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p155","name":"Khaliq Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p152"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
@@ -237,7 +237,7 @@
 {"id":"p234","name":"Mushtaq Ahmad Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p235","name":"Haleem Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p236","name":"Gulshana Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"zaira-yousuf-ybk1","name":"Zaira Yousuf","g":"f","born":null,"died":null,"deceased":false,"bio":"I live in vessu and I'm still studying","photo":null,"place":"Anantnag","diedPlace":"","job":"Student","parents":["p26","p73"],"spouses":[]},
-{"id":"shahid-yousuf-48ue","name":"Shahid Yousuf","g":"m","born":null,"died":null,"deceased":false,"bio":"I live in Vessu and work in the radiology department.","photo":null,"place":"Anantnag","diedPlace":"","job":"Radiology department","parents":["p26","p73"],"spouses":[]}
+{"id":"zaira-yousuf-ybk1","name":"Zaira Yousuf","g":"f","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in vessu and I'm still studying","photo":null,"place":"Anantnag","diedPlace":"","job":"Student"},
+{"id":"shahid-yousuf-48ue","name":"Shahid Yousuf","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in Vessu and work in the radiology department.","photo":null,"place":"Anantnag","diedPlace":"","job":"Radiology department"}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-04T14:55:32.581Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:00:42.304Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -108,7 +108,7 @@
 {"id":"p105","name":"Sidiq Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p106","name":"Lassu Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"An ancestor of Mugdam clan. He could have been the head of village vessu","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p107","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p108","name":"Rahim","g":"m","born":null,"died":null,"deceased":false,"parents":["p103","p104"],"spouses":[],"bio":"He died without giving birth to any child","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p108","name":"Rahim","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"He died without giving birth to any child","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p109","name":"Mugi Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p110"],"bio":"History of Itoo clans in village village Vessu starts with Mugi Itoo. It is believed that he came from Thajwara Achhabal and settled in Vessu. This is also supported by the fact that people of Itoo kram also live in Thajwara Achhabal. This is also a know fact that first wife of Karim Itoo was from same place.","photo":null,"place":"Achhabal","diedPlace":"Vessu","job":""},
 {"id":"p110","name":"Name not known","g":"f","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p109"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p111","name":"Sakhi Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p103","p104"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

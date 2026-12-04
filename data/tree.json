@@ -231,7 +231,7 @@
 {"id":"p228","name":"Mohd Ayoob Dar","g":"m","born":null,"died":null,"deceased":false,"parents":["p223","p222"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p229","name":"Jasfeeda Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p223","p222"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p230","name":"Jameela Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p223","p222"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p231","name":"Ramzan Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p99"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p231","name":"Ramzan Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p99"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p232","name":"Sara Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p233","name":"Taja Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p234","name":"Mushtaq Ahmad Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

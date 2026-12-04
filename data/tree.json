@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:24:46.643Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:27:23.126Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -33,7 +33,7 @@
 {"id":"p30","name":"Abdul Aziz Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p14","p23"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p31","name":"Mubeena Shoaq","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p12"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p32","name":"Nisar Ahmad Shoaq","g":"m","born":1962,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p47"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p33","name":"Parvez Ahmad Shoaq","g":"m","born":null,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p52"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p33","name":"Parvez Ahmad Shoaq","g":"m","born":null,"died":null,"deceased":true,"parents":["p12","p31"],"spouses":["p52"],"bio":"","photo":null,"place":"2022","diedPlace":"","job":""},
 {"id":"p34","name":"Tahira Shoaq","g":"f","born":null,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p60"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p35","name":"Iftikhar Shoaq","g":"m","born":null,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p64"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p36","name":"Sabzar Ahmad Shoaq","g":"m","born":null,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p66"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

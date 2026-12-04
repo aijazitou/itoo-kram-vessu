@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:42:39.879Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-04T15:42:50.745Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -114,7 +114,7 @@
 {"id":"p111","name":"Sakhi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p112","name":"Samad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p105"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p113","name":"Anwar Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p112"],"spouses":[],"bio":"Founder of the Anwar clan.","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p114","name":"Gh. Nabi Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p114","name":"Gh. Nabi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p115","name":"Ahsan Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p116","name":"Kud Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p117","name":"Khaliq Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

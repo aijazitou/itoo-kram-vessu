@@ -1,12 +1,12 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T18:01:56.547Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T18:03:56.786Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
 {"id":"p3","name":"Hanifa Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["p2"],"bio":"","photo":null,"place":"Damjan","diedPlace":"","job":"Housewife"},
 {"id":"p4","name":"Muzaffar Rasool Yetoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["mehmooda-akhter-xjag"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p5","name":"Akhter Yetoo","g":"m","born":1983,"died":1983,"deceased":true,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p6","name":"Imtiyaz Rasool Yetoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p6","name":"Imtiyaz Rasool Yetoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["rafia-yousuf-ewym"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p7","name":"Mudasir Rasool Yetoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["gousia-sb0e"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p8","name":"Inunnoor Rasool Yetoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p9","name":"Umar Rasool Yetoo","g":"m","born":1997,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
@@ -256,6 +256,7 @@
 {"id":"hadia-muzafar-itoo-u595","name":"Hadia Muzafar Itoo","g":"f","born":2022,"died":null,"deceased":false,"parents":["p4"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"sumaya-akhter-fx0i","name":"Sumaya Akhter","g":"f","born":1984,"died":null,"deceased":false,"parents":[],"spouses":["p1"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":[],"spouses":["p4"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"rafiya-wi51","name":"Rafiya","g":"f","born":1985,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["rafiya-kvle"]}
+{"id":"rafiya-wi51","name":"Rafiya","g":"f","born":1985,"died":null,"deceased":false,"parents":[],"spouses":["rafiya-kvle"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"rafia-yousuf-ewym","name":"Rafia Yousuf","g":"f","born":1985,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p6"]}
 ]
 }

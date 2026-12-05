@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T20:01:45.227Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T20:02:21.495Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -258,6 +258,7 @@
 {"id":"inaya-rasool-njxk","name":"Inaya Rasool","g":"m","born":2018,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":["ariyana-rasool-3all"]},
 {"id":"liza-rasool-joha","name":"Liza Rasool","g":"m","born":2023,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":[]},
 {"id":"ariyana-rasool-3all","name":"Ariyana Rasool","g":"f","born":2025,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["inaya-rasool-njxk"]},
-{"id":"mohd-muneeb-dar-f7n5","name":"Mohd Muneeb Dar","g":"m","born":1994,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p8"]}
+{"id":"mohd-muneeb-dar-f7n5","name":"Mohd Muneeb Dar","g":"m","born":1994,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p8"]},
+{"id":"arhan-muneed-dar-rouf","name":"Arhan Muneed Dar","g":"m","born":2022,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["mohd-muneeb-dar-f7n5","p8"],"spouses":[]}
 ]
 }

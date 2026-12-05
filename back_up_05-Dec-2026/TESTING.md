@@ -1,0 +1,104 @@
+# Testing checklist
+
+Run this after every change, before creating a release. Test on a phone-sized screen and a laptop-sized screen. Tick each item or note what failed.
+
+## Opening the site
+
+- [ ] `index.html` shows the welcome page with the centred "View the family tree" button.
+- [ ] The button opens `tree.html`.
+- [ ] `tree.html` opens straight on Mugi Yetoo's page.
+- [ ] The leaf button returns to Mugi Yetoo. On a phone the list button shows everyone.
+- [ ] "About this site" in the menu returns to the welcome page.
+- [ ] The browser console shows no errors.
+
+## Phone layout (about 375 px wide)
+
+- [ ] The page fits the screen width. It cannot be dragged sideways.
+- [ ] Only the family tree box scrolls sideways, and it starts centred on the person.
+- [ ] Long names and bios wrap and do not widen the page.
+- [ ] Buttons are easy to tap.
+
+## Laptop layout (about 1280 px wide)
+
+- [ ] The list of everyone is on the left, the person on the right.
+- [ ] The header is compact. The photo does not fill the screen.
+- [ ] The tree spans the width. Facts and bio are on the left, lists on the right.
+
+## Person page
+
+- [ ] Order is: photo and name, family tree, facts and bio, then lists.
+- [ ] Parents, brothers and sisters, spouses and children appear in the tree and in the lists.
+- [ ] Tapping anyone opens their page.
+- [ ] A spouse sits in a gold frame with "Husband" or "Wife", and never looks like a sibling.
+- [ ] A person with two spouses shows "First wife" and "Second wife" (try Ismail Yetoo or Karim Yetoo).
+- [ ] Half brothers and half sisters are labelled.
+- [ ] Empty sections say so, for example "No sons or daughters listed".
+- [ ] Living and passed-away people are marked correctly.
+
+## Privacy rules
+
+- [ ] No birth year and no age appear anywhere (header, facts, list, tree, forms for picking people).
+- [ ] The death year still shows for people who passed away.
+- [ ] Search the page text for the original program's name. It must not appear.
+
+## Editing
+
+- [ ] Add a person from the list, then delete them.
+- [ ] Add a spouse, parent, brother or sister, and son or daughter from a person's page. Links are correct on both people.
+- [ ] Edit a person's details, bio and year of birth. The year of birth is saved but not shown.
+- [ ] Add a photo. It appears everywhere that person appears. Remove the photo and the placeholder returns.
+- [ ] Saving with an empty name is refused with a clear message.
+- [ ] A year of death earlier than the year of birth is refused.
+
+## Visitor and admin (needs the site on its web address)
+
+- [ ] As a visitor (not signed in): no "+ Add a person", "Edit details" or "+ Add" buttons are visible, and the menu shows "Admin sign-in" and no "Load a backup file".
+- [ ] A wrong token in "Admin sign-in" is refused with a clear message.
+- [ ] A correct token signs in. The Add and Edit buttons appear.
+- [ ] Saving a change shows "Saved to the family tree on GitHub" and creates a commit that changes `data/tree.json`.
+- [ ] After about two minutes, a different phone (visitor) shows the change.
+- [ ] Turn off the internet, save a change: a clear error appears, and the next change retries.
+- [ ] "Sign out of admin" hides the edit buttons again.
+- [ ] The token is not present in any repository file.
+- [ ] The ADMIN_KEY is not present in any repository file.
+
+## Suggestions and approval (needs the Worker set up)
+
+- [ ] A visitor sees "Member sign-in" and no add or edit buttons.
+- [ ] A wrong member code is refused with a clear message.
+- [ ] A correct code signs the member in and shows the add and edit buttons. There is no Delete button, no photo buttons, and the Save button says "Send for approval".
+- [ ] A new person with no connection is refused in the form.
+- [ ] After a member sends a suggestion, the tree is unchanged and no commit appears on GitHub.
+- [ ] As admin, the menu button shows a dot and "Review suggestions (N)".
+- [ ] Each card says who sent it and what would change. No birth year is shown.
+- [ ] Approve adds or edits the person, creates one commit to `data/tree.json`, and the card disappears.
+- [ ] Reject removes the card and changes nothing.
+- [ ] "Member codes" can create, copy and remove a code. A removed code stops working.
+- [ ] If saving to GitHub fails during approval, the suggestion stays in the list.
+- [ ] With `WORKER_URL` empty, the site works as before and shows no member options.
+
+## Connection rule
+
+- [ ] "+ Add a person" from the list with no father, mother or spouse chosen is refused with the connection message.
+- [ ] The same form with a father, mother or spouse chosen saves.
+- [ ] Adding a spouse, parent, brother or sister, or son or daughter from a person's page saves without extra steps.
+- [ ] Editing a person and removing all their links is refused, unless they have children.
+- [ ] With `SHOW_RESET_TOOLS` set to `true`, after "Start an empty tree" the first person can be added without a connection. Set it back to `false` afterwards.
+
+## Masked features
+
+- [ ] The menu does not show "Start an empty tree" or "Restore the original family".
+- [ ] The menu still shows the backup download, backup load and "About this site".
+
+## Data and backup
+
+- [ ] The list shows the expected number of people (110 at the start) and loads from `data/tree.json`.
+- [ ] "Download a backup file" works.
+- [ ] "Load a backup file" restores the tree from that file.
+- [ ] Reloading the page keeps saved changes (they come from `data/tree.json`).
+
+## Before a release
+
+- [ ] Everything above passes.
+- [ ] `PROJECT_RULES.md` is up to date.
+- [ ] `CHANGELOG.md` has an entry for the version.

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T12:58:20.806Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T12:58:36.334Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -101,14 +101,13 @@
 {"id":"p100","name":"Rasool Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p97","p98"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p101","name":"Wazir Yetoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97","p98"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p102","name":"Rehmat Yetoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97","p98"],"spouses":[],"bio":"Remat was married to Razaq Khandey as ghar jamayi","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p103","name":"Ayi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p109","p110"],"spouses":["p104"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p103","name":"Ayi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p109"],"spouses":["p104"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p104","name":"Name not known","g":"f","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p103"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p105","name":"Sidiq Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p106","name":"Lasi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"An ancestor of Mugdam clan. He could have been the head of village vessu","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p107","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p108","name":"Rahim","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"He died without giving birth to any child","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p109","name":"Mugi Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p110"],"bio":"History of Itoo clans in village village Vessu starts with Mugi Itoo. It is believed that he came from Thajwara Achhabal and settled in Vessu. This is also supported by the fact that people of Itoo kram also live in Thajwara Achhabal. This is also a know fact that first wife of Karim Itoo was from same place.","photo":null,"place":"Achhabal","diedPlace":"Vessu","job":""},
-{"id":"p110","name":"Name not known","g":"f","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p109"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p109","name":"Mugi Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":[],"bio":"History of Itoo clans in village village Vessu starts with Mugi Itoo. It is believed that he came from Thajwara Achhabal and settled in Vessu. This is also supported by the fact that people of Itoo kram also live in Thajwara Achhabal. This is also a know fact that first wife of Karim Itoo was from same place.","photo":null,"place":"Achhabal","diedPlace":"Vessu","job":""},
 {"id":"p111","name":"Sakhi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p112","name":"Samad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p105"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p113","name":"Anwar Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p112"],"spouses":[],"bio":"Founder of the Anwar clan.","photo":null,"place":"","diedPlace":"","job":""},

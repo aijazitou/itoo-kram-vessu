@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T20:00:29.515Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T20:01:45.227Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -8,7 +8,7 @@
 {"id":"p5","name":"Akhter Itoo","g":"m","born":1983,"died":1983,"deceased":true,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p6","name":"Imtiyaz Rasool Itoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["rafiya-kvle"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p7","name":"Mudasir Rasool Itoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["gousia-sb0e"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p8","name":"Inunnoor Rasool Itoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p8","name":"Inunnoor Rasool Itoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["mohd-muneeb-dar-f7n5"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p9","name":"Umar Rasool Itoo","g":"m","born":1997,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p10","name":"Ahad Bhat","g":"m","born":1905,"died":1956,"deceased":true,"parents":["p95"],"spouses":["p11"],"bio":"Ahad Bhat was born in Khanyar Vessu. He was adoped by his maternal aunt Khadim Ded. Khadim Ded was wife of karim Itoo.","photo":null,"place":"Khanyar Srinagar","diedPlace":"Vessu","job":""},
 {"id":"p11","name":"Mukhti Itoo","g":"f","born":1911,"died":2003,"deceased":true,"parents":["p87","p86"],"spouses":["p10"],"bio":"","photo":null,"place":"","diedPlace":"Vessu","job":""},
@@ -257,6 +257,7 @@
 {"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":[],"spouses":["p4"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"inaya-rasool-njxk","name":"Inaya Rasool","g":"m","born":2018,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":["ariyana-rasool-3all"]},
 {"id":"liza-rasool-joha","name":"Liza Rasool","g":"m","born":2023,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":[]},
-{"id":"ariyana-rasool-3all","name":"Ariyana Rasool","g":"f","born":2025,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["inaya-rasool-njxk"]}
+{"id":"ariyana-rasool-3all","name":"Ariyana Rasool","g":"f","born":2025,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["inaya-rasool-njxk"]},
+{"id":"mohd-muneeb-dar-f7n5","name":"Mohd Muneeb Dar","g":"m","born":1994,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p8"]}
 ]
 }

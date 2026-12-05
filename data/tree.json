@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T07:23:18.607Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T08:53:39.660Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -106,7 +106,7 @@
 {"id":"p103","name":"Ayi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p109","p110"],"spouses":["p104"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p104","name":"Name not known","g":"f","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p103"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p105","name":"Sidiq Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p106","name":"Lassu Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"An ancestor of Mugdam clan. He could have been the head of village vessu","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p106","name":"Lasi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"An ancestor of Mugdam clan. He could have been the head of village vessu","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p107","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p108","name":"Rahim","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"He died without giving birth to any child","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p109","name":"Mugi Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p110"],"bio":"History of Itoo clans in village village Vessu starts with Mugi Itoo. It is believed that he came from Thajwara Achhabal and settled in Vessu. This is also supported by the fact that people of Itoo kram also live in Thajwara Achhabal. This is also a know fact that first wife of Karim Itoo was from same place.","photo":null,"place":"Achhabal","diedPlace":"Vessu","job":""},
@@ -240,7 +240,7 @@
 {"id":"zaira-yousuf-ybk1","name":"Zaira Yousuf","g":"f","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in vessu and I'm still studying","photo":null,"place":"Anantnag","diedPlace":"","job":"Student"},
 {"id":"shahid-yousuf-48ue","name":"Shahid Yousuf","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in Vessu and work in the radiology department.","photo":null,"place":"Anantnag","diedPlace":"","job":"Radiology department"},
 {"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p124"],"spouses":[],"bio":"Commonly called Ahad Kak. Ahad Kak adopted Manzoor Ahmad.","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"gousia-sb0e","name":"Gousia","g":"f","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p68","p25"],"spouses":["p7"]},
-{"id":"rayaan-rasool-yetoo-1110","name":"Rayaan Rasool Yetoo","g":"m","born":2025,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p7"],"spouses":[]}
+{"id":"gousia-sb0e","name":"Gousia","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":["p7"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"rayaan-rasool-yetoo-1110","name":"Rayaan Rasool Yetoo","g":"m","born":2025,"died":null,"deceased":false,"parents":["p7"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""}
 ]
 }

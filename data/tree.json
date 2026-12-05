@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:46:54.836Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:47:42.540Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -111,7 +111,7 @@
 {"id":"p111","name":"Sakhi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103","p104"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p112","name":"Samad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p105"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p113","name":"Anwar Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p112"],"spouses":[],"bio":"Founder of the Anwar clan.","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p114","name":"Gh. Nabi Itoo","g":"m","born":1982,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p114","name":"Gh. Nabi Itoo","g":"m","born":1882,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p115","name":"Ahsan Itoo","g":"m","born":1884,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p116","name":"Ab Qudoos Itoo","g":"m","born":1885,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"Founder of Qud Itoo family. He kids include:\nM. Abdullah  Itoo\nM. Kabir  Itoo\nAb. Ahad  Itoo (died childless),\nGul Mohd Itoo\nFatah Begam (married in Wanpora Qazigund)","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p117","name":"Ab Khaliq Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
@@ -239,10 +239,10 @@
 {"id":"rayaan-rasool-yetoo-1110","name":"Rayaan Rasool Yetoo","g":"m","born":2025,"died":null,"deceased":false,"parents":["p7"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"ahad-bhat-otje","name":"Ahad Bhat","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":[],"bio":"","photo":null,"place":"Khanyar Srinagar","diedPlace":"","job":""},
 {"id":"gh-mohd-itoo-6sp5","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"rafiya-kvle","name":"Rafiya","g":"f","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]},
-{"id":"aafiya-738c","name":"Aafiya","g":"f","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]},
-{"id":"fiaz-un-nissa-btsy","name":"Fiaz un Nissa","g":"m","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]},
-{"id":"yasir-yousif-z2qt","name":"Yasir Yousif","g":"m","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]},
-{"id":"manzoor-a-itoo-e2jy","name":"Manzoor A Itoo","g":"m","born":1979,"died":null,"deceased":false,"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"","parents":["ab-ahad-itoo-fst7"],"spouses":[]}
+{"id":"rafiya-kvle","name":"Rafiya","g":"f","born":null,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"aafiya-738c","name":"Aafiya","g":"f","born":null,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"fiaz-un-nissa-btsy","name":"Fiaz un Nissa","g":"m","born":null,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"yasir-yousif-z2qt","name":"Yasir Yousif","g":"m","born":null,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"manzoor-a-itoo-e2jy","name":"Manzoor A Itoo","g":"m","born":1979,"died":null,"deceased":false,"parents":["ab-ahad-itoo-fst7"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T13:01:07.802Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T13:04:34.911Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -30,7 +30,7 @@
 {"id":"p27","name":"Saleema Yetoo","g":"f","born":1971,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p78"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p28","name":"Abdul Rashid Yetoo","g":"m","born":1973,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p83"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p29","name":"Abdul Majeed Yetoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p30","name":"Abdul Aziz Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p14","p23"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p30","name":"Abdul Aziz Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p14","p23"],"spouses":[],"bio":"Abdul Aziz was a known cricketer in the locality. He died young in 1998, at around 22 year age. He died of an accident with a truck while riding on a bicycle. \n\nHe died almost one year after his father Ali Mohammed Itoo was killed by unknown gunmen.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p31","name":"Mubeena Shoaq","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p12"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p32","name":"Nisar Ahmad Shoaq","g":"m","born":1962,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p47"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p33","name":"Parvez Ahmad Shoaq","g":"m","born":null,"died":null,"deceased":true,"parents":["p12","p31"],"spouses":["p52"],"bio":"","photo":null,"place":"2022","diedPlace":"","job":""},

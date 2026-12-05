@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T17:51:53.998Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T17:51:56.982Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -252,6 +252,7 @@
 {"id":"gh-hasan-itoo-bjur","name":"Gh Hasan Itoo","g":"m","born":1890,"died":null,"deceased":true,"parents":["p114"],"spouses":[],"bio":"Was married, but died soon after. His wife then remarried with his brother in-law Ab Samad Itoo","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"aqsa-aijaz-itoo-t7u8","name":"Aqsa Aijaz Itoo","g":"m","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p1"],"spouses":[]},
 {"id":"zaid-muzafar-itoo-raga","name":"Zaid Muzafar Itoo","g":"m","born":2010,"died":null,"deceased":false,"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"","parents":["p4"],"spouses":[]},
-{"id":"sadia-rasool-08bk","name":"Sadia Rasool","g":"f","born":2012,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p4"],"spouses":[]}
+{"id":"sadia-rasool-08bk","name":"Sadia Rasool","g":"f","born":2012,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p4"],"spouses":[]},
+{"id":"hadia-muzafar-itoo-u595","name":"Hadia Muzafar Itoo","g":"f","born":2022,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p4"],"spouses":[]}
 ]
 }

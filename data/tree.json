@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T13:11:47.863Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T13:12:26.926Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -132,7 +132,6 @@
 {"id":"p132","name":"Mohd Abdullah Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p133","name":"Kabir Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p134","name":"Ahad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p135","name":"Fatah Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p134"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p137","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p117"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p138","name":"Jana Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p117"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p139","name":"Zeba Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p117"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

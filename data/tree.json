@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T16:12:03.780Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T16:12:41.970Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -247,6 +247,7 @@
 {"id":"haleema-begum-173l","name":"Haleema Begum","g":"m","born":1954,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"Haleema Begum was married to her cousin Ab Ahad Itoo S/O Ami Kak.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"saida-begum-4yxj","name":"Saida Begum","g":"m","born":1958,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"Resides in Qaimoh Kulgam","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"mubeena-begum-7jz0","name":"Mubeena Begum","g":"m","born":1960,"died":null,"deceased":false,"parents":["p126"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"mubeena-begum-4vla","name":"Mubeena Begum","g":"m","born":1961,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p121"],"spouses":[]}
+{"id":"mubeena-begum-4vla","name":"Mubeena Begum","g":"m","born":1961,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p121"],"spouses":[]},
+{"id":"benazira-begum-2ylb","name":"Benazira Begum","g":"m","born":1970,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p127"],"spouses":[]}
 ]
 }

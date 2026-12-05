@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T12:58:36.334Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T12:58:44.974Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -28,7 +28,7 @@
 {"id":"p25","name":"Naseema Yetoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p68"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p26","name":"Mohammad Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p73"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p27","name":"Saleema Yetoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p78"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p28","name":"Abdul Rashid Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p83"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p28","name":"Abdul Rashid Yetoo","g":"m","born":1973,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p83"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p29","name":"Abdul Majeed Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p30","name":"Abdul Aziz Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p14","p23"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p31","name":"Mubeena Shoaq","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p12"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

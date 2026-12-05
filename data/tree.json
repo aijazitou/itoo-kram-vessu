@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:52:10.435Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:52:21.868Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -117,7 +117,7 @@
 {"id":"p117","name":"Ab Khaliq Itoo","g":"m","born":1887,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p118","name":"Ab Salam Itoo","g":"m","born":1924,"died":null,"deceased":true,"parents":["p189"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p119","name":"Mohd Kamal Itoo","g":"m","born":1927,"died":null,"deceased":true,"parents":["p189"],"spouses":[],"bio":"Kamal Kak","photo":null,"place":"Vessu","diedPlace":"","job":""},
-{"id":"p120","name":"Taja Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p189"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p120","name":"Taja Begum","g":"f","born":null,"died":null,"deceased":true,"parents":["p189"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p121","name":"Samad Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p114"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p122","name":"Saja Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p114"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p123","name":"Sara Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p114"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

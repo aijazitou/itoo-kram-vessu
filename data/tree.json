@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-04T17:05:32.698Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T07:23:12.679Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -71,7 +71,7 @@
 {"id":"p68","name":"Mushatq Ahmad","g":"m","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p25"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p69","name":"Shani","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p70","name":"Aneeq","g":"m","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p71","name":"Gousy","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p71","name":"Gousia","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p72","name":"Amir","g":"m","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p73","name":"Shameema Yetoo","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p26"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p74","name":"Princy Yetoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
@@ -239,6 +239,6 @@
 {"id":"p236","name":"Gulshana Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"zaira-yousuf-ybk1","name":"Zaira Yousuf","g":"f","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in vessu and I'm still studying","photo":null,"place":"Anantnag","diedPlace":"","job":"Student"},
 {"id":"shahid-yousuf-48ue","name":"Shahid Yousuf","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in Vessu and work in the radiology department.","photo":null,"place":"Anantnag","diedPlace":"","job":"Radiology department"},
-{"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":false,"bio":"Commonly called Ahad Kak. Ahad Kak adopted Manzoor Ahmad.","photo":null,"place":"","diedPlace":"","job":"","parents":["p124"],"spouses":[]}
+{"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p124"],"spouses":[],"bio":"Commonly called Ahad Kak. Ahad Kak adopted Manzoor Ahmad.","photo":null,"place":"","diedPlace":"","job":""}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:12:00.229Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:12:04.857Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -239,6 +239,7 @@
 {"id":"rayaan-rasool-yetoo-1110","name":"Rayaan Rasool Yetoo","g":"m","born":2025,"died":null,"deceased":false,"parents":["p7"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"ahad-bhat-otje","name":"Ahad Bhat","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":[],"bio":"","photo":null,"place":"Khanyar Srinagar","diedPlace":"","job":""},
 {"id":"gh-mohd-itoo-6sp5","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"rafiya-kvle","name":"Rafiya","g":"f","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]}
+{"id":"rafiya-kvle","name":"Rafiya","g":"f","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]},
+{"id":"aafiya-738c","name":"Aafiya","g":"f","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]}
 ]
 }

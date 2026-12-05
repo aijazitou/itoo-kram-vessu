@@ -1,10 +1,10 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T17:34:02.635Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T17:54:29.287Z",
 "people":[
-{"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
 {"id":"p3","name":"Hanifa Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["p2"],"bio":"","photo":null,"place":"Damjan","diedPlace":"","job":"Housewife"},
-{"id":"p4","name":"Muzaffar Rasool Yetoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p4","name":"Muzaffar Rasool Yetoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["mehmooda-akhter-xjag"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p5","name":"Akhter Yetoo","g":"m","born":1983,"died":1983,"deceased":true,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p6","name":"Imtiyaz Rasool Yetoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p7","name":"Mudasir Rasool Yetoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["gousia-sb0e"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
@@ -247,8 +247,14 @@
 {"id":"haleema-begum-173l","name":"Haleema Begum","g":"m","born":1954,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"Haleema Begum was married to her cousin Ab Ahad Itoo S/O Ami Kak.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"saida-begum-4yxj","name":"Saida Begum","g":"m","born":1958,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"Resides in Qaimoh Kulgam","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"mubeena-begum-7jz0","name":"Mubeena Begum","g":"m","born":1960,"died":null,"deceased":false,"parents":["p126"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"mubeena-begum-4vla","name":"Mubeena Begum","g":"m","born":1961,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p121"],"spouses":[]},
-{"id":"benazira-begum-uoy1","name":"Benazira Begum","g":"m","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p121"],"spouses":[]},
-{"id":"gh-hasan-itoo-bjur","name":"Gh Hasan Itoo","g":"m","born":1890,"died":null,"deceased":true,"bio":"Was married, but died soon after. His wife then remarried with his brother in-law Ab Samad Itoo","photo":null,"place":"","diedPlace":"","job":"","parents":["p114"],"spouses":[]}
+{"id":"mubeena-begum-4vla","name":"Mubeena Begum","g":"m","born":1961,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"benazira-begum-uoy1","name":"Benazira Begum","g":"m","born":null,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"gh-hasan-itoo-bjur","name":"Gh Hasan Itoo","g":"m","born":1890,"died":null,"deceased":true,"parents":["p114"],"spouses":[],"bio":"Was married, but died soon after. His wife then remarried with his brother in-law Ab Samad Itoo","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"aqsa-aijaz-itoo-t7u8","name":"Aqsa Aijaz Itoo","g":"m","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p1"],"spouses":[]},
+{"id":"zaid-muzafar-itoo-raga","name":"Zaid Muzafar Itoo","g":"m","born":2010,"died":null,"deceased":false,"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"","parents":["p4"],"spouses":[]},
+{"id":"sadia-rasool-08bk","name":"Sadia Rasool","g":"f","born":2012,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p4"],"spouses":[]},
+{"id":"hadia-muzafar-itoo-u595","name":"Hadia Muzafar Itoo","g":"f","born":2022,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p4"],"spouses":[]},
+{"id":"sumaya-akhter-fx0i","name":"Sumaya Akhter","g":"f","born":1984,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p1"]},
+{"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["p4"]}
 ]
 }

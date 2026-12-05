@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T20:00:09.415Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T20:00:29.515Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -255,7 +255,8 @@
 {"id":"hadia-muzafar-itoo-u595","name":"Hadia Muzafar Itoo","g":"f","born":2022,"died":null,"deceased":false,"parents":["p4"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"sumaya-akhter-fx0i","name":"Sumaya Akhter","g":"f","born":1984,"died":null,"deceased":false,"parents":[],"spouses":["p1"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":[],"spouses":["p4"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"inaya-rasool-njxk","name":"Inaya Rasool","g":"m","born":2018,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":[]},
-{"id":"liza-rasool-joha","name":"Liza Rasool","g":"m","born":2023,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":[]}
+{"id":"inaya-rasool-njxk","name":"Inaya Rasool","g":"m","born":2018,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":["ariyana-rasool-3all"]},
+{"id":"liza-rasool-joha","name":"Liza Rasool","g":"m","born":2023,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":[]},
+{"id":"ariyana-rasool-3all","name":"Ariyana Rasool","g":"f","born":2025,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":[],"spouses":["inaya-rasool-njxk"]}
 ]
 }

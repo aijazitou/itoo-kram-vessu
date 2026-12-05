@@ -4,7 +4,8 @@ All notable changes are listed here, newest first.
 
 ## Unreleased
 
-- All spellings of the surname (Yetoo, Yatoo, Eatoo) are changed to "Itoo" with `tools/rename_surname.py`. It shows a dry run first and keeps a backup.
+- All spellings of the surname are now "Itoo" in `data/tree.json` (62 words changed in 59 names and 2 bios, all "Yetoo"), done with `tools/rename_surname.py`, which shows a dry run first, keeps a backup and keeps the file's line endings.
+- The Worker (`worker/worker.js`) now refuses a suggestion with no year of birth. The new version must be pasted into Cloudflare.
 - Year of birth is now compulsory when adding or editing a person, including in member suggestions and when approving them. The form explains that it is never shown and that an approximate year is fine.
 - A person can't be deleted while a child has no other parent. The message names the children, who must be deleted first. The delete confirmation now says it can't be undone.
 - New `CONTEXT.md` keeps the running state, decisions and discussion log of the project.

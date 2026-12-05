@@ -73,6 +73,7 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] A wrong member code is refused with a clear message.
 - [ ] A member's suggestion with no year of birth is refused in the form and nothing is sent.
 - [ ] Approving a suggestion that has no year of birth is refused and the suggestion stays in the list.
+- [ ] A suggestion sent without a year of birth is also refused by the Worker itself (not only by the form), for a new person and for an edit.
 - [ ] A correct code signs the member in and shows the add and edit buttons. There is no Delete button, no photo buttons, and the Save button says "Send for approval".
 - [ ] A new person with no connection is refused in the form.
 - [ ] After a member sends a suggestion, the tree is unchanged and no commit appears on GitHub.
@@ -109,7 +110,7 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 
 ## Data and backup
 
-- [ ] The list shows the expected number of people (110 at the start, 236 after pages 4 and 5) and loads from `data/tree.json`.
+- [ ] The list shows the expected number of people (110 at the start, 255 on 5 December 2026) and loads from `data/tree.json`.
 - [ ] "Download a backup file" works.
 - [ ] "Load a backup file" restores the tree from that file.
 - [ ] Reloading the page keeps saved changes (they come from `data/tree.json`).

@@ -65,7 +65,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - The form explains that the year is never shown on the site and is used only to keep the family in chronological order.
 - The rule is checked three times: in the form, inside the save function, and when the admin approves a suggestion. A suggestion with no year cannot be approved and must be rejected.
 - People who were added without a year are asked for one the next time they are edited.
-- The Worker should also refuse a suggestion with no year. (To do: `worker/worker.js` was not part of the change that added this rule.)
+- The Worker also refuses a suggestion with no year, for a new person and for an edit, so the rule holds even if someone uses an old copy of the page. If you change `worker/worker.js`, paste the new version into Cloudflare (Edit code, then Deploy); pushing to GitHub alone does not update the live Worker.
 
 ## Delete rule
 
@@ -117,11 +117,11 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 ## Naming standard
 
-- The surname is spelled only "Itoo" (not Yetoo, Yatoo or Eatoo). Muhammad variants are written "Mohd". Ghulam variants are written "Gh.". Abdul is written in full.
+- The surname is spelled only "Itoo" (not Yetoo, Yatoo or Eatoo). Person IDs (for example `rayaan-rasool-yetoo-1110`) are internal, never shown, and are not renamed, because links depend on them. Muhammad variants are written "Mohd". Ghulam variants are written "Gh.". Abdul is written in full.
 - "Begum" is added only to a woman who has no surname (for example Jana Begum). A woman who already has a surname keeps it (for example Inunnoor Rasool Itoo).
 - Pet names and notes from the manuscripts go in the bio (for example "Known as Momi").
 - Adopted sons and ghar damaad keep their own family surname (for example Akbar Bhat, Kud Dar, Shaban Bhat), and their children use it too.
-- Existing people were not renamed yet. A list of suggested renames is in the page 5 draft sheet "Names to standardise".
+- The surname was standardised to "Itoo" on 5 December 2026. Other names (Mohd, Gh., Begum and so on) were not renamed yet. A list of suggested renames is in the page 5 draft sheet "Names to standardise".
 
 ## Manuscript data
 

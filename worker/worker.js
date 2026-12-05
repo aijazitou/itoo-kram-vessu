@@ -64,7 +64,8 @@ function check(p) {
   const name = str(d.name, 100);
   if (!name) return { error: 'Enter a name.' };
   const born = year(d.born), died = year(d.died);
-  if (born === undefined || died === undefined) return { error: 'A year must be four digits and not in the future.' };
+  if (born === undefined || died === undefined) return { error: 'A year must be four digits and not in the future. If you are not sure of the year of birth, enter an approximate year.' };
+  if (born === null) return { error: 'Please enter the year of birth. It is never shown on the site and is used only to keep the family in chronological order. If you are not sure, enter an approximate year.' };
   if (born !== null && died !== null && died < born) return { error: 'The year of death can’t be before the year of birth.' };
   const data = {
     name, g: d.g === 'f' ? 'f' : 'm', born, died, deceased: !!d.deceased,

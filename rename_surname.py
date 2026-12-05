@@ -23,7 +23,9 @@ def main():
     if len(sys.argv) < 2:
         print(__doc__); sys.exit(1)
     path, apply = sys.argv[1], "--apply" in sys.argv[2:]
-    raw = open(path, encoding="utf-8").read()
+    raw = open(path, encoding="utf-8", newline="").read()   # newline="" keeps Windows line endings as they are
+    eol = "\r\n" if "\r\n" in raw else "\n"
+    raw = raw.replace("\r\n", "\n")
     data = json.loads(raw)
     people = data["people"] if isinstance(data, dict) else data
     changes, seen, unknown = [], collections.Counter(), collections.Counter()
@@ -57,7 +59,7 @@ def main():
     if out is None:   # keep the site's own layout: header lines, then one person per line
         head = raw[:raw.index('"people":[')]
         out = head + '"people":[\n' + ",\n".join(json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in people) + "\n]\n}\n"
-    open(path, "w", encoding="utf-8", newline="\n").write(out)
+    open(path, "w", encoding="utf-8", newline="").write(out.replace("\n", eol))
     json.loads(open(path, encoding="utf-8").read())    # prove the file is still valid
     print(f"Saved. Backup: {path}.before-surname-{stamp}.bak")
 

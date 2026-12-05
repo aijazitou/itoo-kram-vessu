@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:24:36.800Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:25:21.292Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -242,6 +242,7 @@
 {"id":"rafiya-kvle","name":"Rafiya","g":"f","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]},
 {"id":"aafiya-738c","name":"Aafiya","g":"f","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]},
 {"id":"fiaz-un-nissa-btsy","name":"Fiaz un Nissa","g":"m","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]},
-{"id":"yasir-yousif-z2qt","name":"Yasir Yousif","g":"m","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]}
+{"id":"yasir-yousif-z2qt","name":"Yasir Yousif","g":"m","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p42"],"spouses":[]},
+{"id":"manzoor-a-itoo-e2jy","name":"Manzoor A Itoo","g":"m","born":1979,"died":null,"deceased":false,"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"","parents":["ab-ahad-itoo-fst7"],"spouses":[]}
 ]
 }

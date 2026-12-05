@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:14:24.010Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T15:14:43.193Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -41,7 +41,7 @@
 {"id":"p38","name":"Zubair Shoaq","g":"m","born":null,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p39","name":"Habeebullah Yetoo","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p13"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p40","name":"Zainab Yetoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p41","name":"Ghulam Mohi-ud-din Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p41","name":"Ghulam Mohi-ud-din Yetoo","g":"m","born":1956,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p42","name":"Mohammad Yousuf Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p43","name":"Bashir Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p44","name":"Nazir Ahmad Yetoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

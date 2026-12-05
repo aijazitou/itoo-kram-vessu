@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T18:09:10.392Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T18:09:34.426Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -240,7 +240,7 @@
 {"id":"ahad-bhat-otje","name":"Ahad Bhat","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":[],"bio":"","photo":null,"place":"Khanyar Srinagar","diedPlace":"","job":""},
 {"id":"gh-mohd-itoo-6sp5","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"rafiya-kvle","name":"Rafiya Yousuf","g":"f","born":1986,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"aafiya-738c","name":"Aafiya","g":"f","born":null,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"aafiya-738c","name":"Aafiya Yousuf","g":"f","born":1987,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"fiaz-un-nissa-btsy","name":"Faiz un Nissa","g":"m","born":1995,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"yasir-yousif-z2qt","name":"Yasir Yousuf","g":"m","born":1997,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"Habba Kadal","diedPlace":"","job":""},
 {"id":"manzoor-a-itoo-e2jy","name":"Manzoor A Itoo","g":"m","born":1979,"died":null,"deceased":false,"parents":["ab-ahad-itoo-fst7"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},

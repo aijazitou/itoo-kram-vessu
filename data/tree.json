@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T12:58:04.399Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-05T12:58:20.806Z",
 "people":[
 {"id":"p1","name":"Aijaz Yetoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Yetoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -240,6 +240,6 @@
 {"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p124"],"spouses":[],"bio":"Commonly called Ahad Kak. Ahad Kak adopted Manzoor Ahmad.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"gousia-sb0e","name":"Gousia","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":["p7"],"bio":"","photo":null,"place":"Haiblishi","diedPlace":"","job":""},
 {"id":"rayaan-rasool-yetoo-1110","name":"Rayaan Rasool Yetoo","g":"m","born":2025,"died":null,"deceased":false,"parents":["p7"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"ahad-bhat-otje","name":"Ahad Bhat","g":"m","born":null,"died":null,"deceased":false,"bio":"","photo":null,"place":"Khanyar Srinagar","diedPlace":"","job":"","parents":[],"spouses":[]}
+{"id":"ahad-bhat-otje","name":"Ahad Bhat","g":"m","born":null,"died":null,"deceased":true,"bio":"","photo":null,"place":"Khanyar Srinagar","diedPlace":"","job":"","parents":[],"spouses":[]}
 ]
 }

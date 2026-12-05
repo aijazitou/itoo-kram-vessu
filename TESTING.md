@@ -6,8 +6,8 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 
 - [ ] `index.html` shows the welcome page with the centred "View the family tree" button.
 - [ ] The button opens `tree.html`.
-- [ ] `tree.html` opens straight on Mugi Yetoo's page.
-- [ ] The leaf button returns to Mugi Yetoo. On a phone the list button shows everyone.
+- [ ] `tree.html` opens straight on Mugi Itoo's page.
+- [ ] The leaf button returns to Mugi Itoo. On a phone the list button shows everyone.
 - [ ] "About this site" in the menu returns to the welcome page.
 - [ ] The browser console shows no errors.
 
@@ -30,7 +30,7 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] Parents, brothers and sisters, spouses and children appear in the tree and in the lists.
 - [ ] Tapping anyone opens their page.
 - [ ] A spouse sits in a gold frame with "Husband" or "Wife", and never looks like a sibling.
-- [ ] A person with two spouses shows "First wife" and "Second wife" (try Ismail Yetoo or Karim Yetoo).
+- [ ] A person with two spouses shows "First wife" and "Second wife" (try Ismail Itoo or Karim Itoo).
 - [ ] Half brothers and half sisters are labelled.
 - [ ] Empty sections say so, for example "No sons or daughters listed".
 - [ ] Living and passed-away people are marked correctly.
@@ -40,6 +40,7 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] No birth year and no age appear anywhere (header, facts, list, tree, forms for picking people).
 - [ ] The death year still shows for people who passed away.
 - [ ] Search the page text for the original program's name. It must not appear.
+- [ ] The surname appears only as "Itoo" in names and bios. Search the data file for "Yetoo", "Yatoo" and "Eatoo"; none must be found.
 
 ## Editing
 
@@ -48,6 +49,10 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] Edit a person's details, bio and year of birth. The year of birth is saved but not shown.
 - [ ] Add a photo. It appears everywhere that person appears. Remove the photo and the placeholder returns.
 - [ ] Saving with an empty name is refused with a clear message.
+- [ ] Saving with an empty year of birth is refused, for a new person and for an edit. The message says the year is never shown and an approximate year is fine.
+- [ ] The form field is labelled "Year of birth (required)" and has the same explanation under it.
+- [ ] A year that is not four digits, or is in the future, is refused.
+- [ ] Editing an older person with no year asks for one before saving.
 - [ ] A year of death earlier than the year of birth is refused.
 
 ## Visitor and admin (needs the site on its web address)
@@ -66,6 +71,8 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 
 - [ ] A visitor sees "Member sign-in" and no add or edit buttons.
 - [ ] A wrong member code is refused with a clear message.
+- [ ] A member's suggestion with no year of birth is refused in the form and nothing is sent.
+- [ ] Approving a suggestion that has no year of birth is refused and the suggestion stays in the list.
 - [ ] A correct code signs the member in and shows the add and edit buttons. There is no Delete button, no photo buttons, and the Save button says "Send for approval".
 - [ ] A new person with no connection is refused in the form.
 - [ ] After a member sends a suggestion, the tree is unchanged and no commit appears on GitHub.
@@ -76,6 +83,16 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] "Member codes" can create, copy and remove a code. A removed code stops working.
 - [ ] If saving to GitHub fails during approval, the suggestion stays in the list.
 - [ ] With `WORKER_URL` empty, the site works as before and shows no member options.
+
+## Delete rule
+
+- [ ] As admin, Delete asks for confirmation. Cancel keeps the person.
+- [ ] Deleting a person whose children all have another parent works. The children stay, linked to the other parent only.
+- [ ] Deleting a person who is the only parent of a child is refused. The message names the children.
+- [ ] After deleting those children, the parent can be deleted.
+- [ ] A deleted spouse disappears from the other spouse's page. There are no broken links anywhere.
+- [ ] Each delete makes one commit. There is no restore option anywhere.
+- [ ] A visitor and a member see no Delete button.
 
 ## Connection rule
 
@@ -92,7 +109,7 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 
 ## Data and backup
 
-- [ ] The list shows the expected number of people (110 at the start) and loads from `data/tree.json`.
+- [ ] The list shows the expected number of people (110 at the start, 236 after pages 4 and 5) and loads from `data/tree.json`.
 - [ ] "Download a backup file" works.
 - [ ] "Load a backup file" restores the tree from that file.
 - [ ] Reloading the page keeps saved changes (they come from `data/tree.json`).

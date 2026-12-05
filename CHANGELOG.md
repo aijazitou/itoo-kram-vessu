@@ -4,6 +4,10 @@ All notable changes are listed here, newest first.
 
 ## Unreleased
 
+- All spellings of the surname (Yetoo, Yatoo, Eatoo) are changed to "Itoo" with `tools/rename_surname.py`. It shows a dry run first and keeps a backup.
+- Year of birth is now compulsory when adding or editing a person, including in member suggestions and when approving them. The form explains that it is never shown and that an approximate year is fine.
+- A person can't be deleted while a child has no other parent. The message names the children, who must be deleted first. The delete confirmation now says it can't be undone.
+- New `CONTEXT.md` keeps the running state, decisions and discussion log of the project.
 - 126 more people added from manuscript pages 4 and 5, with notes, places and family links.
 
 ## v2.1.0: Member suggestions

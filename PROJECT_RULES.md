@@ -13,6 +13,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - `data/tree.json`: the family data. This is the single source of truth. The site loads it when it opens.
 - `style.css`: styling for `tree.html`.
 - `worker/worker.js`: the Cloudflare Worker that holds suggestions waiting for approval. `worker/SETUP.md` explains how to set it up.
+- `CONTEXT.md`: the running memory of the project: current state, decisions, open questions and a dated log of each discussion. Update it after every discussion, so nobody has to read old chats.
 - `family-tree-backup.json`: an older copy of the family data, kept as a spare.
 - No build step. The site must be opened from a web address (GitHub Pages), because it loads `data/tree.json`; it does not work when opened as a file.
 
@@ -51,11 +52,28 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 ## Behaviour rules
 
-- The home page is Mugi Yetoo. The leaf button always goes there. On phones a list button shows everyone.
+- The home page is Mugi Itoo (person p109). The leaf button always goes there. On phones a list button shows everyone.
 - Adding a person from a page (spouse, parent, brother or sister, child) fills in the family links automatically.
 - Spouse links are always two-way.
 - Backup download must keep working for everyone. Backup load is for the admin only.
 - The menu has an "About this site" link back to `index.html`.
+
+## Year of birth rule
+
+- The year of birth is compulsory whenever a person is added or edited, by the admin or in a member's suggestion. The form refuses to save without it, and it must be four digits and not in the future.
+- If the exact year is not known, an approximate year is entered. The form says so.
+- The form explains that the year is never shown on the site and is used only to keep the family in chronological order.
+- The rule is checked three times: in the form, inside the save function, and when the admin approves a suggestion. A suggestion with no year cannot be approved and must be rejected.
+- People who were added without a year are asked for one the next time they are edited.
+- The Worker should also refuse a suggestion with no year. (To do: `worker/worker.js` was not part of the change that added this rule.)
+
+## Delete rule
+
+- Only the admin can delete a person. Members cannot. A deleted person is gone: there is no restore option.
+- The admin is asked to confirm. The message says it cannot be undone.
+- If the person has children, they stay in the tree as long as they have another parent listed. The link to the deleted person is removed.
+- A person cannot be deleted while any child has no other parent. The admin must delete those children first. The message names them. This is checked in the Delete button and again inside the delete function.
+- Open question: deleting someone can leave a spouse with no connection. This is not blocked yet. See `CONTEXT.md`.
 
 ## Connection rule
 
@@ -99,7 +117,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 ## Naming standard
 
-- The surname is spelled only "Itoo" (not Yetoo or Yatoo). Muhammad variants are written "Mohd". Ghulam variants are written "Gh.". Abdul is written in full.
+- The surname is spelled only "Itoo" (not Yetoo, Yatoo or Eatoo). Muhammad variants are written "Mohd". Ghulam variants are written "Gh.". Abdul is written in full.
 - "Begum" is added only to a woman who has no surname (for example Jana Begum). A woman who already has a surname keeps it (for example Inunnoor Rasool Itoo).
 - Pet names and notes from the manuscripts go in the bio (for example "Known as Momi").
 - Adopted sons and ghar damaad keep their own family surname (for example Akbar Bhat, Kud Dar, Shaban Bhat), and their children use it too.
@@ -110,11 +128,13 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - Pages 4 and 5 of the manuscripts were added in one batch (126 people). A spare copy of the data from before is `tree-backup-before-pages-4-5.json`.
 - Held back until confirmed: Suli (Sultan Ahmad) and his five children (Mohd, Zeba, Saja, Mala, Taja). He may be a ghar damaad married to Sara Begum, daughter of Ramzan (son of Mohd).
 - Pages 1 to 3 are still to be done.
+- Many people from the first 110 have no year of birth. They are asked for one when edited (see the year of birth rule).
 
 ## Writing rules
 
 - Plain, short sentences. Sentence case. Buttons say what they do.
-- Do not change existing names without the owner's approval. Older entries still say "Yetoo"; new entries follow the naming standard.
+- Do not change existing names without the owner's approval. New entries follow the naming standard.
+- The owner approved (5 December 2026) changing every spelling of the surname (Yetoo, Yatoo, Eatoo) to "Itoo", in names and bios. It is done with `tools/rename_surname.py` on `data/tree.json`, which keeps a backup first. Any other rename (Mohd, Gh., Begum and so on) still needs separate approval.
 
 ## Versioning
 
@@ -125,11 +145,12 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 ## Process for every change
 
-1. Read this file and `TESTING.md`.
+1. Read this file, `CONTEXT.md` and `TESTING.md`.
 2. Make the change.
-3. Run the checks in `TESTING.md` and report what was checked.
-4. Update this file if a new rule was agreed.
-5. The owner commits, pushes and creates the release.
+3. Run ALL the checks in `TESTING.md`, not only those for the new feature, so that nothing already working is broken. Report what was checked, and list separately what could not be checked and needs the owner to test by hand.
+4. Update this file if a new rule was agreed, and update `CONTEXT.md` with what was discussed and decided.
+5. Update `CHANGELOG.md`.
+6. The owner commits, pushes and creates the release.
 
 ## Open items
 

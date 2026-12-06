@@ -56,8 +56,25 @@ const year = v => {                                    /* null = empty, undefine
 };
 const ids = (a, max) => Array.isArray(a) ? [...new Set(a.filter(x => typeof x === 'string' && ID.test(x)))].slice(0, max) : [];
 
+/* a link between people who are already in the tree: no details, so no year of birth is needed */
+function checkLink(p) {
+  const one = v => (typeof v === 'string' && ID.test(v) ? v : null);
+  if (p.rel === 'spouse') {
+    const a = one(p.a), b = one(p.b);
+    if (!a || !b || a === b) return { error: 'Choose two different people.' };
+    return { value: { type: 'link', rel: 'spouse', a, b } };
+  }
+  if (p.rel === 'parents') {
+    const child = one(p.child), parents = ids(p.parents, 2);
+    if (!child || !parents.length || parents.includes(child)) return { error: 'Choose a person and a parent.' };
+    return { value: { type: 'link', rel: 'parents', child, parents, married: typeof p.married === 'boolean' ? p.married : null } };
+  }
+  return { error: 'Unknown kind of link.' };
+}
+
 function check(p) {
   if (!p || typeof p !== 'object') return { error: 'Nothing was sent.' };
+  if (p.type === 'link') return checkLink(p);
   if (p.type !== 'add' && p.type !== 'edit') return { error: 'Unknown kind of suggestion.' };
   /* photos are not accepted: only the fields listed below are copied */
   const d = p.data || {};
@@ -80,7 +97,8 @@ function check(p) {
   } else if (!data.parents.length && !data.spouses.length && !childId) {
     return { error: 'A new person must be connected to someone already in the tree.' };
   }
-  return { value: { type: p.type, id, data, ctx: childId ? { childId } : {} } };
+  const married = p.ctx && typeof p.ctx.married === 'boolean' ? p.ctx.married : null;
+  return { value: { type: p.type, id, data, ctx: childId ? { childId, married } : {} } };
 }
 
 /* ---------- the Worker ---------- */

@@ -67,7 +67,7 @@ function checkLink(p) {
   if (p.rel === 'parents') {
     const child = one(p.child), parents = ids(p.parents, 2);
     if (!child || !parents.length || parents.includes(child)) return { error: 'Choose a person and a parent.' };
-    return { value: { type: 'link', rel: 'parents', child, parents, married: typeof p.married === 'boolean' ? p.married : null } };
+    return { value: { type: 'link', rel: 'parents', child, parents } };
   }
   return { error: 'Unknown kind of link.' };
 }
@@ -89,16 +89,16 @@ function check(p) {
     bio: str(d.bio, 5000), place: str(d.place, 100), diedPlace: str(d.diedPlace, 100), job: str(d.job, 100),
     parents: ids(d.parents, 2), spouses: ids(d.spouses, 6)
   };
-  const childId = p.ctx && typeof p.ctx.childId === 'string' && ID.test(p.ctx.childId) ? p.ctx.childId : null;
   let id = null;
   if (p.type === 'edit') {
     id = str(p.id, 60);
     if (!ID.test(id)) return { error: 'Missing person to edit.' };
-  } else if (!data.parents.length && !data.spouses.length && !childId) {
-    return { error: 'A new person must be connected to someone already in the tree.' };
+  } else if (!data.parents.length && !data.spouses.length) {
+    /* a new person must be a son or daughter (father or mother already in the tree) or a spouse.
+       A new father or mother is never added: parents are linked from people already in the tree. */
+    return { error: 'A new person must be a son or daughter of someone in the tree, or a spouse.' };
   }
-  const married = p.ctx && typeof p.ctx.married === 'boolean' ? p.ctx.married : null;
-  return { value: { type: p.type, id, data, ctx: childId ? { childId, married } : {} } };
+  return { value: { type: p.type, id, data, ctx: {} } };
 }
 
 /* ---------- the Worker ---------- */

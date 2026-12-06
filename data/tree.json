@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-05T21:11:47.613Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-06T09:28:32.007Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -91,7 +91,7 @@
 {"id":"p89","name":"Qadir Itoo","g":"m","born":1915,"died":1933,"deceased":true,"parents":["p87","p86"],"spouses":[],"bio":"Qadir died at 18, after two years of marriage. He had married Saja from Khandipura\n\nHe expired while cutting a popular tree.","photo":null,"place":"Vessu","diedPlace":"Vessu","job":""},
 {"id":"p90","name":"Jana","g":"f","born":1930,"died":null,"deceased":true,"parents":["p87","p88"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"Housewife"},
 {"id":"p91","name":"Ghulam Hasan","g":"m","born":1935,"died":1983,"deceased":true,"parents":["p87","p88"],"spouses":[],"bio":"Ghulam Hasan died while cutting a popular tree.","photo":null,"place":"Vessu","diedPlace":"Vessu","job":""},
-{"id":"p92","name":"Karim Itoo","g":"m","born":1860,"died":null,"deceased":true,"parents":["p97","p98"],"spouses":["p93","p94"],"bio":"Karim Itoo was a very renowned person. He used to travel mostly on a horse. He is still remembered as the founder of Karim Itoo's clan.\n\nAssociated with Vessu.","photo":null,"place":"Vessu","diedPlace":"","job":""},
+{"id":"p92","name":"Karim Itoo","g":"m","born":1860,"died":null,"deceased":true,"parents":["p97","p98"],"spouses":["p93","p94"],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
 {"id":"p93","name":"Name not known","g":"f","born":1870,"died":null,"deceased":true,"parents":[],"spouses":["p92"],"bio":"First wife (name not known) of Karim Itoo died after giving birth to Ismail Itoo. Ismail was brought up by Karim Itoo next wife Khadim Ded.","photo":null,"place":"Achhabal","diedPlace":"Vessu","job":"Housewife"},
 {"id":"p94","name":"Khadim Ded","g":"f","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p92"],"bio":"Khadim Ded one of the six daugthers of Ahad Mir from Bachoora. She adopted Ahad Bhat, son of her sister Saba. Saba was married to Ahmad Bhat from Khanyar Srinagar.  \nKhadim Ded was a very pious lady. She wsa also very active and vitty. Mukhti used to talk more about Khadim ded (grandmother) than her own mother, who had died young.\n\nHer mother was from Sugandar Gund Chrad. (Caste Lone)","photo":null,"place":"Bachoora","diedPlace":"Vessu","job":""},
 {"id":"p95","name":"Ahmad Bhat","g":"m","born":1939,"died":null,"deceased":true,"parents":["ahad-bhat-otje"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
@@ -260,6 +260,6 @@
 {"id":"ariyana-rasool-3all","name":"Ariyana Rasool","g":"f","born":2025,"died":null,"deceased":false,"parents":[],"spouses":["inaya-rasool-njxk"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"mohd-muneeb-dar-f7n5","name":"Mohd Muneeb Dar","g":"m","born":1994,"died":null,"deceased":false,"parents":[],"spouses":["p8"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"arhan-muneed-dar-rouf","name":"Arhan Muneed Dar","g":"m","born":2022,"died":null,"deceased":false,"parents":["mohd-muneeb-dar-f7n5","p8"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"ariana-rasool-cr5i","name":"Ariana Rasool","g":"f","born":2025,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":[]}
+{"id":"ariana-rasool-cr5i","name":"Ariana Rasool","g":"f","born":2025,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""}
 ]
 }

@@ -130,3 +130,13 @@ This file is the project's memory. Update it after every discussion, so we do no
 
 - Data cleanup asked by the owner: "Remove Ahmad Bhat. Make Ahad Bhat son of Karim Itoo." The data is tangled: the real Ahad Bhat is p10 (born 1905, died 1956, wife Mukhti Itoo, five children, bio already says he was adopted by Khadim Ded, wife of Karim Itoo). He is recorded as the child of p95, which was originally just "Bhat" (father, with a wife p96). p95 was later renamed "Ahmad Bhat" (born 1939) and a second, empty "Ahad Bhat" (ahad-bhat-otje, no details) was added above him. Waiting for the owner to say: (1) is p10 the Ahad Bhat who becomes Karim Itoo's son (father only, since adoption is not built)? (2) delete p95 (Ahmad Bhat)? (3) delete the empty duplicate ahad-bhat-otje? Nothing has been changed in the data.
 
+### 6 December 2026 (late): "the site does not load data / the tree is empty"
+
+- Owner reported the site shows no data and an empty tree. Nothing was changed in code.
+- Checked: `data/tree.json` as given to the owner is valid and has 255 people; the page loads it and shows everyone in all test runs (48 + 67 + 31 checks). The page shows two different messages: "The family tree could not load" (the data file could not be fetched: opened from a file on the computer, wrong path or offline) and "Your tree is empty. Add the first person to begin" (the file loaded but has no people).
+- Waiting for: which message appears, how the site was opened (web address or a file on the computer), and what the web address of `data/tree.json` shows.
+- If `data/tree.json` on GitHub was emptied, restore it from the file's History on GitHub, or from the 255-person copy given with v2.2.0.
+- Idea if confirmed: make the site refuse to save when the tree is empty or much smaller than the data it loaded, so an empty save can never overwrite the family data.
+- Found the cause: the owner uploaded the `data/tree.json` that is on GitHub. Its whole content is the text "{ Incoming branch content, verbatim. }", which is not valid JSON, so the site cannot read it and shows no people. The site never writes text like this. It looks like the leftover of a merge conflict (the file was changed in two places, for example a push from the computer and a save from the site). The family data is not lost: GitHub keeps every earlier version of the file, and a 255-person copy (surname already "Itoo", updated 5 December 2026 18:09) was given with the surname change.
+- To avoid it happening again: do not push `data/tree.json` from the computer. The admin's saves go straight to GitHub, so the copy on the computer is always out of date. Pull before every push, and keep `data/tree.json` out of the commits made from the computer (or never edit it locally).
+

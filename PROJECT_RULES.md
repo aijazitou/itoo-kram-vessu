@@ -27,24 +27,24 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 ## Layout rules
 
-- Phone: the whole page must fit the screen width. Only the family tree box may scroll sideways. Nothing else may make the page wider.
-- Person page order: header with photo and name, then the family tree, then facts and bio, then the lists.
-- Laptop: the header is compact and left-aligned, the tree spans the full width, and the details sit in two columns below it.
-- The laptop list of everyone stays on the left.
+- Phone: the whole page must fit the screen width. Only the family tree box may scroll sideways. Nothing else may make the page wider. The bio is as wide as the screen and wraps; it never scrolls sideways.
+- Person page, top to bottom: the search bar (the list on phones), the photo and name, the family tree, "About" with the bio, then the Edit button below the bio. Nothing else. There is no facts block, no lists of spouse, parents, brothers and sisters or sons and daughters, no legends, and no "Living" or "Passed away" text. A grey dot on the photo shows a person who has passed away.
+- Laptop: the list of everyone stays on the left. The header is compact and left-aligned. The tree and the bio use the full width.
 
 ## Person page rules
 
-- Every person's page shows spouse, parents, brothers and sisters, and sons and daughters, each person tappable.
-- The tree shows parents above, brothers and sisters beside, children below.
+- Parents, brothers and sisters, spouses and sons and daughters are shown only in the family tree, each person tappable. The tree shows parents above, brothers and sisters beside, children below.
 - A spouse is shown inside a gold couple frame with a "Husband" or "Wife" label, a deeper gold tile and a thick gold line. Parents are in the same frame labelled "Father" and "Mother". Brothers, sisters and children are plain white tiles with no frame.
 - Grey lines mean brothers, sisters and children only. Gold means husband and wife.
 - A person can have more than one spouse, shown as "First wife", "Second wife" and so on.
 - Half brothers and half sisters are labelled "Half-brother" and "Half-sister".
+- The Edit button is shown to the admin and signed-in members only, never to visitors. It opens a small menu: Edit details, Add spouse (or Add another spouse), Add son or daughter. There are no other add options on the site.
+- Birthplace, work, year and place of death are stored but appear only in the Edit form.
 
 ## Privacy and data rules
 
 - Year of birth and age can be edited but must never be shown anywhere. They are used only to order people.
-- The year of death is shown.
+- The year of death is stored but is not shown on the site, like the year of birth. Both are used only to order people.
 - Do not mention the program the tree was originally made in, anywhere in the site, data or documents.
 - Unknown names appear as "Name not known".
 - IMPORTANT: the repository and GitHub Pages site are currently public, so `data/tree.json` can be read by anyone with the link. The site is meant for the Itoo clan only. Restricting access (private repository and Cloudflare Access) is planned and must happen before real private details are added.
@@ -53,7 +53,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 ## Behaviour rules
 
 - The home page is Mugi Itoo (person p109). The leaf button always goes there. On phones a list button shows everyone.
-- Adding a person from a page (spouse, parent, brother or sister, child) fills in the family links automatically.
+- Adding a spouse or a son or daughter from the Edit menu fills in the family links automatically.
 - Spouse links are always two-way.
 - Backup download must keep working for everyone. Backup load is for the admin only.
 - The menu has an "About this site" link back to `index.html`.
@@ -77,34 +77,34 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 ## Linking people rules
 
-- The Add spouse, Add parent, Add brother or sister and Add son or daughter buttons open one search box. Typing matches any part of a name and also the father's name. Each person is listed with "Son of …" or "Daughter of …" (a person with no parents listed shows "Wife of …" or "Husband of …"). No birth years or places are shown.
-- Tapping a person already in the tree links them at once. It does not ask for a name or a year of birth. The last button, "+ Add '<typed name>' as a new person", opens the full form with the name filled in. A new person still needs a year of birth.
-- Spouse list hides: the person, all their ancestors and descendants, their brothers and sisters, their current spouses, and people of the same gender. There is no warning for cousins: marriage between cousins is allowed.
-- Parent list shows only the right gender (a person with a father is offered mothers only, and the other way round). It hides the person, their ancestors and descendants, their brothers and sisters and their spouses, so there are no loops. "Add parent" disappears when a person has two parents.
-- Brother or sister list shows people with no parents listed, and they get the same parents. The button only shows when the person has at least one parent.
-- Son or daughter list shows people with fewer than two parents (of the other gender if they already have one). A child with no parents gets this person, and this person's spouse if there is exactly one. With more than one spouse, the site asks who the other parent is, or "Not listed". A child who already has one parent gets this person as the second.
-- Marriage question: choosing a parent only makes them the father or mother. The site asks "Are X and Y married to each other?" only when the child has another parent and the two are not already married. A child can be from an earlier marriage. If either already has another spouse, the box says so, and "Yes" adds an additional spouse.
+- Add spouse and Add son or daughter (in the Edit menu) open one search box. Typing matches any part of a name and also the father's name. Each person is listed with "Son of …" or "Daughter of …" (a person with no parents listed shows "Wife of …" or "Husband of …"). No birth years or places are shown.
+- Tapping a person already in the tree links them at once, without asking for a name or a year of birth. The last button, "+ Add '<typed name>' as a new person", opens the full form with the name filled in. A new person still needs a year of birth.
+- Spouse list hides: the person, all their ancestors and descendants, their brothers and sisters, their current spouses, and people of the same gender. There is no warning for cousins: marriage between cousins is allowed. A new spouse can be from another family. A new spouse's own parents, brothers and sisters can never be added: they appear only through the spouse link.
 - Choosing a spouse who already has a spouse, or for a person who already has one, asks for confirmation before adding an additional spouse.
-- Age rule: a parent can't be younger than their child. The same year is allowed. The check is skipped when either year is missing. The message does not show years. It is checked when linking, in the form, and when the admin approves. Only new or changed links are checked, so entries that already break the rule (one exists today) can still be edited.
-- The Edit form uses the same search box for Father, Mother and Spouses (no drop-downs). The Spouses list is not shown in the "Add a spouse" and "Add a parent" forms.
+- A son or daughter can be added to a father or to a mother. A new child gets this person as a parent, plus this person's spouse as the other parent if there is exactly one. With more than one spouse the site asks who the other parent is, or "Not listed". With no spouse the child has only this one parent.
+- The son or daughter list also offers existing children who have only one parent, when this person is that parent's spouse. Choosing one links this person as the missing father or mother.
+- A father or mother is never added as a new person. They can only be linked from people already in the tree. The father and mother of one person must already be husband and wife: a mother can only be linked if she is already the spouse of the father. Add her as his spouse first. A person may have only a father or only a mother listed.
+- The Edit form uses the same search box for Father, Mother and Spouses. Once one parent is chosen, only that person's spouses are offered for the other. The Spouses list and the Father and Mother fields are not shown when adding a new spouse.
+- Age rule: a parent can't be younger than their child. The same year is allowed. The check is skipped when either year is missing. The message does not show years. It is checked when linking, in the form, and when the admin approves. Only new or changed links are checked, so older entries can still be edited.
 - Members can link people too. This is sent as a "link" suggestion (no year needed). The admin approves it, and every rule is checked again against the current tree. A link that points to someone who is no longer in the tree can't be approved.
 - Adoption is not part of the tree yet. A person has at most two parents (one father, one mother). Adoption will be added separately, by the owner's decision.
 
 ## Connection rule
 
-- A new person can only be added if they are connected to someone already in the tree. A connection is a parent (father or mother), a spouse, or a child.
-- The form refuses to save a new person with no connection. The message says to choose a father, mother or spouse, or to add the person from the page of a relative.
-- Adding from a person's page (spouse, parent, brother or sister, son or daughter) always satisfies the rule, because the link is filled in automatically.
+- The root of the tree is Mugi Itoo (p109). Everyone else must descend from him, or be a spouse who married in.
+- A new person can only be a son or daughter of someone already in the tree (father or mother chosen from the tree), or a spouse of someone already in the tree. There is no option to add a parent.
+- The "+ Add a person" button is not shown. It appears only as "+ Add the first person" when the tree is empty (which needs `SHOW_RESET_TOOLS` set to `true`).
+- The form refuses to save a new person with no father, mother or spouse. The message says to open the relative's page, tap Edit, and choose Add son or daughter or Add spouse.
 - An existing person cannot be edited so that they end up with no connection at all (no parents, no spouse and no children).
-- The only exception is the very first person in an empty tree.
-- The rule is checked twice: when the form is saved and again inside the save function, so no other route can skip it.
-- This rule keeps people who are not part of the Itoo family from being added as stray entries. It does not check whether a person really belongs to the clan; that needs the approval step planned for the online version.
+- The rule is checked twice: when the form is saved and again inside the save function. The Worker also refuses a new person with no parent or spouse, and an "add a parent" suggestion from an older version of the site can't be approved.
+- This rule keeps strangers from being added as stray entries. It does not check whether a person really belongs to the clan; the admin's approval does that.
 
 ## Masked features
 
 - "Start an empty tree" and "Restore the original family" are hidden from the menu for now. Members must not be able to wipe or reset the tree.
 - The code is kept. Setting `SHOW_RESET_TOOLS` to `true` in `tree.html` shows the two buttons again. While it is `false`, the actions also do nothing if called.
 - "Download a backup file" and "Load a backup file" stay visible.
+- "+ Add the first person" (list) is hidden while the tree has people.
 
 ## Saving and admin rules
 
@@ -122,7 +122,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - Members can suggest a new person, an edit of details, or a link between people already in the tree. They cannot delete anyone, load backups, or add photos. Photos are never sent with a suggestion; the admin adds them.
 - A suggestion never changes the tree. It waits in a private list on Cloudflare (Workers KV) until the admin approves it. Only the admin can approve or reject.
 - Approving applies the change in the admin's browser and saves it to `data/tree.json` with the admin's GitHub token. The Worker never receives that token. The Worker uses a separate secret, ADMIN_KEY, for the review list and member codes.
-- The connection rule applies to suggestions too. The Worker refuses a new person with no parent, spouse or child link, and the admin's approval checks it again against the current tree. A suggestion that points to someone who is no longer in the tree cannot be approved and must be rejected.
+- The connection rule applies to suggestions too. The Worker refuses a new person with no parent or spouse link, and the admin's approval checks it again against the current tree. A suggestion that points to someone who is no longer in the tree cannot be approved and must be rejected.
 - The review screen does not show anyone's year of birth. For edits it only says that the year of birth changed.
 - A suggestion is kept (not deleted) if saving to GitHub fails during approval.
 - Everything uses free plans only: GitHub Pages and Cloudflare Workers and KV. Do not add anything that needs a paid plan.
@@ -182,5 +182,5 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 ## Current version
 
-- v2.3.0 (ready to release once the hand checks pass): Search and link people. Before it: v2.2.0 Year of birth and delete rule, v2.1.0 Member suggestions, v2.0.0 Saved family data, v1.1.0 Family tree launch.
+- v2.4.0 (ready to release once the hand checks pass): Simpler person page, parents linked and never added. Before it: v2.3.0 Search and link people, v2.2.0 Year of birth and delete rule, v2.1.0 Member suggestions, v2.0.0 Saved family data, v1.1.0 Family tree launch.
 - When the Worker changes, update Cloudflare first (Edit code, Deploy) and push the site afterwards. The Worker still accepts everything older versions of the site send.

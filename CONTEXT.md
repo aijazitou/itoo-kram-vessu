@@ -4,10 +4,10 @@ This file is the project's memory. Update it after every discussion, so we do no
 
 ## Current state (6 December 2026)
 
-- Released: v2.1.0 (member suggestions). Built and tested, waiting for the owner's hand checks and release: v2.2.0 (year of birth, delete rule, surname, Worker year check) and v2.3.0 (search and link people). The changelog assumes v2.2.0 was released before v2.3.0. If it was not, release v2.2.0 first, or tell me and I will merge the entries.
-- The live data has 255 people (`data/tree.json`, surname already standardised to "Itoo"). 176 have no year of birth; each is asked for one when edited. 123 have only one parent listed.
-- One existing entry breaks the age rule: Ahad Bhat is recorded as older than his parent Ahmad Bhat. The rule only checks new or changed links, so he can still be edited. The owner may want to correct the years.
-- Adoption is deliberately not built. A person has at most two parents today. The owner will ask for adoption separately (idea discussed: a second list of adoptive parents).
+- Released: v2.1.0 (member suggestions). Built and tested, waiting for the owner's hand checks and release: v2.2.0 (year of birth, delete rule, surname, Worker year check), v2.3.0 (search and link people) and v2.4.0 (simpler person page, parents linked and never added). The changelog assumes they are released in that order. If v2.2.0 or v2.3.0 were never released separately, tell me and I will merge the entries.
+- The live data had 255 people when last uploaded (`data/tree.json`, surname already "Itoo"). 176 have no year of birth; each is asked for one when edited. 123 have only a father listed.
+- Root: Mugi Itoo (p109). 223 people descend from him and 30 more are spouses who married in. Two entries are outside that: Ahmad Bhat (p95) and a second "Ahad Bhat" (ahad-bhat-otje). See "Open questions".
+- Adoption is deliberately not built. A person has at most two parents. The owner will ask for it separately.
 
 ## Decisions made
 
@@ -108,4 +108,25 @@ This file is the project's memory. Update it after every discussion, so we do no
   2. The root (Mugi Itoo) is already in the tree, so everyone else must be a descendant (or a spouse who married in). There must be no option to add a parent. A father or mother can only be linked from people already in the tree, and a mother must first have been added as the spouse of the father. Age rule stays. A spouse can still be added (may be from another family).
 - Facts found in the live data (for the questions): Mugi Itoo (p109) has no parents and no spouse. 223 people are his descendants and 30 more are spouses of descendants. Two people are neither: Ahmad Bhat (p95) and Ahad Bhat (ahad-bhat-otje). 123 people have only a father listed (no mother). All 101 people with two parents have parents who are married to each other, so "the mother must be the father's spouse" already matches the data.
 - Status: questions asked. Nothing decided or built yet.
+
+### 6 December 2026 (built: v2.4.0)
+
+- Owner's answers: remove the chip under the name (keep the grey dot); birthplace, work and death details only in the Edit form; bio on top and the Edit button below it; no legends; remove the lists of parents, brothers and sisters and sons and daughters; the bio must be full screen width and wrap (only the tree scrolls); Edit opens a small menu (Edit details, Add spouse, Add son or daughter); Edit shown to admin and members only; remove "+ Add a person"; remove "Add brother or sister" (they are added as children of the parents); remove the marriage question; a kid can be added to a father or a mother; a person may have only a mother or only a father; a new spouse's own family can never be added; spouse choices as before (cousins allowed); version v2.4.0; "do what is best" for the other-parent question and the member rules.
+- Decisions I made (owner to say if any is wrong):
+  - Year of death is no longer shown anywhere (the owner said keep it but do not display it). It is in the Edit form. The rule in `PROJECT_RULES.md` that said the death year is shown has been changed.
+  - The father and mother of one person must already be husband and wife. Once one parent is chosen in the Edit form, only that person's spouses are offered for the other. With neither chosen, all people of the right gender are offered. Saving two parents who are not married is refused (only for new or changed links).
+  - A son or daughter list also offers existing children who have only one parent, when the person is that parent's spouse. This is how a mother is linked to a child who only has a father.
+  - A new child gets this person and this person's spouse; with several spouses the site asks who the other parent is, with "Not listed" as an option.
+  - Old pending "add a parent" suggestions cannot be approved; the review card says why and the admin rejects them.
+  - Members use the same Edit menu, search box and rules. Their link suggestions no longer carry a marriage flag.
+  - "+ Add the first person" appears on the list only when the tree is empty (needs `SHOW_RESET_TOOLS` true).
+- Built: new person page, Edit menu, no add-parent or add-sibling, pair rule, updated Worker (refuses new people with no parent or spouse; no `childId`, no `married`), styles, rules, tests and changelog.
+- Files changed: `tree.html`, `style.css`, `worker/worker.js`, and the four documents.
+- Tests (simulated browser, GitHub and Worker mocked, real data): 48 older checks, 67 new v2.4.0 checks and 31 Worker checks all passed. The old v2.3.0 link checks were replaced because the flows changed.
+- Not tested here (owner to check by hand on a phone and a laptop): how the new page looks (nothing is shown below the bio except the Edit button), that the bio never scrolls sideways, the Edit menu and the search box on a phone, real GitHub commits and the real Worker.
+- Deploy order: 1) paste the new `worker/worker.js` into Cloudflare (Edit code, Deploy); 2) push `tree.html`, `style.css` and the documents to GitHub; 3) hand-test: open a person, tap Edit, Add son or daughter (new child), Add spouse (existing and new), link a mother to a child, try Father and Mother in Edit details, send and approve a member suggestion.
+
+## Open questions (6 December 2026)
+
+- Data cleanup asked by the owner: "Remove Ahmad Bhat. Make Ahad Bhat son of Karim Itoo." The data is tangled: the real Ahad Bhat is p10 (born 1905, died 1956, wife Mukhti Itoo, five children, bio already says he was adopted by Khadim Ded, wife of Karim Itoo). He is recorded as the child of p95, which was originally just "Bhat" (father, with a wife p96). p95 was later renamed "Ahmad Bhat" (born 1939) and a second, empty "Ahad Bhat" (ahad-bhat-otje, no details) was added above him. Waiting for the owner to say: (1) is p10 the Ahad Bhat who becomes Karim Itoo's son (father only, since adoption is not built)? (2) delete p95 (Ahmad Bhat)? (3) delete the empty duplicate ahad-bhat-otje? Nothing has been changed in the data.
 

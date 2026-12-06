@@ -15,37 +15,41 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 
 - [ ] The page fits the screen width. It cannot be dragged sideways.
 - [ ] Only the family tree box scrolls sideways, and it starts centred on the person.
-- [ ] Long names and bios wrap and do not widen the page.
+- [ ] Long names wrap and do not widen the page.
+- [ ] The bio is as wide as the screen and wraps. It does not scroll sideways, and only the tree box does.
 - [ ] Buttons are easy to tap.
 
 ## Laptop layout (about 1280 px wide)
 
 - [ ] The list of everyone is on the left, the person on the right.
 - [ ] The header is compact. The photo does not fill the screen.
-- [ ] The tree spans the width. Facts and bio are on the left, lists on the right.
+- [ ] The tree and the bio use the full width.
 
 ## Person page
 
-- [ ] Order is: photo and name, family tree, facts and bio, then lists.
-- [ ] Parents, brothers and sisters, spouses and children appear in the tree and in the lists.
-- [ ] Tapping anyone opens their page.
+- [ ] Order is: search bar (list), photo and name, family tree, About with the bio, then the Edit button below the bio. Nothing else.
+- [ ] There is no facts block (birthplace, died, spouse, children), no lists of spouse, parents, brothers and sisters or sons and daughters, no legends, and no Living or Passed away text.
+- [ ] A grey dot shows on a person who has passed away, a green dot on a living person. No death year, birth year or birthplace is shown.
+- [ ] Parents, brothers and sisters, spouses and children appear in the tree. Tapping anyone opens their page.
 - [ ] A spouse sits in a gold frame with "Husband" or "Wife", and never looks like a sibling.
 - [ ] A person with two spouses shows "First wife" and "Second wife" (try Ismail Itoo or Karim Itoo).
 - [ ] Half brothers and half sisters are labelled.
-- [ ] Empty sections say so, for example "No sons or daughters listed".
-- [ ] Living and passed-away people are marked correctly.
+- [ ] A visitor sees no Edit button. The admin and a signed-in member see it.
+- [ ] The Edit button opens a menu with exactly: Edit details, Add spouse (or Add another spouse), Add son or daughter.
+- [ ] The list has no "+ Add a person" button.
 
 ## Privacy rules
 
 - [ ] No birth year and no age appear anywhere (header, facts, list, tree, forms for picking people).
-- [ ] The death year still shows for people who passed away.
+- [ ] The death year is not shown anywhere (it is only in the Edit form).
 - [ ] Search the page text for the original program's name. It must not appear.
 - [ ] The surname appears only as "Itoo" in names and bios. Search the data file for "Yetoo", "Yatoo" and "Eatoo"; none must be found.
 
 ## Editing
 
-- [ ] Add a person from the list, then delete them.
-- [ ] Add a spouse, parent, brother or sister, and son or daughter from a person's page. Links are correct on both people.
+- [ ] Add a son or daughter from the Edit menu, then delete them as admin.
+- [ ] Add a spouse and a son or daughter from the Edit menu. Links are correct on both people.
+- [ ] The Edit form shows birthplace, work and year and place of death.
 - [ ] Edit a person's details, bio and year of birth. The year of birth is saved but not shown.
 - [ ] Add a photo. It appears everywhere that person appears. Remove the photo and the placeholder returns.
 - [ ] Saving with an empty name is refused with a clear message.
@@ -95,33 +99,32 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 - [ ] Each delete makes one commit. There is no restore option anywhere.
 - [ ] A visitor and a member see no Delete button.
 
-## Search and link people (v2.3.0)
+## Search and link people
 
-- [ ] "+ Add spouse" opens a search box. The spouse list has only people of the other gender and hides the person, their ancestors, descendants, brothers, sisters and current spouses.
+- [ ] Edit menu, Add spouse: a search box opens. The list has only people of the other gender and hides the person, their ancestors, descendants, brothers, sisters and current spouses.
 - [ ] Each row says "Son of …" or "Daughter of …". No birth year or place is shown.
 - [ ] Typing part of a name, or part of a father's name, narrows the list.
-- [ ] Tapping a person links them at once, with no name or year asked. The page shows them. One commit is made.
+- [ ] Tapping a person links them at once, with no name or year asked. The tree shows them. One commit is made.
 - [ ] Picking someone who already has a spouse (or for a person who has one) asks first. Cancel keeps the list open and changes nothing. "Yes, add" adds an additional spouse ("Second wife").
-- [ ] "+ Add '<name>' as a new person" opens the form with the name filled in, the gender chosen, no Spouses list, and still needs a year of birth.
-- [ ] "+ Add parent": only the right gender is listed, and the person's descendants are not. A parent younger than the child is refused with the dates message (no years shown). The same year is allowed. A missing year skips the check.
-- [ ] Picking a parent when the child has another parent asks "Are X and Y married to each other?". Yes links them as spouses. No links only the parent. No question when they are already married.
-- [ ] "+ Add parent" disappears when a person has two parents.
-- [ ] Brother or sister: only people with no parents are listed. The picked person gets the same parents. No button when the person has no parents.
-- [ ] Son or daughter: a child with no parents gets this person, plus the spouse if there is one. With two spouses it asks who the other parent is. A child older than the parent is refused.
-- [ ] Edit form: Father, Mother and Spouses are tap-to-choose boxes with × to remove. Saving keeps the links on both people.
-- [ ] Editing a person so that a parent becomes younger than a child is refused. An older entry that already breaks the rule (Ahad Bhat) can still be edited for other fields.
-- [ ] As a member: the same search box works. A link is sent as a suggestion, the tree and GitHub are unchanged, and the Review screen shows a clear card, for example "Add Zeba as mother of Ali" with "Married to each other: Yes/No".
-- [ ] Approve applies the link and makes one commit. Approving a link to a deleted person is refused and the card explains why.
-- [ ] A new person added as a parent through "+ Add as a new person" asks the marriage question first, and the answer is kept when a member sends it.
-- [ ] A visitor can't open the search box.
+- [ ] "+ Add '<name>' as a new person" (spouse) opens the form with the name filled in and the gender chosen. There is no Spouses list and no Father or Mother field. A year of birth is required.
+- [ ] Edit menu, Add son or daughter: a new child gets this person and this person's spouse as parents. With two spouses it asks who the other parent is ("Not listed" is an option). With no spouse the child has one parent. Works from a father and from a mother.
+- [ ] A child older than the parent is refused with the dates message (no years shown). The same year is allowed. A missing year skips the check.
+- [ ] The son or daughter list offers children who have only a father (or only a mother) when this person is that parent's spouse. Choosing one links this person as the missing parent. A woman who is not yet the father's spouse sees no one.
+- [ ] There is no "Add parent" and no "Add brother or sister" anywhere.
+- [ ] Edit form: Father, Mother and Spouses are tap-to-choose boxes with × to remove. With the father chosen, only his spouses are offered as mother, and the other way round. With neither chosen, all people of the right gender are offered. Saving keeps the links on both people.
+- [ ] Saving two parents who are not husband and wife is refused. An existing person whose parents are already married can still be edited.
+- [ ] Editing a person so that a parent becomes younger than a child is refused. An older entry that already breaks the rule can still be edited for other fields.
+- [ ] As a member: the same Edit menu and search box work. A new child or spouse and a link are sent as suggestions, the tree and GitHub are unchanged, and the Review screen shows a clear card.
+- [ ] Approve applies a link or a new person and makes one commit. A link to a deleted person, or to a mother who is not the father's spouse, is refused and the card explains why.
+- [ ] An old "add a parent" suggestion shows "Can't be approved" and can only be rejected.
 
 ## Connection rule
 
-- [ ] "+ Add a person" from the list with no father, mother or spouse chosen is refused with the connection message.
-- [ ] The same form with a father, mother or spouse chosen saves.
-- [ ] Adding a spouse, parent, brother or sister, or son or daughter from a person's page saves without extra steps.
+- [ ] A new person with no father, mother or spouse is refused with the message about son or daughter or spouse.
+- [ ] Adding a son or daughter, or a spouse, from the Edit menu saves without extra steps.
+- [ ] There is no way to add a new father or mother.
 - [ ] Editing a person and removing all their links is refused, unless they have children.
-- [ ] With `SHOW_RESET_TOOLS` set to `true`, after "Start an empty tree" the first person can be added without a connection. Set it back to `false` afterwards.
+- [ ] With `SHOW_RESET_TOOLS` set to `true`, after "Start an empty tree" the list shows "+ Add the first person" and it works without a connection. Set it back to `false` afterwards.
 
 ## Masked features
 
@@ -130,7 +133,7 @@ Run this after every change, before creating a release. Test on a phone-sized sc
 
 ## Data and backup
 
-- [ ] The list shows the expected number of people (110 at the start, 255 on 5 December 2026) and loads from `data/tree.json`.
+- [ ] The list shows the expected number of people (110 at the start, 255 on 5 December 2026, fewer after the cleanup in v2.4.0) and loads from `data/tree.json`.
 - [ ] "Download a backup file" works.
 - [ ] "Load a backup file" restores the tree from that file.
 - [ ] Reloading the page keeps saved changes (they come from `data/tree.json`).

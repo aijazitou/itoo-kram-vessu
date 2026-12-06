@@ -2,6 +2,15 @@
 
 All notable changes are listed here, newest first.
 
+## v2.4.0: Simpler person page, parents linked and never added
+
+- The person page now shows only the search bar, the photo and name, the family tree, the bio and an Edit button below the bio. The facts block, the lists of spouse, parents, brothers and sisters and sons and daughters, the legends and the Living or Passed away text are gone. The grey dot stays.
+- The Edit button opens a small menu: Edit details, Add spouse, Add son or daughter. Members and the admin see it, visitors do not.
+- There is no way to add a parent any more. A father or mother can only be linked from people already in the tree, and the mother must already be the father's spouse. "Add brother or sister" and the "+ Add a person" button are removed: everyone is added as a son or daughter, or as a spouse.
+- A son or daughter can be added to a father or to a mother. The list can also link a child who is missing a parent.
+- Year of death, birthplace and work are no longer shown. They are in the Edit form only.
+- The Worker (`worker/worker.js`) refuses new people with no parent or spouse. Update it in Cloudflare before pushing the site.
+
 ## v2.3.0: Search and link people
 
 - The Add spouse, parent, brother or sister, and son or daughter buttons now open a search box. Pick someone already in the tree, and they are linked at once with no name asked. Or add a new person, with the typed name filled in.

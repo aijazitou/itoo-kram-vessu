@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-06T23:42:30.788Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-06T23:42:57.633Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -236,7 +236,6 @@
 {"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p124"],"spouses":[],"bio":"Commonly called Ahad Kak. He was a teacher.\n\nAhad Kak adopted Manzoor Ahmad.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"gousia-sb0e","name":"Gousia","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":["p7"],"bio":"","photo":null,"place":"Haiblishi","diedPlace":"","job":""},
 {"id":"rayaan-rasool-yetoo-1110","name":"Rayaan Rasool Itoo","g":"m","born":2025,"died":null,"deceased":false,"parents":["p7"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"ahad-bhat-otje","name":"Ahad Bhat","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":[],"bio":"","photo":null,"place":"Khanyar Srinagar","diedPlace":"","job":""},
 {"id":"gh-mohd-itoo-6sp5","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"rafiya-kvle","name":"Rafiya Yousuf","g":"f","born":1986,"died":null,"deceased":false,"parents":["p42"],"spouses":["p6"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"aafiya-738c","name":"Aafiya Yousuf","g":"f","born":1987,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

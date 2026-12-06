@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-06T23:39:35.382Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-06T23:39:55.041Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -10,7 +10,7 @@
 {"id":"p7","name":"Mudasir Rasool Itoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["gousia-sb0e"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p8","name":"Inunnoor Rasool Itoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p9","name":"Umar Rasool Itoo","g":"m","born":1997,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p10","name":"An Ahad Itoo","g":"m","born":1905,"died":1956,"deceased":true,"parents":["p95"],"spouses":["p11"],"bio":"Ahad Bhat was born in Khanyar Vessu. He was adoped by his maternal aunt Khadim Ded. Khadim Ded was wife of karim Itoo.","photo":null,"place":"Khanyar Srinagar","diedPlace":"Vessu","job":""},
+{"id":"p10","name":"Ab Ahad Itoo","g":"m","born":1905,"died":1956,"deceased":true,"parents":["p95"],"spouses":["p11"],"bio":"Ahad Bhat was born in Khanyar Vessu. He was adoped by his maternal aunt Khadim Ded. Khadim Ded was wife of karim Itoo.","photo":null,"place":"Khanyar Srinagar","diedPlace":"Vessu","job":""},
 {"id":"p11","name":"Mukhti Itoo","g":"f","born":1911,"died":2003,"deceased":true,"parents":["p87","p86"],"spouses":["p10"],"bio":"","photo":null,"place":"","diedPlace":"Vessu","job":""},
 {"id":"p12","name":"Ghulam Nabi Itoo","g":"m","born":1934,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":["p31"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p13","name":"Saja Begum","g":"f","born":1932,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":["p39"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

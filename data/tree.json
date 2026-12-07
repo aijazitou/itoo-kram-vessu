@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-07T15:54:58.873Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-07T15:55:01.477Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -23,7 +23,7 @@
 {"id":"p20","name":"Jawad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p21","name":"Jahanara Itoo","g":"f","born":1985,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p22","name":"Junaid Itoo","g":"m","born":1994,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p23","name":"Raja Banoo Itoo","g":"f","born":1950,"died":null,"deceased":true,"parents":[],"spouses":["p14"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p23","name":"Raja Banoo Itoo","g":"f","born":1950,"died":null,"deceased":true,"parents":["p150"],"spouses":["p14"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p24","name":"Manzoor Ahmad Itoo","g":"m","born":1967,"died":null,"deceased":true,"parents":["p14","p23"],"spouses":[],"bio":"Manzoor Ahmad died young, at around 9 years of age.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p25","name":"Naseema Itoo","g":"f","born":1968,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p68"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p26","name":"Mohammad Yousuf Itoo","g":"m","born":1969,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p73"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

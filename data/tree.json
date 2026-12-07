@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-07T15:55:10.769Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-07T16:09:57.281Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -254,6 +254,7 @@
 {"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":[],"spouses":["p4"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"fatah-begum-vzvy","name":"Fatah Begum","g":"f","born":1950,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
 {"id":"qadir-itoo-5smq","name":"Qadir Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"Vessu","job":""},
-{"id":"saba-eo83","name":"Saba","g":"f","born":1938,"died":null,"deceased":true,"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"","parents":["p150"],"spouses":[]}
+{"id":"saba-eo83","name":"Saba","g":"f","born":1938,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
+{"id":"test-6x6v","name":"Test","g":"m","born":2017,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p1","sumaya-akhter-fx0i"],"spouses":[]}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-07T00:13:44.359Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-07T08:08:55.971Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker. Works for the downtrodden.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -7,7 +7,7 @@
 {"id":"p4","name":"Muzaffar Rasool Itoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["mehmooda-akhter-xjag"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p5","name":"Akhter Itoo","g":"m","born":1983,"died":1983,"deceased":true,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p6","name":"Imtiyaz Rasool Itoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["rafiya-kvle"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p7","name":"Mudasir Rasool Itoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p7","name":"Mudasir Rasool Itoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["gousia-sb0e"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p8","name":"Inunnoor Rasool Itoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p9","name":"Umar Rasool Itoo","g":"m","born":1997,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p10","name":"Ab Ahad Itoo","g":"m","born":1905,"died":1956,"deceased":true,"parents":["p92"],"spouses":["p11"],"bio":"Ahad Bhat was born in Khanyar Vessu. He was adoped by his maternal aunt Khadim Ded. Khadim Ded was wife of Karim Itoo.","photo":null,"place":"Khanyar Srinagar","diedPlace":"Vessu","job":""},
@@ -232,7 +232,7 @@
 {"id":"zaira-yousuf-ybk1","name":"Zaira Yousuf","g":"f","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in vessu and I'm still studying","photo":null,"place":"Anantnag","diedPlace":"","job":"Student"},
 {"id":"shahid-yousuf-48ue","name":"Shahid Yousuf","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in Vessu and work in the radiology department.","photo":null,"place":"Anantnag","diedPlace":"","job":"Radiology department"},
 {"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p124"],"spouses":[],"bio":"Commonly called Ahad Kak. He was a teacher.\n\nAhad Kak adopted Manzoor Ahmad.","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"gousia-sb0e","name":"Gousia","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null,"place":"Haiblishi","diedPlace":"","job":""},
+{"id":"gousia-sb0e","name":"Gousia","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":["p7"],"bio":"","photo":null,"place":"Haiblishi","diedPlace":"","job":""},
 {"id":"rayaan-rasool-yetoo-1110","name":"Rayaan Rasool Itoo","g":"m","born":2025,"died":null,"deceased":false,"parents":["p7"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"gh-mohd-itoo-6sp5","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"rafiya-kvle","name":"Rafiya Yousuf","g":"f","born":1986,"died":null,"deceased":false,"parents":["p42"],"spouses":["p6"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

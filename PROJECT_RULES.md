@@ -158,6 +158,16 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - Release title format: `v1.2.0: Short feature name`. Release label: None.
 - Update `CHANGELOG.md` with each release.
 
+## Releases and rollback
+
+- A release is a GitHub release with a tag. Tag: `v2.4.0`. Title: `v2.4.0: Short feature name`. Release label: None. Notes: copy the entry from `CHANGELOG.md`. Create it from `main`, at a commit where the site opens and shows everyone, and only after the hand checks in `TESTING.md` pass.
+- A release holds the code only. The family data (`data/tree.json`) changes every time the admin saves, so it is never rolled back with the code.
+- To roll back the code: open the release, download the source, and copy back only `tree.html`, `style.css`, `index.html` and `worker/worker.js`, then commit and push. Or, with Git: `git checkout v2.4.0 -- tree.html style.css index.html worker/worker.js`, then commit and push. Never use a whole-repository reset or revert, because it would also roll back the family data.
+- The Worker lives in Cloudflare, not on GitHub. After a code rollback, paste the `worker/worker.js` of that release into Cloudflare (Edit code, then Deploy). Cloudflare also lists earlier deployments of the Worker if one is needed quickly.
+- To roll back the data: open `data/tree.json` on GitHub, choose History, open the last good version, copy its Raw text and commit it as `data/tree.json`.
+- Before each release, use "Download a backup file" and keep the file privately on the computer (not in the repository), named like `tree-backup-v2.4.0-2026-12-06.json`.
+- Do not push `data/tree.json` from the computer, and pull before every push, so the data on GitHub is never overwritten.
+
 ## Process for every change
 
 1. Read this file, `CONTEXT.md` and `TESTING.md`.
@@ -182,5 +192,5 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 
 ## Current version
 
-- v2.4.0 (ready to release once the hand checks pass): Simpler person page, parents linked and never added. Before it: v2.3.0 Search and link people, v2.2.0 Year of birth and delete rule, v2.1.0 Member suggestions, v2.0.0 Saved family data, v1.1.0 Family tree launch.
+- v2.4.0: Simpler person page, parents linked and never added (stable, 6 December 2026). It also contains the work of v2.2.0 (year of birth, delete rule, surname) and v2.3.0 (search and link people), which were never released separately. Before it: v2.3.0 Search and link people, v2.2.0 Year of birth and delete rule, v2.1.0 Member suggestions, v2.0.0 Saved family data, v1.1.0 Family tree launch.
 - When the Worker changes, update Cloudflare first (Edit code, Deploy) and push the site afterwards. The Worker still accepts everything older versions of the site send.

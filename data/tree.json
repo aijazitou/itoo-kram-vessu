@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-07T16:10:13.895Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-07T16:48:24.663Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -89,7 +89,7 @@
 {"id":"p87","name":"Ismail Itoo","g":"m","born":1885,"died":1930,"deceased":true,"parents":["p92","p93"],"spouses":["p86","p88"],"bio":"Ismail Itoo married Khurshi, gave birth to Mukhti and Qadir. Khurshi died and Ismail Itoo married Farzi.\nKhurshi was daughter of Ramzan Shekh of Sopar.\n\nFarzi was daughter of Rahim Dar, a redisent of Vessu.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p88","name":"Farzi Itoo","g":"f","born":1890,"died":1940,"deceased":true,"parents":[],"spouses":["p87"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p89","name":"Qadir Itoo","g":"m","born":1915,"died":1933,"deceased":true,"parents":["p87","p86"],"spouses":[],"bio":"Qadir died at 18, after two years of marriage. He had married Saja from Khandipura\n\nHe expired while cutting a popular tree.","photo":null,"place":"Vessu","diedPlace":"Vessu","job":""},
-{"id":"p90","name":"Jana","g":"f","born":1930,"died":null,"deceased":true,"parents":["p87","p88"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"Housewife"},
+{"id":"p90","name":"Jana","g":"f","born":1930,"died":null,"deceased":true,"parents":["p87","p88"],"spouses":["ab-kabir-ganie-ouxb"],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"Housewife"},
 {"id":"p91","name":"Ghulam Hasan","g":"m","born":1935,"died":1983,"deceased":true,"parents":["p87","p88"],"spouses":[],"bio":"Ghulam Hasan died while cutting a popular tree.","photo":null,"place":"Vessu","diedPlace":"Vessu","job":""},
 {"id":"p92","name":"Karim Itoo","g":"m","born":1860,"died":null,"deceased":true,"parents":["p97"],"spouses":["p93","p94"],"bio":"Karim Itoo founded the Karim Itoo clan.","photo":null,"place":"Vessu","diedPlace":"","job":""},
 {"id":"p93","name":"Name Not Known","g":"f","born":1870,"died":null,"deceased":true,"parents":[],"spouses":["p92"],"bio":"First wife (name not known) of Karim Itoo died after giving birth to Ismail Itoo. Ismail was brought up by Karim Itoo next wife Khadim Ded.","photo":null,"place":"Achhabal","diedPlace":"Vessu","job":"Housewife"},
@@ -254,6 +254,7 @@
 {"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":[],"spouses":["p4"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"fatah-begum-vzvy","name":"Fatah Begum","g":"f","born":1950,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
 {"id":"qadir-itoo-5smq","name":"Qadir Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"Vessu","job":""},
-{"id":"saba-eo83","name":"Saba","g":"f","born":1938,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""}
+{"id":"saba-eo83","name":"Saba","g":"f","born":1938,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
+{"id":"ab-kabir-ganie-ouxb","name":"Ab. Kabir Ganie","g":"m","born":1930,"died":null,"deceased":false,"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":"","parents":[],"spouses":["p90"]}
 ]
 }

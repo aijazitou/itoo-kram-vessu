@@ -35,14 +35,26 @@ To start a new chat, upload: `CONTEXT.md`, `PROJECT_RULES.md`, `TESTING.md`, `tr
 - Members can suggest new people, edits and links. The admin approves. Every rule is checked again on approval. Old "add a parent" suggestions can only be rejected.
 - Every change needs the full `TESTING.md` run, and the Worker must be updated in Cloudflare before the site is pushed when the Worker changes. A release holds code only; roll back by copying back only `tree.html`, `style.css`, `index.html` and `worker/worker.js`, never the whole repository.
 - Surname is "Itoo" everywhere (names and bios). Person IDs such as `rayaan-rasool-yetoo-1110` are internal and stay.
+- There is no rule about the surname of adopted sons or ghar damaad. The old rule was removed on 7 December 2026 and is not enforced.
+- A spouse with no parents and no children is allowed (approved by the owner, 7 December 2026). Deleting a person is not blocked for this reason.
+- The owner updates the data by hand, one person at a time. Counts in the documents (people, no birth year, only a father) may be out of date and are not a problem.
+- Ahad Bhat cleanup done (7 December 2026): `p10` is now "Ab Ahad Itoo", with Khadim Ded (`p94`) as his only parent. `p95` and the empty duplicate `ahad-bhat-otje` were deleted. The other "Ab Ahad Itoo" (`ab-ahad-itoo-fst7`, son of `p124`) is a different person.
+
+## Next up
+
+Full descriptions are in GitHub Issues. Copy the issue number here when it exists (GitHub gives it automatically).
+
+**Release v2.4.1 (fix)**
+- **Bug: Children's connecting line is drawn under the middle of the siblings row** (label bug, low priority, display only). When a person with several brothers or sisters is selected, the line to their children is drawn at the middle of the siblings row instead of under the selected person and his wife. Example: Muzaffar Rasool Itoo (selected, far left) and his children Zaid, Sadia and Hadia, whose line ends under Akhter Itoo. Seen on phone and laptop. No effect on the data. Issue number: to add.
+
+**Release v2.5.0 (feature)**
+- **Feature: Adoption, adoptive parents** (label enhancement). Rules are NOT agreed yet. All the open questions are in the issue. Do not build anything until the owner has answered them, and then put the agreed rules in `PROJECT_RULES.md`. Needs a Worker update in Cloudflare if members can suggest adoptive links. Issue number: to add.
 
 ## Open questions
 
-- **Ahad Bhat and Ahmad Bhat (data cleanup, waiting for the owner).** The real Ahad Bhat is `p10` (born 1905, died 1956, wife Mukhti Itoo, five children; bio says adopted by Khadim Ded, wife of Karim Itoo). He is recorded as child of `p95`, which was originally just "Bhat" and was later renamed "Ahmad Bhat" (born 1939). A second, empty "Ahad Bhat" (`ahad-bhat-otje`) sits above him. Asked: link `p10` to Karim Itoo (`p92`) as father only? Delete `p95`? Delete the empty duplicate? Can be done on the site (Edit details, then Delete) or by a corrected `tree.json`.
-- Deleting a person can leave a spouse with no connection (for example a wife with no parents and no children). Not blocked yet; owner has not decided.
 - Safeguard idea: make the site refuse to save an empty or much smaller tree, so an empty save can never overwrite the data. Not built.
 - Save the test scripts in the repository (for example `tools/tests`) so a new chat can rerun them. Not done.
 - Manuscript pages 1 to 3 are still to be added. Suli (Sultan Ahmad) and his five children are held back until confirmed.
 - Other names (Mohd, Gh., Begum and so on) are not standardised yet (page 5 draft sheet "Names to standardise"). Needs the owner's approval per rename.
 - `README.md` says to keep the repository private; `PROJECT_RULES.md` says privacy is on hold and the repository is public. The owner should decide which is right. Privacy (private repository and Cloudflare Access) is on hold.
-- Adoption (next big feature, owner will start it separately).
+- Adoption: rules still to be agreed. See "Next up" and the GitHub issue.

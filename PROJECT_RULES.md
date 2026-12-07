@@ -73,7 +73,7 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - The admin is asked to confirm. The message says it cannot be undone.
 - If the person has children, they stay in the tree as long as they have another parent listed. The link to the deleted person is removed.
 - A person cannot be deleted while any child has no other parent. The admin must delete those children first. The message names them. This is checked in the Delete button and again inside the delete function.
-- Open question: deleting someone can leave a spouse with no connection. This is not blocked yet. See `CONTEXT.md`.
+- Deleting someone can leave a spouse with no parents and no children. This is allowed and approved by the owner (7 December 2026). It is not blocked.
 
 ## Linking people rules
 
@@ -135,7 +135,6 @@ Family tree of the Itoo Kram of village Vessu, Qazigund, Anantnag, J&K, India. F
 - The surname is spelled only "Itoo" (not Yetoo, Yatoo or Eatoo). Person IDs (for example `rayaan-rasool-yetoo-1110`) are internal, never shown, and are not renamed, because links depend on them. Muhammad variants are written "Mohd". Ghulam variants are written "Gh.". Abdul is written in full.
 - "Begum" is added only to a woman who has no surname (for example Jana Begum). A woman who already has a surname keeps it (for example Inunnoor Rasool Itoo).
 - Pet names and notes from the manuscripts go in the bio (for example "Known as Momi").
-- Adopted sons and ghar damaad keep their own family surname (for example Akbar Bhat, Kud Dar, Shaban Bhat), and their children use it too.
 - The surname was standardised to "Itoo" on 5 December 2026. Other names (Mohd, Gh., Begum and so on) were not renamed yet. A list of suggested renames is in the page 5 draft sheet "Names to standardise".
 
 ## Manuscript data

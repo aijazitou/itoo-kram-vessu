@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:57:18.869Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:59:10.057Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -107,7 +107,7 @@
 {"id":"p109","name":"Mogi Itoo","g":"m","born":1775,"died":null,"deceased":true,"parents":[],"spouses":[],"bio":"The history of the Itoo clan in village Vessu begins with Mogi Itoo, also known as Magi Itoo. He came from Thejwara, Achabal, and settled in Vessu.\n\nHis given name was most likely Maqbool Itoo, as Maqbool is commonly called Magi in Kashmir. Very little is known about his life.","photo":null,"place":"Achhabal","diedPlace":"Vessu","job":""},
 {"id":"p111","name":"Sakhi Itoo","g":"m","born":1930,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p112","name":"Samad Itoo","g":"m","born":1842,"died":null,"deceased":true,"parents":["p105"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p113","name":"Anwar Itoo","g":"m","born":1864,"died":null,"deceased":true,"parents":["p112"],"spouses":[],"bio":"Founder of the Anwar clan.","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p113","name":"Anwar Itoo","g":"m","born":1864,"died":null,"deceased":true,"parents":["p112"],"spouses":[],"bio":"Founder of the Anwar clan. The five sons of Anwar Itoo have founded five clans.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p114","name":"Gh. Nabi Itoo","g":"m","born":1886,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p115","name":"Ahsan Itoo","g":"m","born":1891,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p116","name":"Ab Qudoos Itoo","g":"m","born":1890,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"Founder of Qud Itoo family.","photo":null,"place":"","diedPlace":"","job":""},

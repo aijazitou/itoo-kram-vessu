@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T13:23:22.787Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T13:23:51.843Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -284,7 +284,7 @@
 {"id":"mohd-ambir-itoo-mef0","name":"Mohd Ambir Itoo","g":"m","born":1937,"died":null,"deceased":true,"bio":"Mohd Ambir died at 5 years of age.","photo":null,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":[]},
 {"id":"mohd-ibrahim-itoo-bmtj","name":"Mohd Ibrahim Itoo","g":"m","born":1938,"died":null,"deceased":true,"bio":"Mohd Ibrahim died very young, at only 13 months.","photo":null,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":[]},
 {"id":"gh-rasool-itoo-jn8y","name":"Gh Rasool Itoo","g":"m","born":1939,"died":null,"deceased":true,"bio":"Gh Rasool Itoo died at 2 years and 6 months.","photo":null,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":[]},
-{"id":"sarah-bano-ccbt","name":"Sarah Bano","g":"m","born":1940,"died":null,"deceased":false,"bio":"Died at 4 years of age.","photo":null,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":[]},
+{"id":"sarah-bano-ccbt","name":"Sarah Bano","g":"m","born":1940,"died":null,"deceased":true,"bio":"Died at 4 years of age.","photo":null,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":[]},
 {"id":"mohd-ayoob-itoo-hpmw","name":"Mohd Ayoob Itoo","g":"m","born":1958,"died":null,"deceased":false,"bio":"Died only 4 days old.","photo":null,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":[]}
 ]
 }

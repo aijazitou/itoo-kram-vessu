@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T11:39:39.129Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:13:57.885Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -99,7 +99,7 @@
 {"id":"p100","name":"Rasool Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p101","name":"Wazir Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p102","name":"Rehmat Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"Remat was married to Razaq Khandey as ghar jamayi","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p103","name":"Ayi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p109"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p103","name":"Ayi Itoo","g":"m","born":1880,"died":null,"deceased":true,"parents":["p109"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
 {"id":"p105","name":"Sidiq Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p106","name":"Lasi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"An ancestor of Mugdam clan and Khali Itoo clans. \n\nHe was likely the village head (Numberdar) of Vessu.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p107","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"Founder of Wombar Khandan.\nQadir had three (or four sons) - namely Subhah Itoo, Sultan Itoo, Gh Mohd Itoo and possibly a forth child.","photo":null,"place":"","diedPlace":"","job":""},
@@ -259,8 +259,8 @@
 {"id":"fatah-begum-csdn","name":"Sarva Akhtar","g":"f","born":1970,"died":null,"deceased":false,"parents":["p91"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"fatah-begum-04ms","name":"Fatah Begum","g":"f","born":1948,"died":null,"deceased":false,"parents":[],"spouses":["p91"],"bio":"","photo":null,"place":"Gundi Jaffar","diedPlace":"","job":""},
 {"id":"muntaha-iftikhar-d7mp","name":"Muntaha Iftikhar","g":"m","born":2014,"died":null,"deceased":false,"parents":["p35","p64"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
-{"id":"inaya-rasool-itoo-d3nk","name":"Inaya Rasool","g":"f","born":2018,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":[]},
-{"id":"liza-rasool-nhgm","name":"Liza Rasool","g":"f","born":2024,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":[]},
-{"id":"ariana-rasool-gyd5","name":"Ariana Rasool","g":"f","born":2025,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p6","rafiya-kvle"],"spouses":[]}
+{"id":"inaya-rasool-itoo-d3nk","name":"Inaya Rasool","g":"f","born":2018,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"liza-rasool-nhgm","name":"Liza Rasool","g":"f","born":2024,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"ariana-rasool-gyd5","name":"Ariana Rasool","g":"f","born":2025,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""}
 ]
 }

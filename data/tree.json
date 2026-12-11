@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:34:40.552Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:34:50.859Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -119,7 +119,7 @@
 {"id":"p122","name":"Saja Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":["p124"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p123","name":"Sara Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p124","name":"Gh Ahmad Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p189"],"spouses":["p122"],"bio":"Known as Ami Kak.\nAmi Kak married is his cousin Saja Begum D/O Gh Nabi Itoo, S/O of Anwar Itoo.","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p125","name":"Mohd Yaqoob Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p121","p139"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p125","name":"Mohd Yaqoob Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p126","name":"Mohd Amin Itoo","g":"m","born":1959,"died":null,"deceased":false,"parents":["p121","p139"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p127","name":"Gul Mohd Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p121","p139"],"spouses":[],"bio":"Also called Gul.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":[],"bio":"Also called Momi Kak. Wife: Sara.","photo":null,"place":"","diedPlace":"","job":""},

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:50:30.348Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:51:06.268Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -266,6 +266,7 @@
 {"id":"sara-begum-is4g","name":"Sara Begum","g":"m","born":1950,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p132"],"spouses":[]},
 {"id":"farooq-ah-itoo-8vtn","name":"Farooq Ah Itoo","g":"m","born":1955,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p132"],"spouses":[]},
 {"id":"raja-begum-alvp","name":"Raja Begum","g":"m","born":1957,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p132"],"spouses":[]},
-{"id":"naseema-begum-s2r6","name":"Naseema Begum","g":"m","born":1958,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p132"],"spouses":[]}
+{"id":"naseema-begum-s2r6","name":"Naseema Begum","g":"m","born":1958,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p132"],"spouses":[]},
+{"id":"mohd-ali-itoo-r440","name":"Mohd Ali Itoo","g":"m","born":1958,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p133"],"spouses":[]}
 ]
 }

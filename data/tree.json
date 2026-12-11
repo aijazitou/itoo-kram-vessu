@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:17:27.737Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:17:45.807Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -100,7 +100,7 @@
 {"id":"p101","name":"Wazir Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p102","name":"Rehmat Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"Remat was married to Razaq Khandey as ghar jamayi","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p103","name":"Ayi Itoo","g":"m","born":1800,"died":null,"deceased":true,"parents":["p109"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
-{"id":"p105","name":"Sidiq Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p105","name":"Sidiq Itoo","g":"m","born":1820,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p106","name":"Lasi Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"An ancestor of Mugdam clan and Khali Itoo clans. \n\nHe was likely the village head (Numberdar) of Vessu.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p107","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"Founder of Wombar Khandan.\nQadir had three (or four sons) - namely Subhah Itoo, Sultan Itoo, Gh Mohd Itoo and possibly a forth child.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p108","name":"Rahim Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"Rahim Itoo died without giving birth to any child","photo":null,"place":"","diedPlace":"","job":""},

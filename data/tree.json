@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:34:50.859Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:34:58.453Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -241,7 +241,7 @@
 {"id":"yasir-yousif-z2qt","name":"Yasir Yousuf","g":"m","born":1997,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null,"place":"Habba Kadal","diedPlace":"","job":""},
 {"id":"manzoor-a-itoo-e2jy","name":"Manzoor A Itoo","g":"m","born":1979,"died":null,"deceased":false,"parents":["ab-ahad-itoo-fst7"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
 {"id":"haleema-begum-173l","name":"Haleema Begum","g":"m","born":1954,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"Haleema Begum was married to her cousin Ab Ahad Itoo S/O Ami Kak.","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"saida-begum-4yxj","name":"Saida Begum","g":"m","born":1958,"died":null,"deceased":false,"parents":["p121","p139"],"spouses":[],"bio":"Resides in Qaimoh Kulgam","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"saida-begum-4yxj","name":"Saida Begum","g":"m","born":1958,"died":null,"deceased":false,"parents":["p121"],"spouses":[],"bio":"Resides in Qaimoh Kulgam","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"mubeena-begum-7jz0","name":"Mubeena Begum","g":"m","born":1960,"died":null,"deceased":false,"parents":["p126"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"mubeena-begum-4vla","name":"Mubeena Begum","g":"m","born":1961,"died":null,"deceased":false,"parents":["p121","p139"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"benazira-begum-uoy1","name":"Benazira Begum","g":"m","born":null,"died":null,"deceased":false,"parents":["p121","p139"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

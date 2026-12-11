@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:19:15.695Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:19:26.892Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -94,7 +94,7 @@
 {"id":"p92","name":"Karim Itoo","g":"m","born":1860,"died":null,"deceased":true,"parents":["p97"],"spouses":["p93","p94"],"bio":"Karim Itoo founded the Karim Itoo clan.","photo":null,"place":"Vessu","diedPlace":"","job":""},
 {"id":"p93","name":"Name Not Known","g":"f","born":1870,"died":null,"deceased":true,"parents":[],"spouses":["p92"],"bio":"First wife (name not known) of Karim Itoo died after giving birth to Ismail Itoo. Ismail was brought up by Karim Itoo next wife Khadim Ded.","photo":null,"place":"Achhabal","diedPlace":"Vessu","job":"Housewife"},
 {"id":"p94","name":"Khadim Ded","g":"f","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p92"],"bio":"Khadim Ded one of the six daugthers of Ahad Mir from Bachoora. She adopted Ahad Bhat, son of her sister Saba. Saba was married to Ahmad Bhat from Khanyar Srinagar.  \nKhadim Ded was a very pious lady. She wsa also very active and vitty. Mukhti used to talk more about Khadim ded (grandmother) than her own mother, who had died young.\n\nHer mother was from Sugandar Gund Chrad. (Caste Lone)","photo":null,"place":"Bachoora","diedPlace":"Vessu","job":""},
-{"id":"p97","name":"Ahmad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p97","name":"Ahmad Itoo","g":"m","born":1824,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p99","name":"Mohammad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p100","name":"Rasool Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p101","name":"Wazir Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

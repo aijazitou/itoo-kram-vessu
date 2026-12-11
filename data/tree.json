@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:56:53.431Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:57:18.869Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -278,6 +278,7 @@
 {"id":"shamshada-begum-yk1s","name":"Shamshada Begum","g":"m","born":1950,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p118"],"spouses":[]},
 {"id":"bashir-ah-itoo-y2it","name":"Bashir Ah Itoo","g":"m","born":1954,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p118"],"spouses":[]},
 {"id":"shahjahan-itoo-jj2k","name":"Shahjahan Itoo","g":"m","born":1960,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p118"],"spouses":[]},
-{"id":"mohd-iqbal-itoo-fmgx","name":"Mohd Iqbal Itoo","g":"m","born":1965,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p118"],"spouses":[]}
+{"id":"mohd-iqbal-itoo-fmgx","name":"Mohd Iqbal Itoo","g":"m","born":1965,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p118"],"spouses":[]},
+{"id":"name-not-known-c8yj","name":"Name_Not_Known","g":"m","born":1961,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p118"],"spouses":[]}
 ]
 }

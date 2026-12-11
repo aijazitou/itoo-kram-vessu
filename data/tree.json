@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:53:32.363Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:54:04.826Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -271,6 +271,7 @@
 {"id":"mohd-rafeeq-itoo-h8e6","name":"Mohd Rafeeq Itoo","g":"m","born":1960,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p133"],"spouses":[]},
 {"id":"mateena-bano-mf2w","name":"Mateena Bano","g":"m","born":1968,"died":null,"deceased":false,"bio":"Mateena Bano died young, a few months before her mariage.","photo":null,"place":"","diedPlace":"","job":"","parents":["p133"],"spouses":[]},
 {"id":"daughter-uiny","name":"Daughter","g":"m","born":1970,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p133"],"spouses":[]},
-{"id":"mohd-tanveer-itoo-dfqk","name":"Mohd Tanveer Itoo","g":"m","born":1974,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p133"],"spouses":[]}
+{"id":"mohd-tanveer-itoo-dfqk","name":"Mohd Tanveer Itoo","g":"m","born":1974,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p133"],"spouses":[]},
+{"id":"rozi-jan-o8jr","name":"Rozi Jan","g":"m","born":1975,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["gh-mohd-itoo-6sp5"],"spouses":[]}
 ]
 }

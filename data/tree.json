@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T13:04:55.690Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T13:05:36.298Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -280,6 +280,7 @@
 {"id":"shahjahan-itoo-jj2k","name":"Shahjahan Itoo","g":"m","born":1960,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p118"],"spouses":[]},
 {"id":"mohd-iqbal-itoo-fmgx","name":"Mohd Iqbal Itoo","g":"m","born":1965,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p118"],"spouses":[]},
 {"id":"name-not-known-c8yj","name":"Name_Not_Known","g":"m","born":1961,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p118"],"spouses":[]},
-{"id":"mohd-ibrahim-itoo-hdgs","name":"Mohd Ibrahim Itoo","g":"m","born":1936,"died":null,"deceased":true,"bio":"Ibrahim Itoo died at 7 years of age.","photo":null,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":[]}
+{"id":"mohd-ibrahim-itoo-hdgs","name":"Mohd Ibrahim Itoo","g":"m","born":1936,"died":null,"deceased":true,"bio":"Ibrahim Itoo died at 7 years of age.","photo":null,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":[]},
+{"id":"mohd-ambir-itoo-mef0","name":"Mohd Ambir Itoo","g":"m","born":1937,"died":null,"deceased":false,"bio":"Mohd Ambir died at 5 years of age.","photo":null,"place":"","diedPlace":"","job":"","parents":["p10","p11"],"spouses":[]}
 ]
 }

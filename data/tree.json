@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:45:50.757Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:46:51.800Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -261,6 +261,7 @@
 {"id":"muntaha-iftikhar-d7mp","name":"Muntaha Iftikhar","g":"m","born":2014,"died":null,"deceased":false,"parents":["p35","p64"],"spouses":[],"bio":"","photo":null,"place":"Vessu","diedPlace":"","job":""},
 {"id":"inaya-rasool-itoo-d3nk","name":"Inaya Rasool","g":"f","born":2018,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"liza-rasool-nhgm","name":"Liza Rasool","g":"f","born":2024,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"ariana-rasool-gyd5","name":"Ariana Rasool","g":"f","born":2025,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""}
+{"id":"ariana-rasool-gyd5","name":"Ariana Rasool","g":"f","born":2025,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"zaina-begum-mi0e","name":"Zaina Begum","g":"m","born":1948,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p132"],"spouses":[]}
 ]
 }

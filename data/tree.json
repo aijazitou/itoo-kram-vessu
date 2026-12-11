@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:40:34.786Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-11T12:40:43.449Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -125,7 +125,7 @@
 {"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":[],"bio":"Also called Momi Kak. Wife: Sara.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p129","name":"Yousuf Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p128"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p130","name":"Maqbool Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p128"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"Had no children.","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"Had no children.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p132","name":"Mohd Abdullah Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p133","name":"Kabir Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p134","name":"Ab Ahad Itoo","g":"m","born":1920,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

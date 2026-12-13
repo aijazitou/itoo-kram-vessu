@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-13T14:25:05.333Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-13T14:25:08.188Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -173,7 +173,7 @@
 {"id":"p178","name":"Gh. Qadir Itoo","g":"m","born":1946,"died":null,"deceased":false,"parents":["p176"],"spouses":[],"bio":"Gh Qadir Itoo married into the Wombar clan through his marriage to daughter of Ab Ahad Itoo, thereby becoming affiliated with the Wombar lineage by matrimonial alliance.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p179","name":"Saja Itoo","g":"f","born":1950,"died":null,"deceased":false,"parents":["p176"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p180","name":"Khalil Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p176"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p181","name":"Rusul Dar","g":"m","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p181","name":"Rusul Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p182","name":"Maqsool Dar","g":"m","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p183","name":"Sara Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p184","name":"Taja Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

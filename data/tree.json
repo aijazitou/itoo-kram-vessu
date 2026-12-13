@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-13T14:25:25.333Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-13T14:25:30.920Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -82,7 +82,7 @@
 {"id":"p80","name":"Tabu Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p81","name":"Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p82","name":"Irfan","g":"m","born":null,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p83","name":"Rashid","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p28"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p83","name":"Dazy jan","g":"f","born":1983,"died":null,"deceased":false,"parents":[],"spouses":["p28"],"bio":"I live in Vessu and I'm a housewife","photo":null,"place":"Home","diedPlace":"","job":"Housewife"},
 {"id":"p84","name":"Haroon Rashid Itoo","g":"m","born":2008,"died":null,"deceased":false,"parents":["p28","p83"],"spouses":[],"bio":"I live in Vessu and still studying.","photo":null,"place":"2008","diedPlace":"","job":"Studying"},
 {"id":"p85","name":"Farhan Rashid itoo","g":"m","born":2012,"died":null,"deceased":false,"parents":["p28","p83"],"spouses":[],"bio":"I live in Vessu and still studying","photo":null,"place":"Anantnag","diedPlace":"","job":"Student"},
 {"id":"p86","name":"Khurshi","g":"f","born":1885,"died":1935,"deceased":true,"parents":[],"spouses":["p87"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

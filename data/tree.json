@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-13T15:47:33.329Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-13T15:47:42.455Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -287,6 +287,7 @@
 {"id":"sarah-bano-ccbt","name":"Sarah Bano","g":"m","born":1940,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":[],"bio":"Died at 4 years of age.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"mohd-ayoob-itoo-hpmw","name":"Mohd Ayoob Itoo","g":"m","born":1958,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":[],"bio":"Died only 4 days old.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"zeenat-dedh-51lr","name":"Zeenat Dedh","g":"f","born":1884,"died":1964,"deceased":true,"parents":[],"spouses":["p113"],"bio":"","photo":null,"place":"Vessu","diedPlace":"Vessu","job":""},
-{"id":"zaina-begum-9odk","name":"Zaina Begum","g":"f","born":1950,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p146"],"spouses":[]}
+{"id":"zaina-begum-9odk","name":"Zaina Begum","g":"f","born":1950,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p146"],"spouses":[]},
+{"id":"ab-khaliq-itoo-93n5","name":"Ab. Khaliq Itoo","g":"m","born":1952,"died":null,"deceased":false,"bio":"","photo":null,"place":"","diedPlace":"","job":"","parents":["p146"],"spouses":[]}
 ]
 }

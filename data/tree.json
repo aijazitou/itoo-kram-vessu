@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-13T14:25:08.188Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-13T14:25:10.899Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null,"place":"Vessu","diedPlace":"","job":"Government Employee, Handicrafts Department"},
@@ -84,7 +84,7 @@
 {"id":"p82","name":"Irfan","g":"m","born":null,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p83","name":"Rashid","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p28"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p84","name":"Harun Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p28","p83"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
-{"id":"p85","name":"Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p28","p83"],"spouses":[],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
+{"id":"p85","name":"Farhan Rashid itoo","g":"m","born":2012,"died":null,"deceased":false,"parents":["p28","p83"],"spouses":[],"bio":"I live in Vessu and still studying","photo":null,"place":"Anantnag","diedPlace":"","job":"Student"},
 {"id":"p86","name":"Khurshi","g":"f","born":1885,"died":1935,"deceased":true,"parents":[],"spouses":["p87"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p87","name":"Ismail Itoo","g":"m","born":1885,"died":1930,"deceased":true,"parents":["p92","p93"],"spouses":["p86","p88"],"bio":"Ismail Itoo married Khurshi, gave birth to Mukhti and Qadir. Khurshi died and Ismail Itoo married Farzi.\nKhurshi was daughter of Ramzan Shekh of Sopar.\n\nFarzi was daughter of Rahim Dar, a redisent of Vessu.","photo":null,"place":"","diedPlace":"","job":""},
 {"id":"p88","name":"Farzi Itoo","g":"f","born":1890,"died":1940,"deceased":true,"parents":[],"spouses":["p87"],"bio":"","photo":null,"place":"","diedPlace":"","job":""},

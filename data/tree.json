@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-14T14:23:46.506Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-14T15:46:39.111Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -295,7 +295,7 @@
 {"id":"mohd-yasin-itoo-nzws","name":"Mohd Yasin Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p146"],"spouses":[],"bio":"","photo":null},
 {"id":"taja-begum-pguo","name":"Taja Begum","g":"f","born":1958,"died":null,"deceased":true,"parents":["p191"],"spouses":["ab-khaliq-itoo-93n5"],"bio":"","photo":null},
 {"id":"saja-begum-dd7n","name":"Saja Begum","g":"f","born":1954,"died":null,"deceased":false,"parents":["p191"],"spouses":[],"bio":"","photo":null},
-{"id":"name-not-known-cwj9","name":"Name not known","g":"f","born":1952,"died":null,"deceased":false,"parents":["p191"],"spouses":[],"bio":"","photo":null},
+{"id":"name-not-known-cwj9","name":"Zeba Begum","g":"f","born":1952,"died":null,"deceased":false,"parents":["p191"],"spouses":[],"bio":"She was married in Bumthan Qazigund","photo":null},
 {"id":"nisar-ahmad-itoo-qd3q","name":"Nisar Ahmad Itoo","g":"m","born":1964,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":[],"bio":"","photo":null},
 {"id":"bilal-ahmad-itoo-11lj","name":"Bilal Ahmad Itoo","g":"m","born":1976,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":[],"bio":"","photo":null},
 {"id":"bilal-ahmad-itoo-q78b","name":"Bilal Ahmad Itoo","g":"m","born":1976,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":[],"bio":"","photo":null},

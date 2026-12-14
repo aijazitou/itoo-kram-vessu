@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-14T11:00:45.000Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-14T11:00:47.916Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -174,7 +174,7 @@
 {"id":"p179","name":"Saja Itoo","g":"f","born":1950,"died":null,"deceased":false,"parents":["p176"],"spouses":[],"bio":"","photo":null},
 {"id":"p180","name":"Khalil Itoo","g":"m","born":1950,"died":null,"deceased":true,"parents":["p176"],"spouses":[],"bio":"","photo":null},
 {"id":"p181","name":"Rusul Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
-{"id":"p182","name":"Maqsool Dar","g":"m","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
+{"id":"p182","name":"Maqbool Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p183","name":"Sara Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p184","name":"Taja Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p185","name":"Gh. Mohd Itoo","g":"m","born":1954,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"Ghar damaad: married into a family in Badragund and lives with his in-laws.","photo":null},
@@ -298,6 +298,6 @@
 {"id":"name-not-known-cwj9","name":"Name not known","g":"f","born":1952,"died":null,"deceased":false,"parents":["p191"],"spouses":[],"bio":"","photo":null},
 {"id":"nisar-ahmad-itoo-qd3q","name":"Nisar Ahmad Itoo","g":"m","born":1964,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":[],"bio":"","photo":null},
 {"id":"bilal-ahmad-itoo-11lj","name":"Bilal Ahmad Itoo","g":"m","born":1976,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":[],"bio":"","photo":null},
-{"id":"bilal-ahmad-itoo-q78b","name":"Bilal Ahmad Itoo","g":"m","born":1976,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p178","zaina-begum-9odk"],"spouses":[]}
+{"id":"bilal-ahmad-itoo-q78b","name":"Bilal Ahmad Itoo","g":"m","born":1976,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":[],"bio":"","photo":null}
 ]
 }

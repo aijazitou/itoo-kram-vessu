@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-14T22:13:01.079Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-14T23:01:20.992Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -130,7 +130,7 @@
 {"id":"p133","name":"Kabir Itoo","g":"m","born":1938,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
 {"id":"p134","name":"Ab Ahad Itoo","g":"m","born":1935,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"Abdul Ahad Itoo died childless.","photo":null},
 {"id":"p137","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p117"],"spouses":[],"bio":"","photo":null},
-{"id":"p138","name":"Jana Begum","g":"f","born":1920,"died":null,"deceased":false,"parents":["p117"],"spouses":["p121"],"bio":"","photo":null},
+{"id":"p138","name":"Jana Begum","g":"f","born":1920,"died":null,"deceased":true,"parents":["p117"],"spouses":["p121"],"bio":"","photo":null},
 {"id":"p139","name":"Zeba Begum","g":"f","born":1935,"died":null,"deceased":false,"parents":["p117"],"spouses":["p129"],"bio":"","photo":null},
 {"id":"p140","name":"Khetji Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p117"],"spouses":[],"bio":"","photo":null},
 {"id":"p141","name":"Subhan Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p107"],"spouses":[],"bio":"","photo":null},

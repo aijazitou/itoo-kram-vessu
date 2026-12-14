@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-14T14:23:08.047Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-14T14:23:17.054Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -168,7 +168,7 @@
 {"id":"p173","name":"Jawahira Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"","photo":null},
 {"id":"p174","name":"Kulsum Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"","photo":null},
 {"id":"p175","name":"Shakeel Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"","photo":null},
-{"id":"p176","name":"Mohd Akbar Itoo","g":"m","born":1920,"died":null,"deceased":false,"parents":["p160"],"spouses":[],"bio":"Born Muhammad Akbar Bhat, he was the adopted son of Ghulam Rasool Itoo and the adoptive brother of Abdul Qudoos Itoo (born Abdul Qudoos Dar).","photo":null},
+{"id":"p176","name":"Mohd Akbar Itoo","g":"m","born":1920,"died":null,"deceased":true,"parents":["p160"],"spouses":[],"bio":"Born Muhammad Akbar Bhat, he was the adopted son of Ghulam Rasool Itoo and the adoptive brother of Abdul Qudoos Itoo (born Abdul Qudoos Dar).","photo":null},
 {"id":"p177","name":"Ab Qudoos Itoo","g":"m","born":1920,"died":null,"deceased":true,"parents":["p160"],"spouses":[],"bio":"Born Abdul Qudoos Dar and affectionately known as Qud Dar, he was the adopted son of Ghulam Rasool Itoo and the adoptive brother of Akbar Itoo (born Akbar Bhat). He was raised as Abdul Qudoos Itoo.","photo":null},
 {"id":"p178","name":"Gh. Qadir Itoo","g":"m","born":1946,"died":null,"deceased":false,"parents":["p176"],"spouses":["zaina-begum-9odk"],"bio":"Gh Qadir Itoo married into the Wombar clan through his marriage to daughter of Ab Ahad Itoo, thereby becoming affiliated with the Wombar lineage by matrimonial alliance.","photo":null},
 {"id":"p179","name":"Saja Itoo","g":"f","born":1950,"died":null,"deceased":false,"parents":["p176"],"spouses":[],"bio":"","photo":null},

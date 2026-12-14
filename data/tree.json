@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-14T17:06:02.209Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-14T22:13:01.079Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -121,7 +121,7 @@
 {"id":"p124","name":"Gh Ahmad Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p189"],"spouses":["p122"],"bio":"Known as Ami Kak.\nAmi Kak married is his cousin Saja Begum D/O Gh Nabi Itoo, S/O of Anwar Itoo.","photo":null},
 {"id":"p125","name":"Mohd Yaqoob Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p126","name":"Mohd Amin Itoo","g":"m","born":1959,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
-{"id":"p127","name":"Gul Mohd Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"Also called Gul.","photo":null},
+{"id":"p127","name":"Gul Mohd Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":[],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
 {"id":"p129","name":"Mohd Yousuf Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p128"],"spouses":["p139"],"bio":"","photo":null},
 {"id":"p130","name":"Maqbool Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p128"],"spouses":[],"bio":"","photo":null},
@@ -304,6 +304,6 @@
 {"id":"bilal-ahmad-itoo-qwbh","name":"Bilal Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
 {"id":"shahzada-bano-fjmg","name":"Shahzada Akhter","g":"f","born":1976,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-sultan-itoo-h9hd","name":"Mohd Sultan Itoo","g":"m","born":1945,"died":null,"deceased":false,"parents":[],"spouses":["p232"],"bio":"","photo":null},
-{"id":"riyaza-akhtar-13te","name":"Riyaza Akhtar","g":"f","born":1968,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[]}
+{"id":"riyaza-akhtar-13te","name":"Riyaza Akhtar","g":"f","born":1968,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null}
 ]
 }

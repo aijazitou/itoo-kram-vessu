@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-14T15:47:27.188Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-14T15:48:02.069Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -125,7 +125,7 @@
 {"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":[],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
 {"id":"p129","name":"Mohd Yousuf Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p128"],"spouses":["p139"],"bio":"","photo":null},
 {"id":"p130","name":"Maqbool Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p128"],"spouses":[],"bio":"","photo":null},
-{"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"Had no children.","photo":null},
+{"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"","photo":null},
 {"id":"p132","name":"Mohd Abdullah Itoo","g":"m","born":1921,"died":1999,"deceased":true,"parents":["p116"],"spouses":[],"bio":"Mohammad Abdullah Itoo, fondly called Obikak, served in the Indian Postal Service. He is remembered for his strong, commanding personality.","photo":null},
 {"id":"p133","name":"Kabir Itoo","g":"m","born":1938,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
 {"id":"p134","name":"Ab Ahad Itoo","g":"m","born":1935,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"Abdul Ahad Itoo died childless.","photo":null},

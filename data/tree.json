@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-14T15:47:03.568Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-14T15:47:27.188Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -304,6 +304,6 @@
 {"id":"bilal-ahmad-itoo-qwbh","name":"Bilal Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
 {"id":"shahzada-bano-fjmg","name":"Shahzada Bano","g":"f","born":1976,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-sultan-itoo-h9hd","name":"Mohd Sultan Itoo","g":"m","born":1945,"died":null,"deceased":false,"parents":[],"spouses":["p232"],"bio":"","photo":null},
-{"id":"mala-begum-vpra","name":"Mala Begum","g":"f","born":1954,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p191"],"spouses":[]}
+{"id":"mala-begum-vpra","name":"Mala Begum","g":"f","born":1956,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p191"],"spouses":[]}
 ]
 }

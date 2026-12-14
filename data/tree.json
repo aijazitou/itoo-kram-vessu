@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-14T13:07:28.717Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-14T13:10:07.228Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -254,7 +254,7 @@
 {"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":[],"spouses":["p4"],"bio":"","photo":null},
 {"id":"fatah-begum-vzvy","name":"Fatah Begum","g":"f","born":1937,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
 {"id":"qadir-itoo-5smq","name":"Qadir Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null},
-{"id":"saba-eo83","name":"Saba","g":"f","born":1938,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null},
+{"id":"saba-eo83","name":"Saba Begam","g":"f","born":1938,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-kabir-ganie-ouxb","name":"Ab. Kabir Ganie","g":"m","born":1930,"died":null,"deceased":false,"parents":[],"spouses":["p90"],"bio":"","photo":null},
 {"id":"fatah-begum-csdn","name":"Sarva Akhtar","g":"f","born":1970,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
 {"id":"fatah-begum-04ms","name":"Fatah Begum","g":"f","born":1948,"died":null,"deceased":false,"parents":[],"spouses":["p91"],"bio":"","photo":null},

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-14T15:50:54.611Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-14T15:51:45.865Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -26,7 +26,7 @@
 {"id":"p23","name":"Raja Bano Itoo","g":"f","born":1950,"died":null,"deceased":true,"parents":["p150"],"spouses":["p14"],"bio":"","photo":null},
 {"id":"p24","name":"Manzoor Ahmad Itoo","g":"m","born":1967,"died":null,"deceased":true,"parents":["p14","p23"],"spouses":[],"bio":"Manzoor Ahmad died young, at around 9 years of age.","photo":null},
 {"id":"p25","name":"Naseema Itoo","g":"f","born":1968,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p68"],"bio":"","photo":null},
-{"id":"p26","name":"Mohammad Yousuf Itoo","g":"m","born":1969,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p73"],"bio":"","photo":null},
+{"id":"p26","name":"Mohd Yousuf Itoo","g":"m","born":1969,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p73"],"bio":"","photo":null},
 {"id":"p27","name":"Saleema Itoo","g":"f","born":1971,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p78"],"bio":"","photo":null},
 {"id":"p28","name":"Abdul Rashid Itoo","g":"m","born":1973,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p83"],"bio":"I live in Vessu and I'm a government employee.","photo":null},
 {"id":"p29","name":"Abdul Majeed Itoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":[],"bio":"","photo":null},

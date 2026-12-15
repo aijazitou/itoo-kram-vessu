@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-15T14:38:11.238Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-15T14:39:44.690Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -123,8 +123,8 @@
 {"id":"p126","name":"Mohd Amin Itoo","g":"m","born":1959,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p127","name":"Gul Mohd Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":["p123"],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
-{"id":"p129","name":"Mohd Yousuf Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p128"],"spouses":["p139"],"bio":"","photo":null},
-{"id":"p130","name":"Maqbool Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p128"],"spouses":[],"bio":"","photo":null},
+{"id":"p129","name":"Mohd Yousuf Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":["p139"],"bio":"","photo":null},
+{"id":"p130","name":"Maqbool Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":[],"bio":"","photo":null},
 {"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"Had no children.","photo":null},
 {"id":"p132","name":"Mohd Abdullah Itoo","g":"m","born":1921,"died":1999,"deceased":true,"parents":["p116"],"spouses":[],"bio":"Mohammad Abdullah Itoo, fondly called Obikak, served in the Indian Postal Service. He is remembered for his strong, commanding personality.","photo":null},
 {"id":"p133","name":"Kabir Itoo","g":"m","born":1938,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
@@ -180,7 +180,7 @@
 {"id":"p185","name":"Gh. Mohd Itoo","g":"m","born":1954,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"Ghar damaad: married into a family in Badragund and lives with his in-laws.","photo":null},
 {"id":"p186","name":"Gani Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p187","name":"Khala Dar","g":"m","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"Ghar damaad: married into a family in Bumthan and lives with his in-laws.","photo":null},
-{"id":"p188","name":"Ab Aziz Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p128"],"spouses":[],"bio":"","photo":null},
+{"id":"p188","name":"Ab Aziz Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":[],"bio":"","photo":null},
 {"id":"p189","name":"Mohd Sanaulla Itoo","g":"m","born":1885,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"Known as Sonih Kak.","photo":null},
 {"id":"p190","name":"Mohd Shaban Bhat","g":"m","born":1820,"died":null,"deceased":false,"parents":[],"spouses":["p151"],"bio":"Mohd Shaban Bhat was from Sesman Qazigund. \n\nHe was a ghar damaad in the home of Mohd Ali Itoo.","photo":null},
 {"id":"p191","name":"Mohd Sultan Bhat","g":"m","born":1915,"died":null,"deceased":true,"parents":["p190","p151"],"spouses":[],"bio":"","photo":null},

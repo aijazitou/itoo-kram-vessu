@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-15T09:46:04.991Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-15T11:00:03.321Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -29,7 +29,7 @@
 {"id":"p26","name":"Mohammad Yousuf Itoo","g":"m","born":1969,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p73"],"bio":"","photo":null},
 {"id":"p27","name":"Saleema Itoo","g":"f","born":1971,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p78"],"bio":"","photo":null},
 {"id":"p28","name":"Abdul Rashid Itoo","g":"m","born":1973,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["p83"],"bio":"I live in Vessu and I'm a government employee.","photo":null},
-{"id":"p29","name":"Abdul Majeed Itoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":[],"bio":"","photo":null},
+{"id":"p29","name":"Abdul Majeed Itoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["p14","p23"],"spouses":["sumaya-jan-l9kw"],"bio":"","photo":null},
 {"id":"p30","name":"Abdul Aziz Itoo","g":"m","born":1986,"died":null,"deceased":true,"parents":["p14","p23"],"spouses":[],"bio":"Abdul Aziz was a known cricketer in the locality. He died young in 1998, at around 22 year age. He died of an accident with a truck while riding on a bicycle. \n\nHe died almost one year after his father Ali Mohammed Itoo was killed by unknown gunmen.","photo":null},
 {"id":"p31","name":"Mubeena Shoaq","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p12"],"bio":"","photo":null},
 {"id":"p32","name":"Shoaq Nisar Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p47"],"bio":"","photo":null},
@@ -98,7 +98,7 @@
 {"id":"p99","name":"Mohammad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
 {"id":"p100","name":"Rasool Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
 {"id":"p101","name":"Wazir Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
-{"id":"p102","name":"Rehmat Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"Remat was married to Razaq Khandey as ghar jamayi","photo":null},
+{"id":"p102","name":"Rehmat Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":["razzaq-khanday-a2di"],"bio":"Remat was married to Razaq Khandey as ghar jamayi","photo":null},
 {"id":"p103","name":"Ayi Itoo","g":"m","born":1800,"died":null,"deceased":true,"parents":["p109"],"spouses":[],"bio":"","photo":null},
 {"id":"p105","name":"Sidiq Itoo","g":"m","born":1820,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null},
 {"id":"p106","name":"Lasi Itoo","g":"m","born":1823,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"An ancestor of Mugdam clan and Khali Itoo clans. \n\nHe was likely the village head (Numberdar) of Vessu.","photo":null},
@@ -297,7 +297,7 @@
 {"id":"saja-begum-dd7n","name":"Saja Begum","g":"f","born":1954,"died":null,"deceased":false,"parents":["p191"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-cwj9","name":"Name not known","g":"f","born":1952,"died":null,"deceased":false,"parents":["p191"],"spouses":[],"bio":"","photo":null},
 {"id":"nisar-ahmad-itoo-qd3q","name":"Nisar Ahmad Itoo","g":"m","born":1964,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":["riyaza-akhtar-13te"],"bio":"","photo":null},
-{"id":"bilal-ahmad-itoo-11lj","name":"Bilal Ahmad Itoo","g":"m","born":1976,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":[],"bio":"","photo":null},
+{"id":"bilal-ahmad-itoo-11lj","name":"Shahzad Ahmad Itoo","g":"m","born":1974,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":[],"bio":"","photo":null},
 {"id":"bilal-ahmad-itoo-q78b","name":"Bilal Ahmad Itoo","g":"m","born":1976,"died":null,"deceased":false,"parents":["p178","zaina-begum-9odk"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-ayub-itoo-vb82","name":"Mohd Ayub Itoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
 {"id":"shabir-ahmad-itoo-ksz7","name":"Shabir Ahmad Itoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
@@ -310,9 +310,11 @@
 {"id":"sayar-ah-itoo-kd5m","name":"Sayar Ah Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null},
 {"id":"tariq-ah-itoo-walu","name":"Tariq Ah Itoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-know-i8u1","name":"Name Not Know","g":"f","born":1925,"died":null,"deceased":true,"parents":["p100"],"spouses":["ab-gaffar-bhat-jajs"],"bio":"","photo":null},
-{"id":"ab-gaffar-bhat-jajs","name":"Ab Gaffar Bhat","g":"m","born":1900,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["name-not-know-i8u1"]},
-{"id":"ab-razzaq-bhat-ygyl","name":"Ab Razzaq Bhat","g":"m","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p148","p147"],"spouses":[]},
-{"id":"gull-mohd-bhat-dtv4","name":"Gull Mohd Bhat","g":"m","born":1950,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p148","p147"],"spouses":[]},
-{"id":"ab-rashid-bhat-w30k","name":"Ab Rashid Bhat","g":"m","born":1952,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p148","p147"],"spouses":[]}
+{"id":"ab-gaffar-bhat-jajs","name":"Ab Gaffar Bhat","g":"m","born":1900,"died":null,"deceased":false,"parents":[],"spouses":["name-not-know-i8u1"],"bio":"","photo":null},
+{"id":"ab-razzaq-bhat-ygyl","name":"Ab Razzaq Bhat","g":"m","born":1945,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
+{"id":"gull-mohd-bhat-dtv4","name":"Gull Mohd Bhat","g":"m","born":1950,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
+{"id":"ab-rashid-bhat-w30k","name":"Ab Rashid Bhat","g":"m","born":1952,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
+{"id":"razzaq-khanday-a2di","name":"Razzaq Khanday","g":"m","born":1870,"died":null,"deceased":true,"parents":[],"spouses":["p102"],"bio":"","photo":null},
+{"id":"sumaya-jan-l9kw","name":"Sumaya Jan","g":"f","born":1978,"died":null,"deceased":false,"bio":"","photo":null,"parents":["qadir-itoo-5smq"],"spouses":["p29"]}
 ]
 }

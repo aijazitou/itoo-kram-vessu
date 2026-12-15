@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-15T10:18:52.583Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-15T10:19:33.039Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -313,7 +313,6 @@
 {"id":"ab-gaffar-bhat-jajs","name":"Ab Gaffar Bhat","g":"m","born":1900,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["name-not-know-i8u1"]},
 {"id":"ab-razzaq-bhat-ygyl","name":"Ab Razzaq Bhat","g":"m","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p148","p147"],"spouses":[]},
 {"id":"gull-mohd-bhat-dtv4","name":"Gull Mohd Bhat","g":"m","born":1950,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p148","p147"],"spouses":[]},
-{"id":"ab-rashid-bhat-w30k","name":"Ab Rashid Bhat","g":"m","born":1952,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p148","p147"],"spouses":[]},
-{"id":"razzaq-khanday-tbib","name":"Razzaq Khanday","g":"m","born":1870,"died":null,"deceased":true,"bio":"","photo":null,"parents":["p102"],"spouses":[]}
+{"id":"ab-rashid-bhat-w30k","name":"Ab Rashid Bhat","g":"m","born":1952,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p148","p147"],"spouses":[]}
 ]
 }

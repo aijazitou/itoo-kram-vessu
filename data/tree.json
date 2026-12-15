@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-15T11:00:03.321Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-15T14:38:11.238Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -117,12 +117,12 @@
 {"id":"p120","name":"Taja Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":["p189"],"spouses":[],"bio":"","photo":null},
 {"id":"p121","name":"Ab Samad Itoo","g":"m","born":1930,"died":null,"deceased":true,"parents":["p114"],"spouses":["p138"],"bio":"","photo":null},
 {"id":"p122","name":"Saja Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":["p124"],"bio":"","photo":null},
-{"id":"p123","name":"Sara Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":[],"bio":"","photo":null},
+{"id":"p123","name":"Sara Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":["p128"],"bio":"","photo":null},
 {"id":"p124","name":"Gh Ahmad Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p189"],"spouses":["p122"],"bio":"Known as Ami Kak.\nAmi Kak married is his cousin Saja Begum D/O Gh Nabi Itoo, S/O of Anwar Itoo.","photo":null},
 {"id":"p125","name":"Mohd Yaqoob Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p126","name":"Mohd Amin Itoo","g":"m","born":1959,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p127","name":"Gul Mohd Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
-{"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":[],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
+{"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":["p123"],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
 {"id":"p129","name":"Mohd Yousuf Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p128"],"spouses":["p139"],"bio":"","photo":null},
 {"id":"p130","name":"Maqbool Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p128"],"spouses":[],"bio":"","photo":null},
 {"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"Had no children.","photo":null},
@@ -315,6 +315,6 @@
 {"id":"gull-mohd-bhat-dtv4","name":"Gull Mohd Bhat","g":"m","born":1950,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-rashid-bhat-w30k","name":"Ab Rashid Bhat","g":"m","born":1952,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
 {"id":"razzaq-khanday-a2di","name":"Razzaq Khanday","g":"m","born":1870,"died":null,"deceased":true,"parents":[],"spouses":["p102"],"bio":"","photo":null},
-{"id":"sumaya-jan-l9kw","name":"Sumaya Jan","g":"f","born":1978,"died":null,"deceased":false,"bio":"","photo":null,"parents":["qadir-itoo-5smq"],"spouses":["p29"]}
+{"id":"sumaya-jan-l9kw","name":"Sumaya Jan","g":"f","born":1978,"died":null,"deceased":false,"parents":["qadir-itoo-5smq"],"spouses":["p29"],"bio":"","photo":null}
 ]
 }

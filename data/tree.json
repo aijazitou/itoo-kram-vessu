@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T09:39:25.569Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T11:12:04.453Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -322,7 +322,7 @@
 {"id":"ali-mohd-rather-m2ny","name":"Ali Mohd Rather","g":"m","born":1910,"died":null,"deceased":true,"parents":[],"spouses":["name-not-known-or2j"],"bio":"Ghar Damad","photo":null},
 {"id":"gh-hassan-rather-mciu","name":"Gh Hassan Rather","g":"m","born":1932,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-qadir-rather-otd1","name":"Gh Qadir Rather","g":"m","born":1936,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
-{"id":"gh-mohideen-rather-oj10","name":"Gh Mohideen Rather","g":"m","born":1939,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
+{"id":"gh-mohideen-rather-oj10","name":"Gh Mohideen Rather","g":"m","born":1939,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"Gh. Mohideen Rather was a respected and reputed officer in the Forest Department, widely regarded for his integrity, honesty and forthright approach.","photo":null},
 {"id":"gh-nabi-rather-kfvd","name":"Gh Nabi Rather","g":"m","born":1941,"died":null,"deceased":false,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
 {"id":"sara-begum-yxmd","name":"Sara Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":["gh-hassan-rather-mciu"],"spouses":["mohd-maqbool-sheikh-h432"],"bio":"","photo":null},
 {"id":"mohd-maqbool-sheikh-h432","name":"Mohd Maqbool Sheikh","g":"m","born":1942,"died":null,"deceased":false,"parents":[],"spouses":["sara-begum-yxmd"],"bio":"Settled in Vessu","photo":null},

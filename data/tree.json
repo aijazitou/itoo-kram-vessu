@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T11:12:04.453Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T11:15:22.685Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -340,6 +340,7 @@
 {"id":"rumaisa-jan-0g6m","name":"Rumaisa Jan","g":"f","born":1992,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
 {"id":"kaiser-ah-itoo-okza","name":"Kaiser Ah Itoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p125"],"spouses":[],"bio":"","photo":null},
 {"id":"ruqayia-jan-ykie","name":"Ruqayia Jan","g":"f","born":1987,"died":null,"deceased":false,"parents":["p125"],"spouses":[],"bio":"","photo":null},
-{"id":"ishrat-yaqoob-f63j","name":"Ishrat Yaqoob","g":"f","born":1990,"died":null,"deceased":false,"parents":["p125"],"spouses":["aasif-mohideen-rather-yigt"],"bio":"","photo":null}
+{"id":"ishrat-yaqoob-f63j","name":"Ishrat Yaqoob","g":"f","born":1990,"died":null,"deceased":false,"parents":["p125"],"spouses":["aasif-mohideen-rather-yigt"],"bio":"","photo":null},
+{"id":"dilshada-banu-65ah","name":"Dilshada Banu","g":"m","born":1964,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[]}
 ]
 }

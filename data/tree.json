@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:16:15.585Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:16:39.250Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -321,7 +321,7 @@
 {"id":"ali-mohd-rather-m2ny","name":"Ali Mohd Rather","g":"m","born":1910,"died":null,"deceased":true,"parents":[],"spouses":["name-not-known-or2j"],"bio":"Ghar Damad","photo":null},
 {"id":"gh-hassan-rather-mciu","name":"Gh Hassan Rather","g":"m","born":1932,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-qadir-rather-otd1","name":"Gh Qadir Rather","g":"m","born":1936,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
-{"id":"gh-mohideen-rather-oj10","name":"Gh Mohideen Rather","g":"m","born":1939,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
+{"id":"gh-mohideen-rather-oj10","name":"Gh Mohideen Rather","g":"m","born":1939,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":["hajra-begum-j8k6"],"bio":"","photo":null},
 {"id":"gh-nabi-rather-kfvd","name":"Gh Nabi Rather","g":"m","born":1941,"died":null,"deceased":false,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
 {"id":"sara-begum-yxmd","name":"Sara Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":["gh-hassan-rather-mciu"],"spouses":["mohd-maqbool-sheikh-h432"],"bio":"","photo":null},
 {"id":"mohd-maqbool-sheikh-h432","name":"Mohd Maqbool Sheikh","g":"m","born":1942,"died":null,"deceased":false,"parents":[],"spouses":["sara-begum-yxmd"],"bio":"Settled in Vessu","photo":null},
@@ -369,6 +369,7 @@
 {"id":"saja-begum-4xjf","name":"Saja Begum","g":"f","born":1935,"died":null,"deceased":true,"parents":[],"spouses":["gh-mohi-ud-din-khandey-ynga"],"bio":"","photo":null},
 {"id":"taja-begum-ynkq","name":"Taja Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":[],"spouses":["gh-nabi-khandey-jvu4"],"bio":"","photo":null},
 {"id":"fatah-begum-4zld","name":"Fatah Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p231"],"bio":"","photo":null},
-{"id":"taja-begum-rxvl","name":"Taja Begum","g":"f","born":1940,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]}
+{"id":"taja-begum-rxvl","name":"Taja Begum","g":"f","born":1940,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
+{"id":"hajra-begum-j8k6","name":"Hajra Begum","g":"f","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["gh-mohideen-rather-oj10"]}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:10:57.311Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:12:59.446Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -222,7 +222,7 @@
 {"id":"p228","name":"Mohd Ayoob Dar","g":"m","born":null,"died":null,"deceased":false,"parents":["p223","p222"],"spouses":[],"bio":"","photo":null},
 {"id":"p229","name":"Jasfeeda Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p223","p222"],"spouses":[],"bio":"","photo":null},
 {"id":"p230","name":"Jameela Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p223","p222"],"spouses":[],"bio":"","photo":null},
-{"id":"p231","name":"Ramzan Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p99"],"spouses":[],"bio":"","photo":null},
+{"id":"p231","name":"Ramzan Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p99"],"spouses":["fatah-begum-4zld"],"bio":"","photo":null},
 {"id":"p232","name":"Sara Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":["p231"],"spouses":["mohd-sultan-itoo-h9hd"],"bio":"","photo":null},
 {"id":"p233","name":"Taja Begum","g":"f","born":1950,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null},
 {"id":"p234","name":"Mushtaq Ahmad Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null},
@@ -364,9 +364,10 @@
 {"id":"zeba-begum-ugl4","name":"Zeba Begum","g":"f","born":1915,"died":null,"deceased":true,"parents":["ab-samad-khandey-z7jq"],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
 {"id":"mohd-subhan-khandey-p769","name":"Mohd Subhan Khandey","g":"m","born":1920,"died":null,"deceased":true,"parents":["ab-samad-khandey-z7jq"],"spouses":[],"bio":"Died in an accident.","photo":null},
 {"id":"gh-nabi-khandey-jvu4","name":"Gh Nabi Khandey","g":"m","born":1945,"died":null,"deceased":false,"parents":["ab-samad-khandey-z7jq"],"spouses":["taja-begum-ynkq"],"bio":"","photo":null},
-{"id":"mala-begum-dpz5","name":"Mala Begum","g":"f","born":1920,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ab-satar-khandey-kgm4"],"spouses":["ab-ahad-khandey-jd91"]},
-{"id":"gh-mohi-ud-din-khandey-ynga","name":"Gh Mohi-ud-din Khandey","g":"m","born":1930,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ab-satar-khandey-kgm4"],"spouses":["saja-begum-4xjf"]},
-{"id":"saja-begum-4xjf","name":"Saja Begum","g":"f","born":1935,"died":null,"deceased":true,"bio":"","photo":null,"parents":[],"spouses":["gh-mohi-ud-din-khandey-ynga"]},
-{"id":"taja-begum-ynkq","name":"Taja Begum","g":"f","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["gh-nabi-khandey-jvu4"]}
+{"id":"mala-begum-dpz5","name":"Mala Begum","g":"f","born":1920,"died":null,"deceased":true,"parents":["ab-satar-khandey-kgm4"],"spouses":["ab-ahad-khandey-jd91"],"bio":"","photo":null},
+{"id":"gh-mohi-ud-din-khandey-ynga","name":"Gh Mohi-ud-din Khandey","g":"m","born":1930,"died":null,"deceased":true,"parents":["ab-satar-khandey-kgm4"],"spouses":["saja-begum-4xjf"],"bio":"","photo":null},
+{"id":"saja-begum-4xjf","name":"Saja Begum","g":"f","born":1935,"died":null,"deceased":true,"parents":[],"spouses":["gh-mohi-ud-din-khandey-ynga"],"bio":"","photo":null},
+{"id":"taja-begum-ynkq","name":"Taja Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":[],"spouses":["gh-nabi-khandey-jvu4"],"bio":"","photo":null},
+{"id":"fatah-begum-4zld","name":"Fatah Begum","g":"f","born":1930,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["p231"]}
 ]
 }

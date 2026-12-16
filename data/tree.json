@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T15:53:58.980Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T15:54:56.696Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -179,7 +179,7 @@
 {"id":"p185","name":"Gh. Mohd Itoo","g":"m","born":1954,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"Ghar damaad: married into a family in Badragund and lives with his in-laws.","photo":null},
 {"id":"p186","name":"Gani Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p187","name":"Khala Dar","g":"m","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"Ghar damaad: married into a family in Bumthan and lives with his in-laws.","photo":null},
-{"id":"p188","name":"Ab Aziz Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":[],"bio":"","photo":null},
+{"id":"p188","name":"Ab Aziz Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":["aziza-begum-bgcd"],"bio":"","photo":null},
 {"id":"p189","name":"Mohd Sanaulla Itoo","g":"m","born":1885,"died":null,"deceased":true,"parents":["p113"],"spouses":[],"bio":"Known as Sonih Kak.","photo":null},
 {"id":"p190","name":"Mohd Shaban Bhat","g":"m","born":1820,"died":null,"deceased":false,"parents":[],"spouses":["p151"],"bio":"Mohd Shaban Bhat was from Sesman Qazigund. \n\nHe was a ghar damaad in the home of Mohd Ali Itoo.","photo":null},
 {"id":"p191","name":"Mohd Sultan Bhat","g":"m","born":1915,"died":null,"deceased":true,"parents":["p190","p151"],"spouses":[],"bio":"","photo":null},
@@ -352,6 +352,7 @@
 {"id":"habeebulla-khandey-7uck","name":"Habeebulla Khandey","g":"m","born":1925,"died":null,"deceased":true,"bio":"","photo":null,"parents":["gh-qadir-khandey-az0n"],"spouses":[]},
 {"id":"sara-begum-5txl","name":"Sara Begum","g":"f","born":1921,"died":null,"deceased":true,"bio":"","photo":null,"parents":["gh-qadir-khandey-az0n"],"spouses":[]},
 {"id":"mala-begum-noe5","name":"Mala Begum","g":"f","born":1926,"died":null,"deceased":true,"bio":"","photo":null,"parents":["gh-qadir-khandey-az0n"],"spouses":[]},
-{"id":"name-not-known-04q4","name":"Name_Not_Known","g":"f","born":1926,"died":null,"deceased":true,"bio":"","photo":null,"parents":["gh-qadir-khandey-az0n"],"spouses":[]}
+{"id":"name-not-known-04q4","name":"Name_Not_Known","g":"f","born":1926,"died":null,"deceased":true,"bio":"","photo":null,"parents":["gh-qadir-khandey-az0n"],"spouses":[]},
+{"id":"aziza-begum-bgcd","name":"Aziza Begum","g":"f","born":1928,"died":null,"deceased":true,"bio":"","photo":null,"parents":["gh-qadir-khandey-az0n"],"spouses":["p188"]}
 ]
 }

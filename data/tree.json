@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:06:18.392Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:07:22.493Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -252,7 +252,7 @@
 {"id":"sumaya-akhter-fx0i","name":"Sumaya Akhter","g":"f","born":1984,"died":null,"deceased":false,"parents":[],"spouses":["p1"],"bio":"","photo":null},
 {"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":[],"spouses":["p4"],"bio":"","photo":null},
 {"id":"fatah-begum-vzvy","name":"Fatah Begum","g":"f","born":1937,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
-{"id":"qadir-itoo-5smq","name":"Gh Qadir Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null},
+{"id":"qadir-itoo-5smq","name":"Gh Qadir Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p150"],"spouses":["zeba-begum-ugl4"],"bio":"","photo":null},
 {"id":"saba-eo83","name":"Saba Begam","g":"f","born":1938,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-kabir-ganie-ouxb","name":"Ab. Kabir Ganie","g":"m","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p90"],"bio":"","photo":null},
 {"id":"fatah-begum-csdn","name":"Sarva Akhtar","g":"f","born":1970,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
@@ -361,7 +361,7 @@
 {"id":"sara-begum-h89g","name":"Sara Begum","g":"f","born":1950,"died":null,"deceased":true,"parents":["ab-ahad-khandey-jd91"],"spouses":["ab-gani-dar-rhkz"],"bio":"","photo":null},
 {"id":"ab-gani-dar-rhkz","name":"Ab Gani Dar","g":"m","born":1950,"died":2020,"deceased":true,"parents":[],"spouses":["sara-begum-h89g"],"bio":"","photo":null},
 {"id":"ab-rehman-khandey-mcwh","name":"Ab Rehman Khandey","g":"m","born":1910,"died":1990,"deceased":true,"bio":"","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":[]},
-{"id":"zeba-begum-ugl4","name":"Zeba Begum","g":"f","born":1915,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":[]},
+{"id":"zeba-begum-ugl4","name":"Zeba Begum","g":"f","born":1915,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":["qadir-itoo-5smq"]},
 {"id":"mohd-subhan-khandey-p769","name":"Mohd Subhan Khandey","g":"m","born":1920,"died":null,"deceased":true,"bio":"Died in an accident.","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":[]},
 {"id":"gh-nabi-khandey-jvu4","name":"Gh Nabi Khandey","g":"f","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":[]}
 ]

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T09:18:53.652Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T09:19:28.133Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -336,6 +336,7 @@
 {"id":"shiraza-akhtar-cdiu","name":"Shiraza Akhtar","g":"f","born":1974,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
 {"id":"neelofar-jan-y6pc","name":"Neelofar Jan","g":"f","born":1985,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
 {"id":"shokey-jan-4txr","name":"Shokey Jan","g":"f","born":1987,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
-{"id":"aasif-mohideen-rather-yigt","name":"Aasif Mohideen Rather","g":"m","born":1989,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohideen-rather-oj10"],"spouses":[]}
+{"id":"aasif-mohideen-rather-yigt","name":"Aasif Mohideen Rather","g":"m","born":1989,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohideen-rather-oj10"],"spouses":[]},
+{"id":"rumaisa-jan-0g6m","name":"Rumaisa Jan","g":"f","born":1992,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohideen-rather-oj10"],"spouses":[]}
 ]
 }

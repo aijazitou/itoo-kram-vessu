@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T08:32:23.788Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T08:33:13.346Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -319,6 +319,6 @@
 {"id":"haseena-banu-kzoz","name":"Haseena Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-rashid-ganie-aanr","name":"Ab Rashid Ganie","g":"m","born":1962,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-or2j","name":"Name not known","g":"f","born":1922,"died":null,"deceased":true,"parents":["ab-gaffar-bhat-jajs","name-not-know-i8u1"],"spouses":["ali-mohd-rather-m2ny"],"bio":"","photo":null},
-{"id":"ali-mohd-rather-m2ny","name":"Ali Mohd Rather","g":"m","born":1920,"died":null,"deceased":false,"bio":"Ghar Damad","photo":null,"parents":[],"spouses":["name-not-known-or2j"]}
+{"id":"ali-mohd-rather-m2ny","name":"Ali Mohd Rather","g":"m","born":1910,"died":null,"deceased":true,"bio":"Ghar Damad","photo":null,"parents":[],"spouses":["name-not-known-or2j"]}
 ]
 }

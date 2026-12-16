@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:48:43.212Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:49:13.513Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -97,7 +97,7 @@
 {"id":"p97","name":"Ahmad Itoo","g":"m","born":1824,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"","photo":null},
 {"id":"p99","name":"Mohammad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
 {"id":"p100","name":"Rasool Itoo","g":"m","born":1861,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
-{"id":"p101","name":"Wazir Itoo","g":"f","born":null,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
+{"id":"p101","name":"Habib Itoo","g":"f","born":1865,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
 {"id":"p102","name":"Rehmat Itoo","g":"f","born":1860,"died":null,"deceased":true,"parents":["p97"],"spouses":["razzaq-khanday-a2di"],"bio":"Remat was married to Razaq Khandey as ghar jamayi","photo":null},
 {"id":"p103","name":"Ayi Itoo","g":"m","born":1800,"died":null,"deceased":true,"parents":["p109"],"spouses":[],"bio":"","photo":null},
 {"id":"p105","name":"Sidiq Itoo","g":"m","born":1820,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null},

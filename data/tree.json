@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:28:05.433Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:32:34.141Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -341,7 +341,7 @@
 {"id":"kaiser-ah-itoo-okza","name":"Kaiser Ah Itoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p125"],"spouses":[],"bio":"","photo":null},
 {"id":"ruqayia-jan-ykie","name":"Ruqayia Jan","g":"f","born":1987,"died":null,"deceased":false,"parents":["p125"],"spouses":[],"bio":"","photo":null},
 {"id":"ishrat-yaqoob-f63j","name":"Ishrat Yaqoob","g":"f","born":1990,"died":null,"deceased":false,"parents":["p125"],"spouses":["aasif-mohideen-rather-yigt"],"bio":"","photo":null},
-{"id":"dilshada-banu-65ah","name":"Dilshada Banu","g":"f","born":1964,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":["mohd-ibrahim-khanday-l6vf"],"bio":"","photo":null},
+{"id":"dilshada-banu-65ah","name":"Dilshada Banu","g":"f","born":1964,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":["mohd-ibrahim-khanday-l6vf"],"bio":"Married into a family from Lambard, her husband’s native place, where she resides.","photo":null},
 {"id":"maroofa-76ze","name":"Maroofa","g":"f","born":1966,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},
 {"id":"zahoor-ah-sheikh-7p2d","name":"Zahoor Ah Sheikh","g":"m","born":1969,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},
 {"id":"riffat-jan-1jm4","name":"Riffat Jan","g":"f","born":1973,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},

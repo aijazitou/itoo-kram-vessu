@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:05:45.027Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:06:18.392Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -362,6 +362,7 @@
 {"id":"ab-gani-dar-rhkz","name":"Ab Gani Dar","g":"m","born":1950,"died":2020,"deceased":true,"parents":[],"spouses":["sara-begum-h89g"],"bio":"","photo":null},
 {"id":"ab-rehman-khandey-mcwh","name":"Ab Rehman Khandey","g":"m","born":1910,"died":1990,"deceased":true,"bio":"","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":[]},
 {"id":"zeba-begum-ugl4","name":"Zeba Begum","g":"f","born":1915,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":[]},
-{"id":"mohd-subhan-khandey-p769","name":"Mohd Subhan Khandey","g":"m","born":1920,"died":null,"deceased":true,"bio":"Died in an accident.","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":[]}
+{"id":"mohd-subhan-khandey-p769","name":"Mohd Subhan Khandey","g":"m","born":1920,"died":null,"deceased":true,"bio":"Died in an accident.","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":[]},
+{"id":"gh-nabi-khandey-jvu4","name":"Gh Nabi Khandey","g":"f","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-samad-khandey-z7jq"],"spouses":[]}
 ]
 }

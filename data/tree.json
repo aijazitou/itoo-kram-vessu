@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:15:09.655Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:16:15.585Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -368,6 +368,7 @@
 {"id":"gh-mohi-ud-din-khandey-ynga","name":"Gh Mohi-ud-din Khandey","g":"m","born":1930,"died":null,"deceased":true,"parents":["ab-satar-khandey-kgm4"],"spouses":["saja-begum-4xjf"],"bio":"","photo":null},
 {"id":"saja-begum-4xjf","name":"Saja Begum","g":"f","born":1935,"died":null,"deceased":true,"parents":[],"spouses":["gh-mohi-ud-din-khandey-ynga"],"bio":"","photo":null},
 {"id":"taja-begum-ynkq","name":"Taja Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":[],"spouses":["gh-nabi-khandey-jvu4"],"bio":"","photo":null},
-{"id":"fatah-begum-4zld","name":"Fatah Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p231"],"bio":"","photo":null}
+{"id":"fatah-begum-4zld","name":"Fatah Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p231"],"bio":"","photo":null},
+{"id":"taja-begum-rxvl","name":"Taja Begum","g":"f","born":1940,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]}
 ]
 }

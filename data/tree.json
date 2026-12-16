@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T08:57:19.586Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T08:57:30.257Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -246,7 +246,7 @@
 {"id":"mubeena-begum-4vla","name":"Mubeena Begum","g":"m","born":1961,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"benazira-begum-uoy1","name":"Benazira Bano","g":"m","born":1970,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-hasan-itoo-bjur","name":"Gh Hasan Itoo","g":"m","born":1890,"died":null,"deceased":true,"parents":["p114"],"spouses":[],"bio":"Was married, but died soon after. His wife then remarried with her brother in-law Ab Samad Itoo (brother of her deseased husband Gh Hasan Itoo)","photo":null},
-{"id":"aqsa-aijaz-itoo-t7u8","name":"Aqsa Aijaz Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p1"],"spouses":[],"bio":"","photo":null},
+{"id":"aqsa-aijaz-itoo-t7u8","name":"Aqsa Aijaz Itoo","g":"f","born":2016,"died":null,"deceased":false,"parents":["p1"],"spouses":[],"bio":"","photo":null},
 {"id":"zaid-muzafar-itoo-raga","name":"Zaid Muzafar Itoo","g":"m","born":2010,"died":null,"deceased":false,"parents":["p4"],"spouses":[],"bio":"","photo":null},
 {"id":"sadia-rasool-08bk","name":"Sadia Rasool","g":"f","born":2012,"died":null,"deceased":false,"parents":["p4"],"spouses":[],"bio":"","photo":null},
 {"id":"hadia-muzafar-itoo-u595","name":"Hadia Muzafar Itoo","g":"f","born":2022,"died":null,"deceased":false,"parents":["p4"],"spouses":[],"bio":"","photo":null},
@@ -319,17 +319,15 @@
 {"id":"haseena-banu-kzoz","name":"Haseena Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-rashid-ganie-aanr","name":"Ab Rashid Ganie","g":"m","born":1962,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-or2j","name":"Name not known","g":"f","born":1922,"died":null,"deceased":true,"parents":["ab-gaffar-bhat-jajs","name-not-know-i8u1"],"spouses":["ali-mohd-rather-m2ny"],"bio":"","photo":null},
-{"id":"ali-mohd-rather-m2ny","name":"Ali Mohd Rather","g":"m","born":1910,"died":null,"deceased":true,"bio":"Ghar Damad","photo":null,"parents":[],"spouses":["name-not-known-or2j"]},
-{"id":"gh-hassan-rather-mciu","name":"Gh Hassan Rather","g":"m","born":1932,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
-{"id":"gh-qadir-rather-otd1","name":"Gh Qadir Rather","g":"m","born":1936,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
-{"id":"gh-mohideen-rather-oj10","name":"Gh Mohideen Rather","g":"m","born":1939,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
-{"id":"gh-nabi-rather-kfvd","name":"Gh Nabi Rather","g":"m","born":1941,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
-{"id":"sara-begum-yxmd","name":"Sara Begum","g":"f","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-hassan-rather-mciu"],"spouses":["mohd-maqbool-sheikh-h432"]},
-{"id":"mohd-maqbool-sheikh-h432","name":"Mohd Maqbool Sheikh","g":"m","born":1942,"died":null,"deceased":false,"bio":"Settled in Vessu","photo":null,"parents":[],"spouses":["sara-begum-yxmd"]},
-{"id":"ab-majeed-rather-htqf","name":"Ab Majeed Rather","g":"m","born":1968,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-qadir-rather-otd1"],"spouses":[]},
-{"id":"mahmooda-akhtar-he5p","name":"Mahmooda Akhtar","g":"f","born":1972,"died":null,"deceased":false,"bio":"She was married at Khudwini. Following the untimely and tragic death of her husband in a crossfire incident, while she was still very young, she settled at Vessu with her children.","photo":null,"parents":["gh-qadir-rather-otd1"],"spouses":["khrushid-ahmad-rather-cuys"]},
-{"id":"khrushid-ahmad-rather-cuys","name":"Khrushid Ahmad Rather","g":"m","born":1968,"died":null,"deceased":true,"bio":"He hailed from Khudwani, Anantnag, and was married there. He passed away untimely in an unfortunate crossfire incident, leaving behind his wife and children. His wife, still very young at the time, subsequently settled at Vessu along with their children. He is fondly remembered by his children, who continue to cherish his memory with love and affection.","photo":null,"parents":[],"spouses":["mahmooda-akhtar-he5p"]},
-{"id":"arjumand-khrushid-fc0q","name":"Arjumand Khrushid","g":"f","born":1986,"died":null,"deceased":false,"bio":"","photo":null,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[]},
-{"id":"nayeem-khrushid-sofi-sw0s","name":"Nayeem Khrushid Sofi","g":"m","born":1989,"died":null,"deceased":false,"bio":"","photo":null,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[]}
+{"id":"ali-mohd-rather-m2ny","name":"Ali Mohd Rather","g":"m","born":1910,"died":null,"deceased":true,"parents":[],"spouses":["name-not-known-or2j"],"bio":"Ghar Damad","photo":null},
+{"id":"gh-hassan-rather-mciu","name":"Gh Hassan Rather","g":"m","born":1932,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
+{"id":"gh-qadir-rather-otd1","name":"Gh Qadir Rather","g":"m","born":1936,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
+{"id":"gh-mohideen-rather-oj10","name":"Gh Mohideen Rather","g":"m","born":1939,"died":null,"deceased":true,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
+{"id":"gh-nabi-rather-kfvd","name":"Gh Nabi Rather","g":"m","born":1941,"died":null,"deceased":false,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
+{"id":"sara-begum-yxmd","name":"Sara Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":["gh-hassan-rather-mciu"],"spouses":["mohd-maqbool-sheikh-h432"],"bio":"","photo":null},
+{"id":"mohd-maqbool-sheikh-h432","name":"Mohd Maqbool Sheikh","g":"m","born":1942,"died":null,"deceased":false,"parents":[],"spouses":["sara-begum-yxmd"],"bio":"Settled in Vessu","photo":null},
+{"id":"ab-majeed-rather-htqf","name":"Ab Majeed Rather","g":"m","born":1968,"died":null,"deceased":false,"parents":["gh-qadir-rather-otd1"],"spouses":[],"bio":"","photo":null},
+{"id":"mahmooda-akhtar-he5p","name":"Mahmooda Akhtar","g":"f","born":1972,"died":null,"deceased":false,"parents":["gh-qadir-rather-otd1"],"spouses":["khrushid-ahmad-rather-cuys"],"bio":"She was married at Khudwini. Following the untimely and tragic death of her husband in a crossfire incident, while she was still very young, she settled at Vessu with her children.","photo":null},
+{"id":"khrushid-ahmad-rather-cuys","name":"Khrushid Ahmad Rather","g":"m","born":1968,"died":null,"deceased":false,"parents":[],"spouses":["mahmooda-akhtar-he5p"],"bio":"He hailed from Khudwani, Anantnag, and was married there. He passed away untimely in an unfortunate crossfire incident, leaving behind his wife and children. His wife, still very young at the time, subsequently settled at Vessu along with their children. He is fondly remembered by his children, who continue to cherish his memory with love and affection.","photo":null}
 ]
 }

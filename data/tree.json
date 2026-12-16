@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:58:06.033Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:58:48.994Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -378,6 +378,7 @@
 {"id":"riyaz-ahmad-khandy-apz5","name":"Riyaz Ahmad Khandy","g":"m","born":1968,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]},
 {"id":"shazada-akhter-3pcx","name":"Shazada Akhter","g":"f","born":1971,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]},
 {"id":"tariq-ahmad-khandy-hhwe","name":"Tariq Ahmad Khandy","g":"m","born":1973,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]},
-{"id":"mohd-yoqub-goundu-rcc5","name":"Mohd Yoqub Goundu","g":"m","born":1964,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["firdousa-banu-r2m1"]}
+{"id":"mohd-yoqub-goundu-rcc5","name":"Mohd Yoqub Goundu","g":"m","born":1964,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["firdousa-banu-r2m1"]},
+{"id":"mohd-aamir-goundu-6a3c","name":"Mohd Aamir Goundu","g":"m","born":1988,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[]}
 ]
 }

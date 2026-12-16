@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T15:50:05.778Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T15:50:59.027Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -347,6 +347,7 @@
 {"id":"ab-samad-khandey-z7jq","name":"Ab Samad Khandey","g":"m","born":1888,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-satar-khandey-kgm4","name":"Ab Satar Khandey","g":"m","born":1890,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
 {"id":"saima-jan-8zcj","name":"Saima jan","g":"f","born":1982,"died":null,"deceased":false,"parents":[],"spouses":["nazir-ahmad-rather-ue0n"],"bio":"","photo":null},
-{"id":"gh-ahmad-khandey-ksv9","name":"Gh Ahmad Khandey","g":"m","born":1910,"died":null,"deceased":true,"bio":"","photo":null,"parents":["gh-qadir-khandey-az0n"],"spouses":[]}
+{"id":"gh-ahmad-khandey-ksv9","name":"Gh Ahmad Khandey","g":"m","born":1910,"died":null,"deceased":true,"bio":"","photo":null,"parents":["gh-qadir-khandey-az0n"],"spouses":[]},
+{"id":"gh-hasan-khandey-4gc6","name":"Gh Hasan Khandey","g":"m","born":1920,"died":null,"deceased":true,"bio":"He settled in Sadura.","photo":null,"parents":["gh-qadir-khandey-az0n"],"spouses":[]}
 ]
 }

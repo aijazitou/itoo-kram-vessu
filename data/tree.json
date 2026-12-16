@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:57:12.647Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:57:58.595Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -343,6 +343,7 @@
 {"id":"ambir-itoo-n47x","name":"Ambir Itoo","g":"m","born":1850,"died":null,"deceased":true,"parents":["p107"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-qadir-khandey-az0n","name":"Gh Qadir Khandey","g":"m","born":1880,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-khezir-khandey-9d8h","name":"Gh Khezir Khandey","g":"m","born":1882,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
-{"id":"ab-aziz-khandey-v6bm","name":"Ab Aziz Khandey","g":"m","born":1885,"died":null,"deceased":true,"bio":"","photo":null,"parents":["razzaq-khanday-a2di","p102"],"spouses":[]}
+{"id":"ab-aziz-khandey-v6bm","name":"Ab Aziz Khandey","g":"m","born":1885,"died":null,"deceased":true,"bio":"","photo":null,"parents":["razzaq-khanday-a2di","p102"],"spouses":[]},
+{"id":"ab-samad-khandey-z7jq","name":"Ab Samad Khandey","g":"m","born":1888,"died":null,"deceased":true,"bio":"","photo":null,"parents":["razzaq-khanday-a2di","p102"],"spouses":[]}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:17:20.397Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:18:40.525Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -371,6 +371,7 @@
 {"id":"fatah-begum-4zld","name":"Fatah Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p231"],"bio":"","photo":null},
 {"id":"taja-begum-rxvl","name":"Taja Begum","g":"f","born":1940,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
 {"id":"hajra-begum-j8k6","name":"Hajra Begum","g":"f","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["gh-mohideen-rather-oj10"]},
-{"id":"jana-begum-5hap","name":"Jana Begum","g":"f","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]}
+{"id":"jana-begum-5hap","name":"Jana Begum","g":"f","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
+{"id":"saleema-banu-brxu","name":"Saleema Banu","g":"f","born":1967,"died":null,"deceased":false,"bio":"Married in Drien Qazigund.","photo":null,"parents":["gh-qadir-rather-otd1"],"spouses":[]}
 ]
 }

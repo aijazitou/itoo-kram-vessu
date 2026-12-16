@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T17:49:24.382Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T18:51:44.337Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -94,7 +94,7 @@
 {"id":"p92","name":"Karim Itoo","g":"m","born":1862,"died":null,"deceased":true,"parents":["p97"],"spouses":["p93","p94"],"bio":"Karim Itoo founded the Karim Itoo clan. His descendants include the families of Mukhti Begam (wife of Abdul Ahad Itoo), Jana Begam (wife of Abdul Kabir Ganie), and Ghulam Hassan Itoo—all three of whom settled in Vessu.","photo":null},
 {"id":"p93","name":"Name Not Known","g":"f","born":1870,"died":null,"deceased":true,"parents":[],"spouses":["p92"],"bio":"First wife (name not known) of Karim Itoo died after giving birth to Ismail Itoo. Ismail was brought up by Karim Itoo next wife Khadim Ded.","photo":null},
 {"id":"p94","name":"Khadim Ded","g":"f","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p92"],"bio":"Khadim Ded one of the six daugthers of Ahad Mir from Bachoora. She adopted Ahad Bhat, son of her sister Saba. Saba was married to Ahmad Bhat from Khanyar Srinagar.  \nKhadim Ded was a very pious lady. She wsa also very active and vitty. Mukhti used to talk more about Khadim ded (grandmother) than her own mother, who had died young.\n\nHer mother was from Sugandar Gund Chrad. (Caste Lone)","photo":null},
-{"id":"p97","name":"Ahmad Itoo","g":"m","born":1824,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"The descendants of Ahmad Itoo diversified into four major family lineages, which, over successive generations, came to be recognised as distinct clans. \nThese comprised the Karim Itoo clan, descended from his son Karim Itoo; \nthe Mohammad Itoo clan, descended from his son Mohammad Itoo; the Razzaq Khanday clan, established through a Ghar-Damad (resident son-in-law) who married his daughter, Rehmat Itoo; and \nthe Gaffar Bhat clan, originating from Gaffar Bhat’s marriage to a daughter of Rusul Itoo. In subsequent generations, the Gaffar Bhat lineage came to be known as the Rather clan following the introduction of a Ghar-Damad, thereby continuing the family lineage under the Rather name.","photo":null},
+{"id":"p97","name":"Ahmad Itoo","g":"m","born":1824,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"","photo":null},
 {"id":"p99","name":"Mohammad Itoo","g":"m","born":1870,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
 {"id":"p100","name":"Gh Rasool Itoo","g":"m","born":1861,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
 {"id":"p101","name":"Habib Itoo","g":"f","born":1865,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
@@ -125,7 +125,7 @@
 {"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":["p123","mala-begum-noe5"],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
 {"id":"p129","name":"Mohd Yousuf Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":["p139"],"bio":"","photo":null},
 {"id":"p130","name":"Maqbool Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":[],"bio":"","photo":null},
-{"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p128","mala-begum-noe5"],"spouses":[],"bio":"","photo":null},
+{"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"Had no children.","photo":null},
 {"id":"p132","name":"Mohd Abdullah Itoo","g":"m","born":1921,"died":1999,"deceased":true,"parents":["p116"],"spouses":[],"bio":"Mohammad Abdullah Itoo, fondly called Obikak, served in the Indian Postal Service. He is remembered for his strong, commanding personality.","photo":null},
 {"id":"p133","name":"Kabir Itoo","g":"m","born":1938,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
 {"id":"p134","name":"Ab Ahad Itoo","g":"m","born":1935,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"Abdul Ahad Itoo died childless.","photo":null},
@@ -230,7 +230,7 @@
 {"id":"p236","name":"Gulshana Begum","g":"f","born":1970,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null},
 {"id":"zaira-yousuf-ybk1","name":"Zaira Yousuf","g":"f","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in vessu and I'm still studying","photo":null},
 {"id":"shahid-yousuf-48ue","name":"Shahid Yousuf","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in Vessu and work in the radiology department.","photo":null},
-{"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p124","p122"],"spouses":["haleema-begum-173l"],"bio":"Commonly called Ahad Kak. He was a teacher.\n\nAhad Kak adopted Manzoor Ahmad.","photo":null},
+{"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p124","p122"],"spouses":[],"bio":"Commonly called Ahad Kak. He was a teacher.\n\nAhad Kak adopted Manzoor Ahmad.","photo":null},
 {"id":"gousia-sb0e","name":"Gousia","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":["p7"],"bio":"","photo":null},
 {"id":"rayaan-rasool-yetoo-1110","name":"Rayaan Rasool Itoo","g":"m","born":2025,"died":null,"deceased":false,"parents":["p7","gousia-sb0e"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-mohd-itoo-6sp5","name":"Gh. Mohd Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
@@ -239,7 +239,7 @@
 {"id":"fiaz-un-nissa-btsy","name":"Faiz un Nissa","g":"m","born":1995,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null},
 {"id":"yasir-yousif-z2qt","name":"Yasir Yousuf","g":"m","born":1997,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null},
 {"id":"manzoor-a-itoo-e2jy","name":"Manzoor A Itoo","g":"m","born":1979,"died":null,"deceased":false,"parents":["ab-ahad-itoo-fst7"],"spouses":[],"bio":"","photo":null},
-{"id":"haleema-begum-173l","name":"Haleema Begum","g":"f","born":1954,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":["ab-ahad-itoo-fst7"],"bio":"Haleema Begum was married to her cousin Ab Ahad Itoo S/O Ami Kak.","photo":null},
+{"id":"haleema-begum-173l","name":"Haleema Begum","g":"m","born":1954,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"Haleema Begum was married to her cousin Ab Ahad Itoo S/O Ami Kak.","photo":null},
 {"id":"saida-begum-4yxj","name":"Saida Begum","g":"m","born":1958,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"Resides in Qaimoh Kulgam","photo":null},
 {"id":"mubeena-begum-7jz0","name":"Mubeena Begum","g":"m","born":1960,"died":null,"deceased":false,"parents":["p126"],"spouses":[],"bio":"","photo":null},
 {"id":"mubeena-begum-4vla","name":"Mubeena Begum","g":"m","born":1961,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
@@ -278,7 +278,7 @@
 {"id":"bashir-ah-itoo-y2it","name":"Bashir Ah Itoo","g":"m","born":1954,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
 {"id":"shahjahan-itoo-jj2k","name":"Shahjahan Itoo","g":"m","born":1960,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-iqbal-itoo-fmgx","name":"Mohd Iqbal Itoo","g":"m","born":1965,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
-{"id":"name-not-known-c8yj","name":"Fayaz Ahmad Itoo","g":"m","born":1961,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
+{"id":"name-not-known-c8yj","name":"Name_Not_Known","g":"m","born":1961,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-ibrahim-itoo-hdgs","name":"Mohd Ibrahim Itoo","g":"m","born":1936,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":[],"bio":"Ibrahim Itoo died at 7 years of age.","photo":null},
 {"id":"mohd-ambir-itoo-mef0","name":"Mohd Ambir Itoo","g":"m","born":1937,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":[],"bio":"Mohd Ambir died at 5 years of age.","photo":null},
 {"id":"mohd-ibrahim-itoo-bmtj","name":"Mohd Ibrahim Itoo","g":"m","born":1938,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":[],"bio":"Mohd Ibrahim died very young, at only 13 months.","photo":null},
@@ -358,7 +358,7 @@
 {"id":"khetji-begum-73j2","name":"Khetji Begum","g":"f","born":1921,"died":null,"deceased":true,"parents":["gh-khezir-khandey-9d8h"],"spouses":["gh-ahmad-khandey-ksv9"],"bio":"","photo":null},
 {"id":"ali-mohd-khandey-v890","name":"Ali Mohd Khandey","g":"m","born":1940,"died":null,"deceased":true,"parents":["gh-ahmad-khandey-ksv9","khetji-begum-73j2"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-ahad-khandey-jd91","name":"Ab Ahad Khandey","g":"m","born":1915,"died":null,"deceased":true,"parents":["ab-aziz-khandey-v6bm"],"spouses":["mala-begum-dpz5"],"bio":"","photo":null},
-{"id":"sara-begum-h89g","name":"Sara Begum","g":"f","born":1950,"died":null,"deceased":true,"parents":["ab-ahad-khandey-jd91","mala-begum-dpz5"],"spouses":["ab-gani-dar-rhkz"],"bio":"","photo":null},
+{"id":"sara-begum-h89g","name":"Sara Begum","g":"f","born":1950,"died":null,"deceased":true,"parents":["ab-ahad-khandey-jd91"],"spouses":["ab-gani-dar-rhkz"],"bio":"","photo":null},
 {"id":"ab-gani-dar-rhkz","name":"Ab Gani Dar","g":"m","born":1950,"died":2020,"deceased":true,"parents":[],"spouses":["sara-begum-h89g"],"bio":"","photo":null},
 {"id":"ab-rehman-khandey-mcwh","name":"Ab Rehman Khandey","g":"m","born":1910,"died":1990,"deceased":true,"parents":["ab-samad-khandey-z7jq"],"spouses":[],"bio":"","photo":null},
 {"id":"zeba-begum-ugl4","name":"Zeba Begum","g":"f","born":1915,"died":null,"deceased":true,"parents":["ab-samad-khandey-z7jq"],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
@@ -379,10 +379,6 @@
 {"id":"shazada-akhter-3pcx","name":"Shazada Akhter","g":"f","born":1971,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
 {"id":"tariq-ahmad-khandy-hhwe","name":"Tariq Ahmad Khandy","g":"m","born":1973,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-yoqub-goundu-rcc5","name":"Mohd Yoqub Goundu","g":"m","born":1964,"died":null,"deceased":false,"parents":[],"spouses":["firdousa-banu-r2m1"],"bio":"","photo":null},
-{"id":"mohd-aamir-goundu-6a3c","name":"Mohd Aamir Goundu","g":"m","born":1988,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null},
-{"id":"danishta-yaqoob-2wog","name":"Danishta yaqoob","g":"f","born":1996,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null},
-{"id":"shahida-akhter-4435","name":"Shahida akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
-{"id":"bisma-jan-suzz","name":"Bisma jan","g":"f","born":1992,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null},
-{"id":"zahid-ahmad-wcxo","name":"Zahid ahmad","g":"m","born":1990,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null}
+{"id":"mohd-aamir-goundu-6a3c","name":"Mohd Aamir Goundu","g":"m","born":1988,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null}
 ]
 }

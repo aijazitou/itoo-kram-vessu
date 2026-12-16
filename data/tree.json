@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:58:48.994Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T17:08:26.886Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -122,7 +122,7 @@
 {"id":"p125","name":"Mohd Yaqoob Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p126","name":"Mohd Amin Itoo","g":"m","born":1959,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p127","name":"Gul Mohd Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
-{"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":["p123"],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
+{"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":["p123","mala-begum-noe5"],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
 {"id":"p129","name":"Mohd Yousuf Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":["p139"],"bio":"","photo":null},
 {"id":"p130","name":"Maqbool Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":[],"bio":"","photo":null},
 {"id":"p131","name":"Gh. Rasool Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p128"],"spouses":[],"bio":"Had no children.","photo":null},
@@ -351,7 +351,7 @@
 {"id":"gh-hasan-khandey-4gc6","name":"Gh Hasan Khandey","g":"m","born":1920,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"He settled in Sadura.","photo":null},
 {"id":"habeebulla-khandey-7uck","name":"Habeebulla Khandey","g":"m","born":1925,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"","photo":null},
 {"id":"sara-begum-5txl","name":"Sara Begum","g":"f","born":1921,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"","photo":null},
-{"id":"mala-begum-noe5","name":"Mala Begum","g":"f","born":1926,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"","photo":null},
+{"id":"mala-begum-noe5","name":"Mala Begum","g":"f","born":1926,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":["p128"],"bio":"","photo":null},
 {"id":"name-not-known-04q4","name":"Name_Not_Known","g":"f","born":1926,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"","photo":null},
 {"id":"aziza-begum-bgcd","name":"Aziza Begum","g":"f","born":1928,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":["p188"],"bio":"","photo":null},
 {"id":"bakhti-begum-2vld","name":"Bakhti Begum","g":"m","born":1920,"died":null,"deceased":true,"parents":["gh-khezir-khandey-9d8h"],"spouses":[],"bio":"Married in Nipora","photo":null},
@@ -373,12 +373,12 @@
 {"id":"hajra-begum-j8k6","name":"Hajra Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":[],"spouses":["gh-mohideen-rather-oj10"],"bio":"","photo":null},
 {"id":"jana-begum-5hap","name":"Jana Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
 {"id":"saleema-banu-brxu","name":"Saleema Banu","g":"f","born":1967,"died":null,"deceased":false,"parents":["gh-qadir-rather-otd1"],"spouses":[],"bio":"Married in Drien Qazigund.","photo":null},
-{"id":"amina-banu-6lc9","name":"Amina Banu","g":"f","born":1960,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]},
-{"id":"firdousa-banu-r2m1","name":"Firdousa Banu","g":"f","born":1964,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":["mohd-yoqub-goundu-rcc5"]},
-{"id":"riyaz-ahmad-khandy-apz5","name":"Riyaz Ahmad Khandy","g":"m","born":1968,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]},
-{"id":"shazada-akhter-3pcx","name":"Shazada Akhter","g":"f","born":1971,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]},
-{"id":"tariq-ahmad-khandy-hhwe","name":"Tariq Ahmad Khandy","g":"m","born":1973,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]},
-{"id":"mohd-yoqub-goundu-rcc5","name":"Mohd Yoqub Goundu","g":"m","born":1964,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["firdousa-banu-r2m1"]},
-{"id":"mohd-aamir-goundu-6a3c","name":"Mohd Aamir Goundu","g":"m","born":1988,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[]}
+{"id":"amina-banu-6lc9","name":"Amina Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
+{"id":"firdousa-banu-r2m1","name":"Firdousa Banu","g":"f","born":1964,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":["mohd-yoqub-goundu-rcc5"],"bio":"","photo":null},
+{"id":"riyaz-ahmad-khandy-apz5","name":"Riyaz Ahmad Khandy","g":"m","born":1968,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
+{"id":"shazada-akhter-3pcx","name":"Shazada Akhter","g":"f","born":1971,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
+{"id":"tariq-ahmad-khandy-hhwe","name":"Tariq Ahmad Khandy","g":"m","born":1973,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
+{"id":"mohd-yoqub-goundu-rcc5","name":"Mohd Yoqub Goundu","g":"m","born":1964,"died":null,"deceased":false,"parents":[],"spouses":["firdousa-banu-r2m1"],"bio":"","photo":null},
+{"id":"mohd-aamir-goundu-6a3c","name":"Mohd Aamir Goundu","g":"m","born":1988,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null}
 ]
 }

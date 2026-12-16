@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T09:11:29.323Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T09:12:26.720Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -332,6 +332,7 @@
 {"id":"arjumand-khrushid-3lpm","name":"Arjumand Khrushid","g":"f","born":1987,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[],"bio":"","photo":null},
 {"id":"nayeem-khrushid-sofi-a18n","name":"Nayeem Khrushid Sofi","g":"m","born":1989,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[],"bio":"","photo":null},
 {"id":"nadeem-khrushid-sofi-kegc","name":"Nadeem Khrushid Sofi","g":"m","born":1991,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[],"bio":"","photo":null},
-{"id":"nazir-ahmad-rather-ue0n","name":"Nazir Ahmad Rather","g":"m","born":1978,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohideen-rather-oj10"],"spouses":[]}
+{"id":"nazir-ahmad-rather-ue0n","name":"Nazir Ahmad Rather","g":"m","born":1978,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohideen-rather-oj10"],"spouses":[]},
+{"id":"shiraza-akhtar-cdiu","name":"Shiraza Akhtar","g":"f","born":1974,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohideen-rather-oj10"],"spouses":[]}
 ]
 }

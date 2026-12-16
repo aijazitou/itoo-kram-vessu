@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T09:19:28.133Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T09:23:02.181Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -309,7 +309,7 @@
 {"id":"sartaj-ah-itoo-1a5y","name":"Sartaj Ah Itoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null},
 {"id":"sayar-ah-itoo-kd5m","name":"Sayar Ah Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null},
 {"id":"tariq-ah-itoo-walu","name":"Tariq Ah Itoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null},
-{"id":"name-not-know-i8u1","name":"Name Not Know","g":"f","born":1905,"died":null,"deceased":true,"parents":["p100"],"spouses":["ab-gaffar-bhat-jajs"],"bio":"","photo":null},
+{"id":"name-not-know-i8u1","name":"Fazih Dedh","g":"f","born":1905,"died":null,"deceased":true,"parents":["p100"],"spouses":["ab-gaffar-bhat-jajs"],"bio":"","photo":null},
 {"id":"ab-gaffar-bhat-jajs","name":"Ab Gaffar Bhat","g":"m","born":1900,"died":null,"deceased":true,"parents":[],"spouses":["name-not-know-i8u1"],"bio":"","photo":null},
 {"id":"ab-razzaq-bhat-ygyl","name":"Ab Razzaq Bhat","g":"m","born":1945,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
 {"id":"gull-mohd-bhat-dtv4","name":"Gull Mohd Bhat","g":"m","born":1950,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
@@ -336,7 +336,7 @@
 {"id":"shiraza-akhtar-cdiu","name":"Shiraza Akhtar","g":"f","born":1974,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
 {"id":"neelofar-jan-y6pc","name":"Neelofar Jan","g":"f","born":1985,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
 {"id":"shokey-jan-4txr","name":"Shokey Jan","g":"f","born":1987,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
-{"id":"aasif-mohideen-rather-yigt","name":"Aasif Mohideen Rather","g":"m","born":1989,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohideen-rather-oj10"],"spouses":[]},
-{"id":"rumaisa-jan-0g6m","name":"Rumaisa Jan","g":"f","born":1992,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohideen-rather-oj10"],"spouses":[]}
+{"id":"aasif-mohideen-rather-yigt","name":"Aasif Mohideen Rather","g":"m","born":1989,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
+{"id":"rumaisa-jan-0g6m","name":"Rumaisa Jan","g":"f","born":1992,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null}
 ]
 }

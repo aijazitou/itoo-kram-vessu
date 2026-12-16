@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T15:56:30.802Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T15:57:09.431Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -347,13 +347,14 @@
 {"id":"ab-samad-khandey-z7jq","name":"Ab Samad Khandey","g":"m","born":1888,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-satar-khandey-kgm4","name":"Ab Satar Khandey","g":"m","born":1890,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
 {"id":"saima-jan-8zcj","name":"Saima jan","g":"f","born":1982,"died":null,"deceased":false,"parents":[],"spouses":["nazir-ahmad-rather-ue0n"],"bio":"","photo":null},
-{"id":"gh-ahmad-khandey-ksv9","name":"Gh Ahmad Khandey","g":"m","born":1910,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"","photo":null},
+{"id":"gh-ahmad-khandey-ksv9","name":"Gh Ahmad Khandey","g":"m","born":1910,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":["khetji-begum-73j2"],"bio":"","photo":null},
 {"id":"gh-hasan-khandey-4gc6","name":"Gh Hasan Khandey","g":"m","born":1920,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"He settled in Sadura.","photo":null},
 {"id":"habeebulla-khandey-7uck","name":"Habeebulla Khandey","g":"m","born":1925,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"","photo":null},
 {"id":"sara-begum-5txl","name":"Sara Begum","g":"f","born":1921,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"","photo":null},
 {"id":"mala-begum-noe5","name":"Mala Begum","g":"f","born":1926,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-04q4","name":"Name_Not_Known","g":"f","born":1926,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":[],"bio":"","photo":null},
 {"id":"aziza-begum-bgcd","name":"Aziza Begum","g":"f","born":1928,"died":null,"deceased":true,"parents":["gh-qadir-khandey-az0n"],"spouses":["p188"],"bio":"","photo":null},
-{"id":"bakhti-begum-2vld","name":"Bakhti Begum","g":"m","born":1920,"died":null,"deceased":true,"bio":"Married in Nipora","photo":null,"parents":["gh-khezir-khandey-9d8h"],"spouses":[]}
+{"id":"bakhti-begum-2vld","name":"Bakhti Begum","g":"m","born":1920,"died":null,"deceased":true,"bio":"Married in Nipora","photo":null,"parents":["gh-khezir-khandey-9d8h"],"spouses":[]},
+{"id":"khetji-begum-73j2","name":"Khetji Begum","g":"f","born":1921,"died":null,"deceased":true,"bio":"","photo":null,"parents":["gh-khezir-khandey-9d8h"],"spouses":["gh-ahmad-khandey-ksv9"]}
 ]
 }

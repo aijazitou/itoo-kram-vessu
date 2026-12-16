@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:25:21.947Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:26:03.805Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -134,7 +134,7 @@
 {"id":"p139","name":"Zeba Begum","g":"f","born":1935,"died":null,"deceased":false,"parents":["p117"],"spouses":["p129"],"bio":"","photo":null},
 {"id":"p140","name":"Khetji Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p117"],"spouses":[],"bio":"","photo":null},
 {"id":"p141","name":"Subhan Itoo","g":"m","born":1877,"died":null,"deceased":true,"parents":["ambir-itoo-n47x"],"spouses":[],"bio":"","photo":null},
-{"id":"p142","name":"Sultan Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p107"],"spouses":[],"bio":"","photo":null},
+{"id":"p142","name":"Sultan Itoo","g":"m","born":1878,"died":null,"deceased":true,"parents":["ambir-itoo-n47x"],"spouses":[],"bio":"","photo":null},
 {"id":"p143","name":"Gh. Mohd Itoo","g":"m","born":1975,"died":null,"deceased":true,"parents":["ambir-itoo-n47x"],"spouses":["p145"],"bio":"","photo":null},
 {"id":"p144","name":"Name not known","g":"m","born":null,"died":null,"deceased":true,"parents":["p107"],"spouses":[],"bio":"Fourth child of Qadir. Name and gender are not yet known (listed as a son for now).","photo":null},
 {"id":"p145","name":"Jana Begum","g":"f","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p143"],"bio":"From Brakpora.","photo":null},

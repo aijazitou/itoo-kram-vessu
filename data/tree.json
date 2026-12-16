@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:53:21.985Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:54:01.766Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -374,6 +374,7 @@
 {"id":"jana-begum-5hap","name":"Jana Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
 {"id":"saleema-banu-brxu","name":"Saleema Banu","g":"f","born":1967,"died":null,"deceased":false,"parents":["gh-qadir-rather-otd1"],"spouses":[],"bio":"Married in Drien Qazigund.","photo":null},
 {"id":"amina-banu-6lc9","name":"Amina Banu","g":"f","born":1960,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]},
-{"id":"firdousa-banu-r2m1","name":"Firdousa Banu","g":"f","born":1964,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]}
+{"id":"firdousa-banu-r2m1","name":"Firdousa Banu","g":"f","born":1964,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]},
+{"id":"riyaz-ahmad-khandy-apz5","name":"Riyaz Ahmad Khandy","g":"m","born":1968,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[]}
 ]
 }

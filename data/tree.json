@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T11:22:47.075Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T12:10:38.149Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -343,7 +343,7 @@
 {"id":"ishrat-yaqoob-f63j","name":"Ishrat Yaqoob","g":"f","born":1990,"died":null,"deceased":false,"parents":["p125"],"spouses":["aasif-mohideen-rather-yigt"],"bio":"","photo":null},
 {"id":"dilshada-banu-65ah","name":"Dilshada Banu","g":"f","born":1964,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},
 {"id":"maroofa-76ze","name":"Maroofa","g":"f","born":1966,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},
-{"id":"zahoor-ah-sheikh-7p2d","name":"Zahoor Ah Sheikh","g":"m","born":1969,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[]},
-{"id":"riffat-jan-1jm4","name":"Riffat Jan","g":"f","born":1973,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[]}
+{"id":"zahoor-ah-sheikh-7p2d","name":"Zahoor Ah Sheikh","g":"m","born":1969,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},
+{"id":"riffat-jan-1jm4","name":"Riffat Jan","g":"f","born":1973,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null}
 ]
 }

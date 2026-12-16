@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:49:26.859Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:50:06.508Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -98,7 +98,7 @@
 {"id":"p99","name":"Mohammad Itoo","g":"m","born":1870,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
 {"id":"p100","name":"Rasool Itoo","g":"m","born":1861,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
 {"id":"p101","name":"Habib Itoo","g":"f","born":1865,"died":null,"deceased":true,"parents":["p97"],"spouses":[],"bio":"","photo":null},
-{"id":"p102","name":"Rehmat Itoo","g":"f","born":1860,"died":null,"deceased":true,"parents":["p97"],"spouses":["razzaq-khanday-a2di"],"bio":"Remat was married to Razaq Khandey as ghar jamayi","photo":null},
+{"id":"p102","name":"Rehmat Itoo","g":"f","born":1860,"died":null,"deceased":true,"parents":["p97"],"spouses":["razzaq-khanday-a2di"],"bio":"Rehmat was married to Razaq Khandey from Sangran Qazigund as Ghar Damaad.","photo":null},
 {"id":"p103","name":"Ayi Itoo","g":"m","born":1800,"died":null,"deceased":true,"parents":["p109"],"spouses":[],"bio":"","photo":null},
 {"id":"p105","name":"Sidiq Itoo","g":"m","born":1820,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"Sidiq Itoo's grand child Anwar Itoo is the found of Anwar Itoo clan","photo":null},
 {"id":"p106","name":"Lasi Itoo","g":"m","born":1823,"died":null,"deceased":true,"parents":["p103"],"spouses":[],"bio":"An ancestor of Mugdam clan and Khali Itoo clans. \n\nHe was likely the village head (Numberdar) of Vessu.","photo":null},

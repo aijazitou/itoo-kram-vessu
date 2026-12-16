@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:09:29.349Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T16:10:38.312Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -363,7 +363,7 @@
 {"id":"ab-rehman-khandey-mcwh","name":"Ab Rehman Khandey","g":"m","born":1910,"died":1990,"deceased":true,"parents":["ab-samad-khandey-z7jq"],"spouses":[],"bio":"","photo":null},
 {"id":"zeba-begum-ugl4","name":"Zeba Begum","g":"f","born":1915,"died":null,"deceased":true,"parents":["ab-samad-khandey-z7jq"],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
 {"id":"mohd-subhan-khandey-p769","name":"Mohd Subhan Khandey","g":"m","born":1920,"died":null,"deceased":true,"parents":["ab-samad-khandey-z7jq"],"spouses":[],"bio":"Died in an accident.","photo":null},
-{"id":"gh-nabi-khandey-jvu4","name":"Gh Nabi Khandey","g":"f","born":1945,"died":null,"deceased":false,"parents":["ab-samad-khandey-z7jq"],"spouses":[],"bio":"","photo":null},
+{"id":"gh-nabi-khandey-jvu4","name":"Gh Nabi Khandey","g":"m","born":1945,"died":null,"deceased":false,"parents":["ab-samad-khandey-z7jq"],"spouses":[],"bio":"","photo":null},
 {"id":"mala-begum-dpz5","name":"Mala Begum","g":"f","born":1920,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ab-satar-khandey-kgm4"],"spouses":["ab-ahad-khandey-jd91"]},
 {"id":"gh-mohi-ud-din-khandey-ynga","name":"Gh Mohi-ud-din Khandey","g":"m","born":1930,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ab-satar-khandey-kgm4"],"spouses":["saja-begum-4xjf"]},
 {"id":"saja-begum-4xjf","name":"Saja Begum","g":"f","born":1935,"died":null,"deceased":true,"bio":"","photo":null,"parents":[],"spouses":["gh-mohi-ud-din-khandey-ynga"]}

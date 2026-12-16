@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T08:37:13.824Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T08:38:36.800Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -322,6 +322,7 @@
 {"id":"ali-mohd-rather-m2ny","name":"Ali Mohd Rather","g":"m","born":1910,"died":null,"deceased":true,"bio":"Ghar Damad","photo":null,"parents":[],"spouses":["name-not-known-or2j"]},
 {"id":"gh-hassan-rather-mciu","name":"Gh Hassan Rather","g":"m","born":1932,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
 {"id":"gh-qadir-rather-otd1","name":"Gh Qadir Rather","g":"m","born":1936,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
-{"id":"gh-mohideen-rather-oj10","name":"Gh Mohideen Rather","g":"m","born":1939,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]}
+{"id":"gh-mohideen-rather-oj10","name":"Gh Mohideen Rather","g":"m","born":1939,"died":null,"deceased":true,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]},
+{"id":"gh-nabi-rather-kfvd","name":"Gh Nabi Rather","g":"m","born":1941,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[]}
 ]
 }

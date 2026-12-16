@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T14:58:19.618Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T15:43:30.744Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -331,7 +331,7 @@
 {"id":"arjumand-khrushid-3lpm","name":"Arjumand Khrushid","g":"f","born":1987,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[],"bio":"","photo":null},
 {"id":"nayeem-khrushid-sofi-a18n","name":"Nayeem Khrushid Sofi","g":"m","born":1989,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[],"bio":"","photo":null},
 {"id":"nadeem-khrushid-sofi-kegc","name":"Nadeem Khrushid Sofi","g":"m","born":1991,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[],"bio":"","photo":null},
-{"id":"nazir-ahmad-rather-ue0n","name":"Nazir Ahmad Rather","g":"m","born":1978,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
+{"id":"nazir-ahmad-rather-ue0n","name":"Nazir Ahmad Rather","g":"m","born":1978,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":["saima-jan-8zcj"],"bio":"","photo":null},
 {"id":"shiraza-akhtar-cdiu","name":"Shiraza Akhtar","g":"f","born":1974,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
 {"id":"neelofar-jan-y6pc","name":"Neelofar Jan","g":"f","born":1985,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
 {"id":"shokey-jan-4txr","name":"Shokey Jan","g":"f","born":1987,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
@@ -343,8 +343,9 @@
 {"id":"ambir-itoo-n47x","name":"Ambir Itoo","g":"m","born":1850,"died":null,"deceased":true,"parents":["p107"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-qadir-khandey-az0n","name":"Gh Qadir Khandey","g":"m","born":1880,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-khezir-khandey-9d8h","name":"Gh Khezir Khandey","g":"m","born":1882,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
-{"id":"ab-aziz-khandey-v6bm","name":"Ab Aziz Khandey","g":"m","born":1885,"died":null,"deceased":true,"bio":"","photo":null,"parents":["razzaq-khanday-a2di","p102"],"spouses":[]},
-{"id":"ab-samad-khandey-z7jq","name":"Ab Samad Khandey","g":"m","born":1888,"died":null,"deceased":true,"bio":"","photo":null,"parents":["razzaq-khanday-a2di","p102"],"spouses":[]},
-{"id":"ab-satar-khandey-kgm4","name":"Ab Satar Khandey","g":"m","born":1890,"died":null,"deceased":true,"bio":"","photo":null,"parents":["razzaq-khanday-a2di","p102"],"spouses":[]}
+{"id":"ab-aziz-khandey-v6bm","name":"Ab Aziz Khandey","g":"m","born":1885,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
+{"id":"ab-samad-khandey-z7jq","name":"Ab Samad Khandey","g":"m","born":1888,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
+{"id":"ab-satar-khandey-kgm4","name":"Ab Satar Khandey","g":"m","born":1890,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
+{"id":"saima-jan-8zcj","name":"Saima jan","g":"f","born":1982,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["nazir-ahmad-rather-ue0n"]}
 ]
 }

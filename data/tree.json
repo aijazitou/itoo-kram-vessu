@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T13:26:19.702Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T13:30:54.547Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -227,11 +227,11 @@
 {"id":"p232","name":"Sara Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":["p231"],"spouses":["mohd-sultan-itoo-h9hd"],"bio":"","photo":null},
 {"id":"p233","name":"Taja Begum","g":"f","born":1950,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null},
 {"id":"p234","name":"Mushtaq Ahmad Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null},
-{"id":"p235","name":"Haleem Begum","g":"f","born":1960,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null},
+{"id":"p235","name":"Haleem Begum","g":"f","born":1960,"died":null,"deceased":false,"parents":["p231"],"spouses":["ab-ahad-itoo-fst7"],"bio":"","photo":null},
 {"id":"p236","name":"Gulshana Begum","g":"f","born":1970,"died":null,"deceased":false,"parents":["p231"],"spouses":[],"bio":"","photo":null},
 {"id":"zaira-yousuf-ybk1","name":"Zaira Yousuf","g":"f","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in vessu and I'm still studying","photo":null},
 {"id":"shahid-yousuf-48ue","name":"Shahid Yousuf","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in Vessu and work in the radiology department.","photo":null},
-{"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p124","p122"],"spouses":[],"bio":"Commonly called Ahad Kak. He was a teacher.\n\nAhad Kak adopted Manzoor Ahmad.","photo":null},
+{"id":"ab-ahad-itoo-fst7","name":"Ab Ahad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p124","p122"],"spouses":["p235"],"bio":"Commonly called Ahad Kak. He was a teacher.\n\nAhad Kak adopted Manzoor Ahmad.","photo":null},
 {"id":"gousia-sb0e","name":"Gousia","g":"f","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":["p7"],"bio":"","photo":null},
 {"id":"rayaan-rasool-yetoo-1110","name":"Rayaan Rasool Itoo","g":"m","born":2025,"died":null,"deceased":false,"parents":["p7","gousia-sb0e"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-mohd-itoo-6sp5","name":"Gh. Mohd Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},

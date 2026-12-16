@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T09:29:19.283Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T09:35:17.756Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -88,7 +88,7 @@
 {"id":"p86","name":"Khurshi","g":"f","born":1885,"died":1935,"deceased":true,"parents":[],"spouses":["p87"],"bio":"","photo":null},
 {"id":"p87","name":"Ismail Itoo","g":"m","born":1885,"died":1930,"deceased":true,"parents":["p92","p93"],"spouses":["p86","p88"],"bio":"Ismail Itoo married Khurshi, gave birth to Mukhti and Qadir. Khurshi died and Ismail Itoo married Farzi.\nKhurshi was daughter of Ramzan Shekh of Sopar.\n\nFarzi was daughter of Rahim Dar, a redisent of Vessu.","photo":null},
 {"id":"p88","name":"Farzi Itoo","g":"f","born":1890,"died":1940,"deceased":true,"parents":[],"spouses":["p87"],"bio":"","photo":null},
-{"id":"p89","name":"Qadir Itoo","g":"m","born":1915,"died":1933,"deceased":true,"parents":["p87","p86"],"spouses":[],"bio":"Qadir died at 18, after two years of marriage. He had married Saja from Khandipura\n\nHe expired while cutting a popular tree.","photo":null},
+{"id":"p89","name":"Qadir Itoo","g":"m","born":1915,"died":1933,"deceased":true,"parents":["p87","p86"],"spouses":[],"bio":"Qadir died at 18, after two years of marriage. He had married Saja from Khandipura","photo":null},
 {"id":"p90","name":"Jana Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":["p87","p88"],"spouses":["ab-kabir-ganie-ouxb"],"bio":"","photo":null},
 {"id":"p91","name":"Ghulam Hasan","g":"m","born":1935,"died":1983,"deceased":true,"parents":["p87","p88"],"spouses":["fatah-begum-04ms"],"bio":"Ghulam Hassan Itoo passed away following a tragic accident while cutting a poplar tree. He is remembered with love and respect by his family.","photo":null},
 {"id":"p92","name":"Karim Itoo","g":"m","born":1860,"died":null,"deceased":true,"parents":["p97"],"spouses":["p93","p94"],"bio":"Karim Itoo founded the Karim Itoo clan. His descendants include the families of Mukhti Begam (wife of Abdul Ahad Itoo), Jana Begam (wife of Abdul Kabir Ganie), and Ghulam Hassan Itoo—all three of whom settled in Vessu.","photo":null},

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-16T08:55:14.568Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-16T08:55:26.696Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -327,7 +327,7 @@
 {"id":"sara-begum-yxmd","name":"Sara Begum","g":"f","born":1945,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-hassan-rather-mciu"],"spouses":["mohd-maqbool-sheikh-h432"]},
 {"id":"mohd-maqbool-sheikh-h432","name":"Mohd Maqbool Sheikh","g":"m","born":1942,"died":null,"deceased":false,"bio":"Settled in Vessu","photo":null,"parents":[],"spouses":["sara-begum-yxmd"]},
 {"id":"ab-majeed-rather-htqf","name":"Ab Majeed Rather","g":"m","born":1968,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gh-qadir-rather-otd1"],"spouses":[]},
-{"id":"mahmooda-akhtar-he5p","name":"Mahmooda Akhtar","g":"f","born":1972,"died":null,"deceased":false,"bio":"She was married at Khudwini. Following the untimely and tragic death of her husband in a crossfire incident, while she was still very young, she settled at Vessu with her children.","photo":null,"parents":["gh-qadir-rather-otd1"],"spouses":["khrushid-ahmad-rather-cuys"]},
+{"id":"mahmooda-akhtar-he5p","name":"Mahmooda Akhtar","g":"f","born":1972,"died":null,"deceased":true,"bio":"She was married at Khudwini. Following the untimely and tragic death of her husband in a crossfire incident, while she was still very young, she settled at Vessu with her children.","photo":null,"parents":["gh-qadir-rather-otd1"],"spouses":["khrushid-ahmad-rather-cuys"]},
 {"id":"khrushid-ahmad-rather-cuys","name":"Khrushid Ahmad Rather","g":"m","born":1968,"died":null,"deceased":false,"bio":"He hailed from Khudwani, Anantnag, and was married there. He passed away untimely in an unfortunate crossfire incident, leaving behind his wife and children. His wife, still very young at the time, subsequently settled at Vessu along with their children. He is fondly remembered by his children, who continue to cherish his memory with love and affection.","photo":null,"parents":[],"spouses":["mahmooda-akhtar-he5p"]}
 ]
 }

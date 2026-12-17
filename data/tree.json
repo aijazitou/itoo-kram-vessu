@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:48:59.310Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:49:09.200Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -260,7 +260,7 @@
 {"id":"muntaha-iftikhar-d7mp","name":"Muntaha Iftikhar","g":"m","born":2014,"died":null,"deceased":false,"parents":["p35","p64"],"spouses":[],"bio":"","photo":null},
 {"id":"inaya-rasool-itoo-d3nk","name":"Inaaya Rasool","g":"f","born":2017,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null},
 {"id":"liza-rasool-nhgm","name":"Liza Rasool Yetoo","g":"f","born":2024,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null},
-{"id":"ariana-rasool-gyd5","name":"Ariana Rasool","g":"f","born":2025,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null},
+{"id":"ariana-rasool-gyd5","name":"Ariana Rasool Yetoo","g":"f","born":2026,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null},
 {"id":"zaina-begum-mi0e","name":"Zaina Begum","g":"m","born":1948,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
 {"id":"sara-begum-is4g","name":"Sara Begum","g":"m","born":1950,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
 {"id":"farooq-ah-itoo-8vtn","name":"Farooq Ah Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},

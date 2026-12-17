@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T13:40:03.276Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T13:52:56.056Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -8,7 +8,7 @@
 {"id":"p5","name":"Akhter Itoo","g":"m","born":1983,"died":1983,"deceased":true,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null},
 {"id":"p6","name":"Imtiyaz Rasool Itoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["rafiya-kvle"],"bio":"","photo":null},
 {"id":"p7","name":"Mudasir Rasool Itoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["gousia-sb0e"],"bio":"","photo":null},
-{"id":"p8","name":"Inunnoor Rasool Itoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null},
+{"id":"p8","name":"Inunnoor Rasool Itoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["mohd-muneeb-dar-k26g"],"bio":"","photo":null},
 {"id":"p9","name":"Umar Rasool Itoo","g":"m","born":1997,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null},
 {"id":"p10","name":"Ab Ahad Itoo","g":"m","born":1905,"died":1956,"deceased":true,"parents":["p94"],"spouses":["p11"],"bio":"Born as Ahad Bhat in Khanyar Srinagar to parents Ghulam Ahmad Bhat and Saba Begum. He was adopted by his maternal aunt Khadim Ded. Khadim Ded was wife of Karim Itoo and sister of Saba Begum.","photo":null},
 {"id":"p11","name":"Mukhti Itoo","g":"f","born":1911,"died":2003,"deceased":true,"parents":["p87","p86"],"spouses":["p10"],"bio":"A gentle woman who was widowed at a young age and worked tirelessly to ensure all of her children were educated.","photo":null},
@@ -419,6 +419,7 @@
 {"id":"najm-u-saqib-rather-cvyb","name":"Najm u saqib rather","g":"m","born":2005,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null},
 {"id":"ayaan-yousuf-drq4","name":"Ayaan yousuf","g":"m","born":2015,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null},
 {"id":"abdul-aleem-sheikh-dzm9","name":"Abdul Aleem Sheikh","g":"m","born":2017,"died":null,"deceased":false,"parents":["p21"],"spouses":[],"bio":"","photo":null},
-{"id":"mohammad-umair-sheikh-old5","name":"Mohammad Umair Sheikh","g":"m","born":2020,"died":null,"deceased":false,"parents":["p21"],"spouses":[],"bio":"","photo":null}
+{"id":"mohammad-umair-sheikh-old5","name":"Mohammad Umair Sheikh","g":"m","born":2020,"died":null,"deceased":false,"parents":["p21"],"spouses":[],"bio":"","photo":null},
+{"id":"mohd-muneeb-dar-k26g","name":"Mohd Muneeb Dar","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["p8"],"bio":"","photo":null}
 ]
 }

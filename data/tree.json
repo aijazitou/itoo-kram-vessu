@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T02:49:13.061Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T02:49:20.212Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -17,7 +17,7 @@
 {"id":"p14","name":"Ali Mohammad Itoo","g":"m","born":1943,"died":1997,"deceased":true,"parents":["p10","p11"],"spouses":["p23"],"bio":"","photo":null},
 {"id":"p15","name":"Ghulam Mohammad Itoo","g":"m","born":1950,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":["p16"],"bio":"","photo":null},
 {"id":"p16","name":"Haneefa Banoo","g":"f","born":1954,"died":null,"deceased":false,"parents":[],"spouses":["p15"],"bio":"","photo":null},
-{"id":"p17","name":"Javeed Ahmad Itoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["raihana-ali-jn3i"],"bio":"","photo":null},
+{"id":"p17","name":"Javeed Ahmad Yatoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p18","name":"Jawahira Itoo","g":"f","born":1973,"died":null,"deceased":true,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p19","name":"Jabeena Itoo","g":"f","born":1975,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p20","name":"Jawad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
@@ -382,7 +382,7 @@
 {"id":"mohd-aamir-goundu-6a3c","name":"Mohd Aamir Goundu","g":"m","born":1988,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null},
 {"id":"shahida-khandy-df9s","name":"Shahida Jan","g":"f","born":1976,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
 {"id":"zahid-ahmad-aasc","name":"Zahid Ahmad","g":"m","born":1990,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null},
-{"id":"raihana-ali-jn3i","name":"Raihana Ali","g":"f","born":1973,"died":null,"deceased":false,"bio":"Born in Sofi family of Sofigund Wanpoh. Parents, Haji Ali Mohammad Sofi and Zaina Banoo","photo":null,"parents":[],"spouses":["p17"]},
+{"id":"raihana-ali-jn3i","name":"Raihana Ali","g":"f","born":1973,"died":null,"deceased":false,"bio":"Born in Sofi family of Sofigund Wanpoh. Parents, Haji Ali Mohammad Sofi and Zaina Banoo","photo":null,"parents":[],"spouses":[]},
 {"id":"bushra-batool-fqxy","name":"Bushra Batool","g":"f","born":2007,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p17"],"spouses":[]},
 {"id":"toyyibah-batool-57za","name":"Toyyibah Batool","g":"f","born":2012,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p17"],"spouses":[]},
 {"id":"saja-3z1f","name":"Saja","g":"f","born":1952,"died":null,"deceased":false,"bio":"She is from hablishi daughter of fateh bhat.\nHouse wife","photo":null,"parents":[],"spouses":["ab-razzaq-bhat-ygyl"]}

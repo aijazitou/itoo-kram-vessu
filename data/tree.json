@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T16:37:21.461Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T16:38:56.451Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -252,7 +252,7 @@
 {"id":"sumaya-akhter-fx0i","name":"Sumaya Akhter","g":"f","born":1984,"died":null,"deceased":false,"parents":[],"spouses":["p1"],"bio":"","photo":null},
 {"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":[],"spouses":["p4"],"bio":"","photo":null},
 {"id":"fatah-begum-vzvy","name":"Fatah Begum","g":"f","born":1937,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
-{"id":"qadir-itoo-5smq","name":"Gh Qadir Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p150"],"spouses":["zeba-begum-ugl4"],"bio":"","photo":null},
+{"id":"qadir-itoo-5smq","name":"Gh Qadir Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p150"],"spouses":["zeba-begum-ugl4","name-not-known-zzwa"],"bio":"","photo":null},
 {"id":"saba-eo83","name":"Saba Begam","g":"f","born":1938,"died":null,"deceased":true,"parents":["p150"],"spouses":["gh-mohd-bhat-y1me"],"bio":"","photo":null},
 {"id":"ab-kabir-ganie-ouxb","name":"Ab. Kabir Ganie","g":"m","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p90"],"bio":"","photo":null},
 {"id":"fatah-begum-csdn","name":"Sarva Akhtar","g":"f","born":1970,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
@@ -450,6 +450,7 @@
 {"id":"mohd-amin-bhat-e13u","name":"Mohd Amin Bhat","g":"m","born":1960,"died":null,"deceased":false,"parents":["gh-mohd-bhat-y1me","saba-eo83"],"spouses":[],"bio":"","photo":null},
 {"id":"haneeba-bano-exh1","name":"Haneeba Bano","g":"f","born":1956,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":[],"bio":"","photo":null},
 {"id":"saida-bano-omzt","name":"Saida Bano","g":"f","born":1960,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":[],"bio":"","photo":null},
-{"id":"taja-begum-su3p","name":"Taja Begum","g":"m","born":1961,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":[],"bio":"","photo":null}
+{"id":"taja-begum-su3p","name":"Taja Begum","g":"m","born":1961,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":[],"bio":"","photo":null},
+{"id":"name-not-known-zzwa","name":"Name-Not-Known","g":"f","born":1940,"died":null,"deceased":true,"parents":[],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null}
 ]
 }

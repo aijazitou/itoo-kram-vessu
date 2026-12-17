@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T16:40:04.022Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T16:40:40.824Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -453,6 +453,7 @@
 {"id":"taja-begum-su3p","name":"Taja Begum","g":"m","born":1961,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-zzwa","name":"Name-Not-Known","g":"f","born":1940,"died":null,"deceased":true,"parents":[],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
 {"id":"mukhti-begum-khandey-tkgn","name":"Mukhti Begum Khandey","g":"f","born":1950,"died":null,"deceased":true,"parents":[],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
-{"id":"shareefa-bano-0x67","name":"Shareefa Bano","g":"f","born":1965,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null}
+{"id":"shareefa-bano-0x67","name":"Shareefa Bano","g":"f","born":1965,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null},
+{"id":"haleema-bano-r6ro","name":"Haleema Bano","g":"f","born":1960,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"Nowpora Kulgam","photo":null}
 ]
 }

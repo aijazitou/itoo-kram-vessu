@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T16:45:45.147Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T16:46:05.921Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -456,7 +456,6 @@
 {"id":"shareefa-bano-0x67","name":"Shareefa Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null},
 {"id":"haleema-bano-r6ro","name":"Haleema Bano","g":"f","born":1960,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"Nowpora Kulgam","photo":null},
 {"id":"qadseema-bano-5yfv","name":"Qadseema Bano","g":"f","born":1965,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"Sadura","photo":null},
-{"id":"sameena-bano-240y","name":"Sameena Bano","g":"f","born":1985,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null},
 {"id":"fayaz-ahmad-itoo-2tj7","name":"Fayaz Ahmad Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null},
 {"id":"shakeel-ahmad-itoo-x2cl","name":"Shakeel Ahmad Itoo","g":"m","born":1963,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null}
 ]

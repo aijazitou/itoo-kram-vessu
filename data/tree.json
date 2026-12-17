@@ -1,7 +1,7 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:32:36.032Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:33:54.283Z",
 "people":[
-{"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
+{"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
 {"id":"p3","name":"Hanifa Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["p2"],"bio":"","photo":null},
 {"id":"p4","name":"Muzaffar Rasool Itoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["mehmooda-akhter-xjag"],"bio":"","photo":null},

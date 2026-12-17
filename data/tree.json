@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:20:59.341Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:21:10.806Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -388,7 +388,7 @@
 {"id":"saja-3z1f","name":"Saja","g":"f","born":1952,"died":null,"deceased":false,"parents":[],"spouses":["ab-razzaq-bhat-ygyl"],"bio":"She is from hablishi daughter of fateh bhat.\nHouse wife","photo":null},
 {"id":"misbah-batool-cm84","name":"Misbah Batool","g":"f","born":2008,"died":null,"deceased":false,"parents":["p17"],"spouses":[],"bio":"","photo":null},
 {"id":"bisma-jan-kxhz","name":"Bisma Jan","g":"f","born":1991,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null},
-{"id":"muzafar-ahmad-bhat-xe47","name":"Muzafar Ahmad bhat","g":"m","born":1968,"died":null,"deceased":false,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[],"bio":"","photo":null},
+{"id":"muzafar-ahmad-bhat-xe47","name":"Muzafar Ahmad bhat","g":"m","born":1968,"died":null,"deceased":false,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":["shahnawaza-wali-2epr"],"bio":"","photo":null},
 {"id":"m-lateef-bhat-82n4","name":"M Lateef bhat","g":"m","born":1976,"died":null,"deceased":false,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[],"bio":"","photo":null},
 {"id":"sheema-bhat-0fr8","name":"Sheema bhat","g":"f","born":1986,"died":null,"deceased":false,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":["sartaj-ah-itoo-1a5y"],"bio":"","photo":null},
 {"id":"asma-bhat-9b1g","name":"Asma bhat","g":"f","born":1992,"died":null,"deceased":false,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[],"bio":"","photo":null},
@@ -433,6 +433,7 @@
 {"id":"raja-adil-hussain-bhat-gqb1","name":"Raja Adil Hussain Bhat","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["aafiya-738c"],"bio":"","photo":null},
 {"id":"ayra-adil-5yjb","name":"Ayra Adil","g":"m","born":2022,"died":null,"deceased":false,"parents":["aafiya-738c"],"spouses":[],"bio":"","photo":null},
 {"id":"misba-maqbool-drv4","name":"Misba Maqbool","g":"f","born":1997,"died":null,"deceased":false,"parents":[],"spouses":["yasir-yousif-z2qt"],"bio":"","photo":null},
-{"id":"dr-bhat-ubran-z2ga","name":"Dr Bhat Ubran","g":"m","born":1995,"died":null,"deceased":false,"parents":[],"spouses":["fiaz-un-nissa-btsy"],"bio":"Dr. Bhat Ubran is a dentist and lives in Mattan Anantnag","photo":null}
+{"id":"dr-bhat-ubran-z2ga","name":"Dr Bhat Ubran","g":"m","born":1995,"died":null,"deceased":false,"parents":[],"spouses":["fiaz-un-nissa-btsy"],"bio":"Dr. Bhat Ubran is a dentist and lives in Mattan Anantnag","photo":null},
+{"id":"shahnawaza-wali-2epr","name":"Shahnawaza wali","g":"f","born":1974,"died":null,"deceased":false,"parents":[],"spouses":["muzafar-ahmad-bhat-xe47"],"bio":"Daughter of Haji wali mohammad malipora retired headmaster.\nMothers name saja","photo":null}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:26:08.386Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:28:21.157Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -438,6 +438,7 @@
 {"id":"dr-hafsa-muzafar-ihd4","name":"Dr Hafsa muzafar","g":"f","born":2003,"died":null,"deceased":false,"parents":["muzafar-ahmad-bhat-xe47"],"spouses":[],"bio":"","photo":null},
 {"id":"abrar-muzafar-h15y","name":"Abrar muzafar","g":"m","born":2008,"died":null,"deceased":false,"parents":["muzafar-ahmad-bhat-xe47"],"spouses":[],"bio":"","photo":null},
 {"id":"zaira-muzafar-8pg0","name":"Zaira muzafar","g":"f","born":2013,"died":null,"deceased":false,"parents":["muzafar-ahmad-bhat-xe47"],"spouses":[],"bio":"","photo":null},
-{"id":"aabida-bhat-pwun","name":"Aabida bhat","g":"f","born":1986,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"","photo":null}
+{"id":"aabida-bhat-pwun","name":"Aabida bhat","g":"f","born":1986,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"","photo":null},
+{"id":"ruqia-rashid-sso5","name":"Ruqia Rashid","g":"f","born":1988,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"Damhal wife of Rifatul islam shan","photo":null}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T16:24:28.376Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T16:34:25.914Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -253,7 +253,7 @@
 {"id":"mehmooda-akhter-xjag","name":"Mehmooda Akhter","g":"f","born":1980,"died":null,"deceased":false,"parents":[],"spouses":["p4"],"bio":"","photo":null},
 {"id":"fatah-begum-vzvy","name":"Fatah Begum","g":"f","born":1937,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
 {"id":"qadir-itoo-5smq","name":"Gh Qadir Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p150"],"spouses":["zeba-begum-ugl4"],"bio":"","photo":null},
-{"id":"saba-eo83","name":"Saba Begam","g":"f","born":1938,"died":null,"deceased":true,"parents":["p150"],"spouses":[],"bio":"","photo":null},
+{"id":"saba-eo83","name":"Saba Begam","g":"f","born":1938,"died":null,"deceased":true,"parents":["p150"],"spouses":["gh-mohd-bhat-y1me"],"bio":"","photo":null},
 {"id":"ab-kabir-ganie-ouxb","name":"Ab. Kabir Ganie","g":"m","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p90"],"bio":"","photo":null},
 {"id":"fatah-begum-csdn","name":"Sarva Akhtar","g":"f","born":1970,"died":null,"deceased":false,"parents":["p91","fatah-begum-04ms"],"spouses":[],"bio":"","photo":null},
 {"id":"fatah-begum-04ms","name":"Fatah Begum","g":"f","born":1948,"died":null,"deceased":false,"parents":[],"spouses":["p91"],"bio":"","photo":null},
@@ -445,6 +445,7 @@
 {"id":"farhat-ul-islam-km3x","name":"Farhat Ul Islam","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["romi-rashid-u7ex"],"bio":"","photo":null},
 {"id":"omer-rashid-nuw9","name":"Omer Rashid","g":"m","born":1994,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"","photo":null},
 {"id":"burhan-rashid-a2fm","name":"Burhan Rashid","g":"m","born":1999,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"","photo":null},
-{"id":"mohd-imran-shan-v34l","name":"Mohd imran shan","g":"m","born":1985,"died":null,"deceased":false,"parents":[],"spouses":["jozy-ara-ag4c"],"bio":"Kilam","photo":null}
+{"id":"mohd-imran-shan-v34l","name":"Mohd imran shan","g":"m","born":1985,"died":null,"deceased":false,"parents":[],"spouses":["jozy-ara-ag4c"],"bio":"Kilam","photo":null},
+{"id":"gh-mohd-bhat-y1me","name":"Gh Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["saba-eo83"],"bio":"","photo":null}
 ]
 }

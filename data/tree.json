@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T11:52:34.896Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T11:54:27.538Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -20,7 +20,7 @@
 {"id":"p17","name":"Javeed Ahmad Yatoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["raihana-ali-jn3i"],"bio":"","photo":null},
 {"id":"p18","name":"Jawahira Itoo","g":"f","born":1973,"died":null,"deceased":true,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p19","name":"Jabeena Itoo","g":"f","born":1975,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
-{"id":"p20","name":"Jawad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
+{"id":"p20","name":"Jawad Ahmad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p21","name":"Jahanara Itoo","g":"f","born":1985,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p22","name":"Junaid Hussain Yetoo","g":"m","born":1994,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["adeeba-khan-ho8s"],"bio":"","photo":null},
 {"id":"p23","name":"Raja Bano Itoo","g":"f","born":1950,"died":null,"deceased":true,"parents":["p150"],"spouses":["p14"],"bio":"","photo":null},

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T13:02:33.777Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T13:02:42.955Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -415,6 +415,7 @@
 {"id":"aamina-jawad-5xtu","name":"Aamina Jawad","g":"f","born":2018,"died":null,"deceased":false,"parents":["p20"],"spouses":[],"bio":"","photo":null},
 {"id":"mohammad-yousuf-rather-ayb2","name":"Mohammad yousuf rather","g":"m","born":1973,"died":null,"deceased":false,"parents":[],"spouses":["p19"],"bio":"","photo":null},
 {"id":"najm-u-saqib-rather-vpqm","name":"Najm u saqib rather","g":"m","born":2005,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null},
-{"id":"mohammad-asif-sheikh-4b3q","name":"Mohammad Asif Sheikh","g":"m","born":1986,"died":null,"deceased":false,"parents":[],"spouses":["p21"],"bio":"","photo":null}
+{"id":"mohammad-asif-sheikh-4b3q","name":"Mohammad Asif Sheikh","g":"m","born":1986,"died":null,"deceased":false,"parents":[],"spouses":["p21"],"bio":"","photo":null},
+{"id":"najm-u-saqib-rather-cvyb","name":"Najm u saqib rather","g":"m","born":2005,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null}
 ]
 }

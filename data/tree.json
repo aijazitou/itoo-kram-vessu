@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T13:02:21.605Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T13:02:33.777Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -21,7 +21,7 @@
 {"id":"p18","name":"Jawahira Itoo","g":"f","born":1973,"died":null,"deceased":true,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p19","name":"Jabeena Itoo","g":"f","born":1975,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["mohammad-yousuf-rather-ayb2"],"bio":"","photo":null},
 {"id":"p20","name":"Jawad Ahmad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
-{"id":"p21","name":"Jahanara Itoo","g":"f","born":1985,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
+{"id":"p21","name":"Jahanara Itoo","g":"f","born":1985,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["mohammad-asif-sheikh-4b3q"],"bio":"","photo":null},
 {"id":"p22","name":"Junaid Hussain Yetoo","g":"m","born":1994,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["adeeba-khan-ho8s"],"bio":"","photo":null},
 {"id":"p23","name":"Raja Bano Itoo","g":"f","born":1950,"died":null,"deceased":true,"parents":["p150"],"spouses":["p14"],"bio":"","photo":null},
 {"id":"p24","name":"Manzoor Ahmad Itoo","g":"m","born":1967,"died":null,"deceased":true,"parents":["p14","p23"],"spouses":[],"bio":"Manzoor Ahmad died young, at around 9 years of age.","photo":null},
@@ -414,6 +414,7 @@
 {"id":"aaidah-jawad-6792","name":"Aaidah jawad","g":"f","born":2014,"died":null,"deceased":false,"parents":["p20"],"spouses":[],"bio":"","photo":null},
 {"id":"aamina-jawad-5xtu","name":"Aamina Jawad","g":"f","born":2018,"died":null,"deceased":false,"parents":["p20"],"spouses":[],"bio":"","photo":null},
 {"id":"mohammad-yousuf-rather-ayb2","name":"Mohammad yousuf rather","g":"m","born":1973,"died":null,"deceased":false,"parents":[],"spouses":["p19"],"bio":"","photo":null},
-{"id":"najm-u-saqib-rather-vpqm","name":"Najm u saqib rather","g":"m","born":2005,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null}
+{"id":"najm-u-saqib-rather-vpqm","name":"Najm u saqib rather","g":"m","born":2005,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null},
+{"id":"mohammad-asif-sheikh-4b3q","name":"Mohammad Asif Sheikh","g":"m","born":1986,"died":null,"deceased":false,"parents":[],"spouses":["p21"],"bio":"","photo":null}
 ]
 }

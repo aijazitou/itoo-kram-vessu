@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T13:29:52.396Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T13:40:03.276Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -16,7 +16,7 @@
 {"id":"p13","name":"Saja Begum","g":"f","born":1932,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":["p39"],"bio":"Saja Begum was the daughter of Ab Ahad Itoo and Mukhti Begum, and the wife of Habeebullah Itoo.\n\nMuch of the information in this family tree, particularly about the older generations, was narrated by her. She was a great lady with a remarkable memory, who remembered the earlier generations of the family accurately.\n\nWe remember her with deep gratitude. Without her help, this family tree would not have been possible. Through what she shared, the names and connections of our elders have been preserved for the generations to come.","photo":null},
 {"id":"p14","name":"Ali Mohammad Itoo","g":"m","born":1943,"died":1997,"deceased":true,"parents":["p10","p11"],"spouses":["p23"],"bio":"","photo":null},
 {"id":"p15","name":"Ghulam Mohammad Itoo","g":"m","born":1950,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":["p16"],"bio":"","photo":null},
-{"id":"p16","name":"Haneefa Banoo","g":"f","born":1954,"died":null,"deceased":false,"parents":[],"spouses":["p15"],"bio":"Haneefa Banu is the daughter of Ab Gani Sheikh and granddaughter of Ramzan Sheikh of Sopar. Her father was the brother of Khurshi, wife of Ismail Itoo, so Haneefa is a first cousin of her mother-in-law Mukhti Itoo","photo":null},
+{"id":"p16","name":"Haneefa Banoo","g":"f","born":1954,"died":null,"deceased":false,"parents":[],"spouses":["p15"],"bio":"Haneefa Banu is the daughter of Ab Gani Sheikh and grand daughter of Ramzan Sheikh of Sopar. Her father was the brother of Khurshi, wife of Ismail Itoo, so Haneefa is a first cousin of her mother-in-law Mukhti Itoo","photo":null},
 {"id":"p17","name":"Javeed Ahmad Yatoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["raihana-ali-jn3i"],"bio":"","photo":null},
 {"id":"p18","name":"Jawahira Itoo","g":"f","born":1973,"died":null,"deceased":true,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p19","name":"Jabeena Itoo","g":"f","born":1975,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["mohammad-yousuf-rather-ayb2"],"bio":"","photo":null},

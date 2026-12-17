@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:42:58.180Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:43:06.959Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -426,6 +426,7 @@
 {"id":"shakeel-ahmad-itoo-n2kh","name":"Shakeel Ahmad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null},
 {"id":"mansoor-ahmad-itoo-oaos","name":"Mansoor Ahmad Itoo","g":"m","born":1974,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null},
 {"id":"shahid-ahmad-itoo-avtg","name":"Shahid Ahmad Itoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null},
-{"id":"imtiyaz-ahmad-itoo-1uak","name":"Imtiyaz Ahmad Itoo","g":"m","born":1990,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null}
+{"id":"imtiyaz-ahmad-itoo-1uak","name":"Imtiyaz Ahmad Itoo","g":"m","born":1990,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null},
+{"id":"arham-aamir-q0xe","name":"Arham Aamir","g":"m","born":2026,"died":null,"deceased":false,"parents":["p72"],"spouses":[],"bio":"","photo":null}
 ]
 }

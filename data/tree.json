@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T12:59:44.816Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T12:59:51.160Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -411,6 +411,7 @@
 {"id":"adeeba-khan-ho8s","name":"Adeeba Khan","g":"f","born":1992,"died":null,"deceased":false,"parents":[],"spouses":["p22"],"bio":"","photo":null},
 {"id":"jibraan-hussain-yetoo-n1nt","name":"JIBRAAN HUSSAIN YETOO","g":"m","born":2022,"died":null,"deceased":false,"parents":["p22"],"spouses":[],"bio":"","photo":null},
 {"id":"kashaf-junaid-7koc","name":"Kashaf Junaid","g":"f","born":2026,"died":null,"deceased":false,"parents":["p22"],"spouses":[],"bio":"","photo":null},
-{"id":"aaidah-jawad-6792","name":"Aaidah jawad","g":"f","born":2014,"died":null,"deceased":false,"parents":["p20"],"spouses":[],"bio":"","photo":null}
+{"id":"aaidah-jawad-6792","name":"Aaidah jawad","g":"f","born":2014,"died":null,"deceased":false,"parents":["p20"],"spouses":[],"bio":"","photo":null},
+{"id":"aamina-jawad-5xtu","name":"Aamina Jawad","g":"f","born":2018,"died":null,"deceased":false,"parents":["p20"],"spouses":[],"bio":"","photo":null}
 ]
 }

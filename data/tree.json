@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:52:04.358Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:57:46.941Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -42,7 +42,7 @@
 {"id":"p39","name":"Habeebullah Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p13"],"bio":"","photo":null},
 {"id":"p40","name":"Zainab Begum","g":"f","born":1950,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"Married in Hanji Pora.","photo":null},
 {"id":"p41","name":"Gh. Mohi-ud-din Itoo","g":"m","born":1956,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null},
-{"id":"p42","name":"Mohd Yousuf Itoo","g":"m","born":1960,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"Mohd Yousuf Itoo was adopted by the paternal aunt of his mother Saja Begum.\n\nHe was raised up in Habba Kadal Srinagar by Zoon Ded (paternal aunt of his mother Saja Begum).\n\nHe moved to Vessu and currently lives in Vessu.","photo":null},
+{"id":"p42","name":"Mohd Yousuf Itoo","g":"m","born":1960,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":["shameema-akhter-z9jm"],"bio":"Mohd Yousuf Itoo was adopted by the paternal aunt of his mother Saja Begum.\n\nHe was raised up in Habba Kadal Srinagar by Zoon Ded (paternal aunt of his mother Saja Begum).\n\nHe moved to Vessu and currently lives in Vessu.","photo":null},
 {"id":"p43","name":"Bashir A Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null},
 {"id":"p44","name":"Nazir A Itoo","g":"m","born":1959,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null},
 {"id":"p45","name":"Mohd Shafi Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null},
@@ -428,6 +428,7 @@
 {"id":"shahid-ahmad-itoo-avtg","name":"Shahid Ahmad Itoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null},
 {"id":"imtiyaz-ahmad-itoo-1uak","name":"Imtiyaz Ahmad Itoo","g":"m","born":1990,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null},
 {"id":"arham-aamir-q0xe","name":"Arham Aamir","g":"m","born":2026,"died":null,"deceased":false,"parents":["p72"],"spouses":[],"bio":"","photo":null},
-{"id":"aatifa-jan-gz8b","name":"Aatifa Jan","g":"m","born":2023,"died":null,"deceased":false,"parents":["p70"],"spouses":[],"bio":"","photo":null}
+{"id":"aatifa-jan-gz8b","name":"Aatifa Jan","g":"m","born":2023,"died":null,"deceased":false,"parents":["p70"],"spouses":[],"bio":"","photo":null},
+{"id":"shameema-akhter-z9jm","name":"Shameema Akhter","g":"f","born":1965,"died":null,"deceased":false,"parents":[],"spouses":["p42"],"bio":"","photo":null}
 ]
 }

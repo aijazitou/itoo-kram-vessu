@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:13:13.529Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:13:34.810Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -156,7 +156,7 @@
 {"id":"p162","name":"Samad Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p159"],"spouses":[],"bio":"","photo":null},
 {"id":"p163","name":"Ahmad Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p159"],"spouses":[],"bio":"","photo":null},
 {"id":"p164","name":"Nabi Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p161"],"spouses":[],"bio":"","photo":null},
-{"id":"p165","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null},
+{"id":"p165","name":"Gh Qadir Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null},
 {"id":"p166","name":"Gh. Ahmad Itoo","g":"m","born":1954,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null},
 {"id":"p167","name":"Shabir Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null},
 {"id":"p168","name":"Gafar Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p162"],"spouses":[],"bio":"","photo":null},

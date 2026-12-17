@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:48:34.558Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:48:37.294Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -391,6 +391,7 @@
 {"id":"muzafar-ahmad-bhat-xe47","name":"Muzafar Ahmad bhat","g":"m","born":1968,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]},
 {"id":"m-lateef-bhat-82n4","name":"M Lateef bhat","g":"m","born":1976,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]},
 {"id":"sheema-bhat-0fr8","name":"Sheema bhat","g":"f","born":1986,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]},
-{"id":"asma-bhat-9b1g","name":"Asma bhat","g":"f","born":1992,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]}
+{"id":"asma-bhat-9b1g","name":"Asma bhat","g":"f","born":1992,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]},
+{"id":"aasia-bhat-05oe","name":"Aasia bhat","g":"f","born":1989,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]}
 ]
 }

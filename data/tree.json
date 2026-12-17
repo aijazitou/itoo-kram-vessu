@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T06:01:29.980Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T06:02:07.597Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -405,6 +405,7 @@
 {"id":"maroofa-jan-i91l","name":"Maroofa Jan","g":"f","born":1969,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},
 {"id":"riffat-jan-1bui","name":"Riffat Jan","g":"f","born":1973,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-ibrahim-khandy-d4o0","name":"Mohd Ibrahim Khandy","g":"m","born":1962,"died":null,"deceased":false,"parents":[],"spouses":["dilshada-banu-3s8t"],"bio":"","photo":null},
-{"id":"mohd-arif-khandy-jvin","name":"Mohd Arif Khandy","g":"m","born":1988,"died":null,"deceased":false,"bio":"Settled in vessu","photo":null,"parents":["mohd-ibrahim-khandy-d4o0","dilshada-banu-3s8t"],"spouses":[]}
+{"id":"mohd-arif-khandy-jvin","name":"Mohd Arif Khandy","g":"m","born":1988,"died":null,"deceased":false,"bio":"Settled in vessu","photo":null,"parents":["mohd-ibrahim-khandy-d4o0","dilshada-banu-3s8t"],"spouses":[]},
+{"id":"rouf-ahmad-khandy-ehl5","name":"Rouf Ahmad Khandy","g":"m","born":1990,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-ibrahim-khandy-d4o0","dilshada-banu-3s8t"],"spouses":[]}
 ]
 }

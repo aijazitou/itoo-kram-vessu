@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:57:46.941Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:57:51.110Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -235,7 +235,7 @@
 {"id":"rayaan-rasool-yetoo-1110","name":"Ryan Rasool Yetoo","g":"m","born":2025,"died":null,"deceased":false,"parents":["p7","gousia-sb0e"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-mohd-itoo-6sp5","name":"Gh. Mohd Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
 {"id":"rafiya-kvle","name":"Rafia Yousuf","g":"f","born":1989,"died":null,"deceased":false,"parents":["p42"],"spouses":["p6"],"bio":"","photo":null},
-{"id":"aafiya-738c","name":"Aafiya Yousuf","g":"f","born":1987,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null},
+{"id":"aafiya-738c","name":"Aafiya Yousuf","g":"f","born":1987,"died":null,"deceased":false,"parents":["p42"],"spouses":["raja-adil-hussain-bhat-gqb1"],"bio":"","photo":null},
 {"id":"fiaz-un-nissa-btsy","name":"Faiz un Nissa","g":"m","born":1995,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null},
 {"id":"yasir-yousif-z2qt","name":"Yasir Yousuf","g":"m","born":1997,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"","photo":null},
 {"id":"manzoor-a-itoo-e2jy","name":"Manzoor A Itoo","g":"m","born":1979,"died":null,"deceased":false,"parents":["ab-ahad-itoo-fst7"],"spouses":[],"bio":"","photo":null},
@@ -429,6 +429,7 @@
 {"id":"imtiyaz-ahmad-itoo-1uak","name":"Imtiyaz Ahmad Itoo","g":"m","born":1990,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null},
 {"id":"arham-aamir-q0xe","name":"Arham Aamir","g":"m","born":2026,"died":null,"deceased":false,"parents":["p72"],"spouses":[],"bio":"","photo":null},
 {"id":"aatifa-jan-gz8b","name":"Aatifa Jan","g":"m","born":2023,"died":null,"deceased":false,"parents":["p70"],"spouses":[],"bio":"","photo":null},
-{"id":"shameema-akhter-z9jm","name":"Shameema Akhter","g":"f","born":1965,"died":null,"deceased":false,"parents":[],"spouses":["p42"],"bio":"","photo":null}
+{"id":"shameema-akhter-z9jm","name":"Shameema Akhter","g":"f","born":1965,"died":null,"deceased":false,"parents":[],"spouses":["p42"],"bio":"","photo":null},
+{"id":"raja-adil-hussain-bhat-gqb1","name":"Raja Adil Hussain Bhat","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["aafiya-738c"],"bio":"","photo":null}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:49:29.472Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:49:48.677Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -312,7 +312,7 @@
 {"id":"ab-gaffar-bhat-jajs","name":"Ab Gaffar Bhat","g":"m","born":1900,"died":null,"deceased":true,"parents":[],"spouses":["name-not-know-i8u1"],"bio":"","photo":null},
 {"id":"ab-razzaq-bhat-ygyl","name":"Ab Razzaq Bhat","g":"m","born":1945,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":["saja-3z1f"],"bio":"","photo":null},
 {"id":"gull-mohd-bhat-dtv4","name":"Gull Mohd Bhat","g":"m","born":1950,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":["nasreena-63r1"],"bio":"","photo":null},
-{"id":"ab-rashid-bhat-w30k","name":"Ab Rashid Bhat","g":"m","born":1952,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
+{"id":"ab-rashid-bhat-w30k","name":"Ab Rashid Bhat","g":"m","born":1952,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":["saleema-anto"],"bio":"","photo":null},
 {"id":"razzaq-khanday-a2di","name":"Razzaq Khanday","g":"m","born":1870,"died":null,"deceased":true,"parents":[],"spouses":["p102"],"bio":"","photo":null},
 {"id":"sumaya-jan-l9kw","name":"Sumaya Jan","g":"f","born":1978,"died":null,"deceased":false,"parents":["qadir-itoo-5smq"],"spouses":["p29"],"bio":"","photo":null},
 {"id":"haseena-banu-kzoz","name":"Haseena Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
@@ -396,6 +396,7 @@
 {"id":"anisa-bhat-yu5m","name":"Anisa bhat","g":"f","born":1980,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]},
 {"id":"nasreena-63r1","name":"Nasreena","g":"f","born":1962,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["gull-mohd-bhat-dtv4"]},
 {"id":"ursia-gull-6b2z","name":"Ursia gull","g":"f","born":1984,"died":null,"deceased":false,"bio":"","photo":null,"parents":["gull-mohd-bhat-dtv4"],"spouses":[]},
-{"id":"mohsina-gull-2970","name":"Mohsina gull","g":"f","born":1990,"died":null,"deceased":false,"bio":"AEE PHE Division Qazigund","photo":null,"parents":["gull-mohd-bhat-dtv4"],"spouses":[]}
+{"id":"mohsina-gull-2970","name":"Mohsina gull","g":"f","born":1990,"died":null,"deceased":false,"bio":"AEE PHE Division Qazigund","photo":null,"parents":["gull-mohd-bhat-dtv4"],"spouses":[]},
+{"id":"saleema-anto","name":"Saleema","g":"f","born":1960,"died":null,"deceased":false,"bio":"","photo":null,"parents":[],"spouses":["ab-rashid-bhat-w30k"]}
 ]
 }

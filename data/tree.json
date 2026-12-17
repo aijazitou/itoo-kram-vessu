@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:43:30.342Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:43:38.189Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -76,7 +76,7 @@
 {"id":"p74","name":"Princy Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null},
 {"id":"p75","name":"Naseer Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null},
 {"id":"p76","name":"Suhail Yousuf Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null},
-{"id":"p77","name":"Shariq Yousuf Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null},
+{"id":"p77","name":"Shakir Yousuf","g":"m","born":2005,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null},
 {"id":"p78","name":"Faroz Ahmad Kota","g":"m","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p27"],"bio":"","photo":null},
 {"id":"p79","name":"Wasiya Feroz","g":"f","born":1996,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null},
 {"id":"p80","name":"Sobiya Feroz","g":"f","born":1998,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null},

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:18:18.150Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:19:46.412Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -432,7 +432,6 @@
 {"id":"shameema-akhter-z9jm","name":"Shameema Akhter","g":"f","born":1965,"died":null,"deceased":false,"parents":[],"spouses":["p42"],"bio":"Shameema Akhter was born in Damjan and now lives in Vessu with her spouse and Yasir, his son and his wife. Her 3 daughters are married and libe with their spoused","photo":null},
 {"id":"raja-adil-hussain-bhat-gqb1","name":"Raja Adil Hussain Bhat","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["aafiya-738c"],"bio":"","photo":null},
 {"id":"ayra-adil-5yjb","name":"Ayra Adil","g":"m","born":2022,"died":null,"deceased":false,"parents":["aafiya-738c"],"spouses":[],"bio":"","photo":null},
-{"id":"bhat-ubran-5ax4","name":"Bhat Ubran","g":"f","born":1994,"died":null,"deceased":false,"parents":[],"spouses":[],"bio":"","photo":null},
 {"id":"misba-maqbool-drv4","name":"Misba Maqbool","g":"f","born":1997,"died":null,"deceased":false,"parents":[],"spouses":["yasir-yousif-z2qt"],"bio":"","photo":null},
 {"id":"dr-bhat-ubran-z2ga","name":"Dr Bhat Ubran","g":"m","born":1995,"died":null,"deceased":false,"parents":[],"spouses":["fiaz-un-nissa-btsy"],"bio":"Dr. Bhat Ubran is a dentist and lives in Mattan Anantnag","photo":null},
 {"id":"dr-bhat-ubran-g6u0","name":"Dr Bhat Ubran","g":"f","born":1995,"died":null,"deceased":false,"parents":[],"spouses":[],"bio":"Dr Bhat Ubran is a dentist and lives in Mattan.","photo":null}

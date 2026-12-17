@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:43:18.148Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:43:24.788Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -80,7 +80,7 @@
 {"id":"p78","name":"Faroz Ahmad Kota","g":"m","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p27"],"bio":"","photo":null},
 {"id":"p79","name":"Wasiya Feroz","g":"f","born":1996,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null},
 {"id":"p80","name":"Sobiya Feroz","g":"f","born":1998,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null},
-{"id":"p81","name":"Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null},
+{"id":"p81","name":"Mehak Feroz","g":"f","born":2002,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"I live in Srinagar and I'm still studying..","photo":null},
 {"id":"p82","name":"Irfan","g":"m","born":null,"died":null,"deceased":false,"parents":["p78","p27"],"spouses":[],"bio":"","photo":null},
 {"id":"p83","name":"Dazy jan","g":"f","born":1983,"died":null,"deceased":false,"parents":[],"spouses":["p28"],"bio":"I live in Vessu and I'm a housewife","photo":null},
 {"id":"p84","name":"Haroon Rashid Itoo","g":"m","born":2008,"died":null,"deceased":false,"parents":["p28","p83"],"spouses":[],"bio":"I live in Vessu and still studying.","photo":null},

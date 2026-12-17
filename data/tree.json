@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:14:54.307Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:15:17.838Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -429,7 +429,7 @@
 {"id":"imtiyaz-ahmad-itoo-1uak","name":"Imtiyaz Ahmad Itoo","g":"m","born":1990,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null},
 {"id":"arham-aamir-q0xe","name":"Arham Aamir","g":"m","born":2026,"died":null,"deceased":false,"parents":["p72"],"spouses":[],"bio":"","photo":null},
 {"id":"aatifa-jan-gz8b","name":"Aatifa Jan","g":"m","born":2023,"died":null,"deceased":false,"parents":["p70"],"spouses":[],"bio":"","photo":null},
-{"id":"shameema-akhter-z9jm","name":"Shameema Akhter","g":"f","born":1965,"died":null,"deceased":false,"parents":[],"spouses":["p42"],"bio":"","photo":null},
+{"id":"shameema-akhter-z9jm","name":"Shameema Akhter","g":"f","born":1965,"died":null,"deceased":false,"parents":[],"spouses":["p42"],"bio":"Shameema Akhter was born in Damjan and now lives in Vessu with her spouse and Yasir, his son and his wife. Her 3 daughters are married and libe with their spoused","photo":null},
 {"id":"raja-adil-hussain-bhat-gqb1","name":"Raja Adil Hussain Bhat","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["aafiya-738c"],"bio":"","photo":null},
 {"id":"ayra-adil-5yjb","name":"Ayra Adil","g":"m","born":2022,"died":null,"deceased":false,"parents":["aafiya-738c"],"spouses":[],"bio":"","photo":null},
 {"id":"bhat-ubran-5ax4","name":"Bhat Ubran","g":"f","born":1994,"died":null,"deceased":false,"parents":[],"spouses":[],"bio":"","photo":null},

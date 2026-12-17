@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:59:15.204Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:59:44.755Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -402,6 +402,7 @@
 {"id":"jozy-ara-ag4c","name":"Jozy ara","g":"f","born":1985,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k"],"spouses":[],"bio":"","photo":null},
 {"id":"dilshada-banu-3s8t","name":"Dilshada Banu","g":"f","born":1968,"died":null,"deceased":false,"bio":"Married & Settled in Lambard Qazigund","photo":null,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[]},
 {"id":"zahoor-ahmad-qiht","name":"Zahoor Ahmad","g":"m","born":1970,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[]},
-{"id":"maroofa-jan-i91l","name":"Maroofa Jan","g":"f","born":1969,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[]}
+{"id":"maroofa-jan-i91l","name":"Maroofa Jan","g":"f","born":1969,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[]},
+{"id":"riffat-jan-1bui","name":"Riffat Jan","g":"f","born":1973,"died":null,"deceased":false,"bio":"","photo":null,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[]}
 ]
 }

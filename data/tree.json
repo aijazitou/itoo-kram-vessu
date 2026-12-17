@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T11:52:30.747Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T11:52:34.896Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -409,6 +409,7 @@
 {"id":"rouf-ahmad-khandy-ehl5","name":"Rouf Ahmad Khandy","g":"m","born":1990,"died":null,"deceased":false,"parents":["mohd-ibrahim-khandy-d4o0","dilshada-banu-3s8t"],"spouses":[],"bio":"","photo":null},
 {"id":"ahmad-shayan-15xp","name":"Ahmad Shayan","g":"m","born":2020,"died":null,"deceased":false,"parents":["mohd-arif-khandy-jvin"],"spouses":[],"bio":"","photo":null},
 {"id":"adeeba-khan-ho8s","name":"Adeeba Khan","g":"f","born":1992,"died":null,"deceased":false,"parents":[],"spouses":["p22"],"bio":"","photo":null},
-{"id":"jibraan-hussain-yetoo-n1nt","name":"JIBRAAN HUSSAIN YETOO","g":"m","born":2022,"died":null,"deceased":false,"parents":["p22"],"spouses":[],"bio":"","photo":null}
+{"id":"jibraan-hussain-yetoo-n1nt","name":"JIBRAAN HUSSAIN YETOO","g":"m","born":2022,"died":null,"deceased":false,"parents":["p22"],"spouses":[],"bio":"","photo":null},
+{"id":"kashaf-junaid-7koc","name":"Kashaf Junaid","g":"f","born":2026,"died":null,"deceased":false,"parents":["p22"],"spouses":[],"bio":"","photo":null}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:43:42.665Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:43:48.900Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -73,7 +73,7 @@
 {"id":"p70","name":"Aneeq","g":"m","born":null,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null},
 {"id":"p72","name":"Amir Hussain Bhat","g":"m","born":1993,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null},
 {"id":"p73","name":"Shameema Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p26"],"bio":"","photo":null},
-{"id":"p74","name":"Princy Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null},
+{"id":"p74","name":"Princy jan","g":"f","born":1988,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null},
 {"id":"p75","name":"Naseer Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null},
 {"id":"p76","name":"Suhail Yousuf Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"","photo":null},
 {"id":"p77","name":"Shariq Yousuf Itoo","g":"m","born":2005,"died":null,"deceased":false,"parents":["p26","p73"],"spouses":[],"bio":"I live in vessu and I'm still studying","photo":null},

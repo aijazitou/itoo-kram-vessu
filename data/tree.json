@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:41:10.021Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:41:15.950Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -421,6 +421,7 @@
 {"id":"abdul-aleem-sheikh-dzm9","name":"Abdul Aleem Sheikh","g":"m","born":2017,"died":null,"deceased":false,"parents":["p21"],"spouses":[],"bio":"","photo":null},
 {"id":"mohammad-umair-sheikh-old5","name":"Mohammad Umair Sheikh","g":"m","born":2020,"died":null,"deceased":false,"parents":["p21"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-muneeb-dar-k26g","name":"Muneeb Hassan Dar","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["p8"],"bio":"","photo":null},
-{"id":"arhan-muneeb-gfhz","name":"Arhan Muneeb","g":"m","born":2023,"died":null,"deceased":false,"parents":["mohd-muneeb-dar-k26g","p8"],"spouses":[],"bio":"","photo":null}
+{"id":"arhan-muneeb-gfhz","name":"Arhan Muneeb","g":"m","born":2023,"died":null,"deceased":false,"parents":["mohd-muneeb-dar-k26g","p8"],"spouses":[],"bio":"","photo":null},
+{"id":"gh-nabi-itoo-u5hk","name":"Gh Nabi Itoo","g":"m","born":1967,"died":null,"deceased":false,"parents":["p130"],"spouses":[],"bio":"","photo":null}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:33:54.283Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:34:05.662Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -399,7 +399,7 @@
 {"id":"mohsina-gull-2970","name":"Mohsina gull","g":"f","born":1990,"died":null,"deceased":false,"parents":["gull-mohd-bhat-dtv4"],"spouses":[],"bio":"AEE PHE Division Qazigund","photo":null},
 {"id":"saleema-anto","name":"Saleema","g":"f","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["ab-rashid-bhat-w30k"],"bio":"","photo":null},
 {"id":"arsalan-gull-84gb","name":"Arsalan gull","g":"m","born":1992,"died":null,"deceased":false,"parents":["gull-mohd-bhat-dtv4"],"spouses":[],"bio":"","photo":null},
-{"id":"jozy-ara-ag4c","name":"Jozy ara","g":"f","born":1985,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k"],"spouses":[],"bio":"","photo":null},
+{"id":"jozy-ara-ag4c","name":"Jozy ara","g":"f","born":1985,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k"],"spouses":["mohd-imran-shan-v34l"],"bio":"","photo":null},
 {"id":"dilshada-banu-3s8t","name":"Dilshada Banu","g":"f","born":1968,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":["mohd-ibrahim-khandy-d4o0"],"bio":"Married & Settled in Lambard Qazigund","photo":null},
 {"id":"zahoor-ahmad-qiht","name":"Zahoor Ahmad","g":"m","born":1970,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},
 {"id":"maroofa-jan-i91l","name":"Maroofa Jan","g":"f","born":1969,"died":null,"deceased":false,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[],"bio":"","photo":null},
@@ -444,6 +444,7 @@
 {"id":"romi-rashid-u7ex","name":"Romi Rashid","g":"f","born":1993,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":["farhat-ul-islam-km3x"],"bio":"Damhal wife of farhatul islam shan","photo":null},
 {"id":"farhat-ul-islam-km3x","name":"Farhat Ul Islam","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["romi-rashid-u7ex"],"bio":"","photo":null},
 {"id":"omer-rashid-nuw9","name":"Omer Rashid","g":"m","born":1994,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"","photo":null},
-{"id":"burhan-rashid-a2fm","name":"Burhan Rashid","g":"m","born":1999,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"","photo":null}
+{"id":"burhan-rashid-a2fm","name":"Burhan Rashid","g":"m","born":1999,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"","photo":null},
+{"id":"mohd-imran-shan-v34l","name":"Mohd imran shan","g":"m","born":1985,"died":null,"deceased":false,"parents":[],"spouses":["jozy-ara-ag4c"],"bio":"Kilam","photo":null}
 ]
 }

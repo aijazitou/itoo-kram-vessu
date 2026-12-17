@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:10:42.716Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:14:12.901Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -236,7 +236,7 @@
 {"id":"gh-mohd-itoo-6sp5","name":"Gh. Mohd Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
 {"id":"rafiya-kvle","name":"Rafia Yousuf","g":"f","born":1989,"died":null,"deceased":false,"parents":["p42"],"spouses":["p6"],"bio":"","photo":null},
 {"id":"aafiya-738c","name":"Aafiya Yousuf","g":"f","born":1987,"died":null,"deceased":false,"parents":["p42"],"spouses":["raja-adil-hussain-bhat-gqb1"],"bio":"","photo":null},
-{"id":"fiaz-un-nissa-btsy","name":"Faiz un Nissa","g":"m","born":1995,"died":null,"deceased":false,"parents":["p42"],"spouses":[],"bio":"Dr Faiz Un Nissa is a dentish from GDC Srinagar. She is married in Mattan to Dr Bhat Ubran, also a dentist.","photo":null},
+{"id":"fiaz-un-nissa-btsy","name":"Faiz un Nissa","g":"m","born":1995,"died":null,"deceased":false,"parents":["p42"],"spouses":["dr-bhat-ubran-z2ga"],"bio":"Dr Faiz Un Nissa is a dentish from GDC Srinagar. She is married in Mattan to Dr Bhat Ubran, also a dentist.","photo":null},
 {"id":"yasir-yousif-z2qt","name":"Yasir Yousuf","g":"m","born":1997,"died":null,"deceased":false,"parents":["p42"],"spouses":["misba-maqbool-drv4"],"bio":"","photo":null},
 {"id":"manzoor-a-itoo-e2jy","name":"Manzoor A Itoo","g":"m","born":1979,"died":null,"deceased":false,"parents":["ab-ahad-itoo-fst7"],"spouses":[],"bio":"","photo":null},
 {"id":"haleema-begum-173l","name":"Haleema Begum","g":"m","born":1954,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"Haleema Begum was married to her cousin Ab Ahad Itoo S/O Ami Kak.","photo":null},
@@ -433,6 +433,7 @@
 {"id":"raja-adil-hussain-bhat-gqb1","name":"Raja Adil Hussain Bhat","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["aafiya-738c"],"bio":"","photo":null},
 {"id":"ayra-adil-5yjb","name":"Ayra Adil","g":"m","born":2022,"died":null,"deceased":false,"parents":["aafiya-738c"],"spouses":[],"bio":"","photo":null},
 {"id":"bhat-ubran-5ax4","name":"Bhat Ubran","g":"f","born":1994,"died":null,"deceased":false,"parents":[],"spouses":[],"bio":"","photo":null},
-{"id":"misba-maqbool-drv4","name":"Misba Maqbool","g":"f","born":1997,"died":null,"deceased":false,"parents":[],"spouses":["yasir-yousif-z2qt"],"bio":"","photo":null}
+{"id":"misba-maqbool-drv4","name":"Misba Maqbool","g":"f","born":1997,"died":null,"deceased":false,"parents":[],"spouses":["yasir-yousif-z2qt"],"bio":"","photo":null},
+{"id":"dr-bhat-ubran-z2ga","name":"Dr Bhat Ubran","g":"f","born":1995,"died":null,"deceased":false,"parents":[],"spouses":["fiaz-un-nissa-btsy"],"bio":"Dr. Bhat Ubran is a dentist and lives in Mattan Anantnag","photo":null}
 ]
 }

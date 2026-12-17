@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:41:03.175Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T14:41:10.021Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -416,7 +416,7 @@
 {"id":"mohammad-yousuf-rather-ayb2","name":"Mohammad yousuf rather","g":"m","born":1973,"died":null,"deceased":false,"parents":[],"spouses":["p19"],"bio":"","photo":null},
 {"id":"najm-u-saqib-rather-vpqm","name":"Farhan yousuf rather","g":"m","born":2005,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null},
 {"id":"mohammad-asif-sheikh-4b3q","name":"Mohammad Asif Sheikh","g":"m","born":1986,"died":null,"deceased":false,"parents":[],"spouses":["p21"],"bio":"","photo":null},
-{"id":"najm-u-saqib-rather-cvyb","name":"Najm u saqib rather","g":"m","born":2005,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null},
+{"id":"najm-u-saqib-rather-cvyb","name":"FARHAN YOUSUF RATHER","g":"m","born":2008,"died":null,"deceased":false,"parents":["mohammad-yousuf-rather-ayb2","p19"],"spouses":[],"bio":"Currently in 11th class","photo":null},
 {"id":"ayaan-yousuf-drq4","name":"Ayaan yousuf","g":"m","born":2015,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null},
 {"id":"abdul-aleem-sheikh-dzm9","name":"Abdul Aleem Sheikh","g":"m","born":2017,"died":null,"deceased":false,"parents":["p21"],"spouses":[],"bio":"","photo":null},
 {"id":"mohammad-umair-sheikh-old5","name":"Mohammad Umair Sheikh","g":"m","born":2020,"died":null,"deceased":false,"parents":["p21"],"spouses":[],"bio":"","photo":null},

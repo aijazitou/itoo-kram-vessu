@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T12:59:51.160Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T12:59:59.209Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -19,7 +19,7 @@
 {"id":"p16","name":"Haneefa Banoo","g":"f","born":1954,"died":null,"deceased":false,"parents":[],"spouses":["p15"],"bio":"Haneefa Banu is the daughter of Ab Gani Sheikh and granddaughter of Ramzan Sheikh of Sopar. Her father was the brother of Khurshi, wife of Ismail Itoo, so Haneefa is a first cousin of her mother-in-law Mukhti Itoo","photo":null},
 {"id":"p17","name":"Javeed Ahmad Yatoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["raihana-ali-jn3i"],"bio":"","photo":null},
 {"id":"p18","name":"Jawahira Itoo","g":"f","born":1973,"died":null,"deceased":true,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
-{"id":"p19","name":"Jabeena Itoo","g":"f","born":1975,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
+{"id":"p19","name":"Jabeena Itoo","g":"f","born":1975,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["mohammad-yousuf-rather-ayb2"],"bio":"","photo":null},
 {"id":"p20","name":"Jawad Ahmad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p21","name":"Jahanara Itoo","g":"f","born":1985,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":[],"bio":"","photo":null},
 {"id":"p22","name":"Junaid Hussain Yetoo","g":"m","born":1994,"died":null,"deceased":false,"parents":["p15","p16"],"spouses":["adeeba-khan-ho8s"],"bio":"","photo":null},
@@ -412,6 +412,7 @@
 {"id":"jibraan-hussain-yetoo-n1nt","name":"JIBRAAN HUSSAIN YETOO","g":"m","born":2022,"died":null,"deceased":false,"parents":["p22"],"spouses":[],"bio":"","photo":null},
 {"id":"kashaf-junaid-7koc","name":"Kashaf Junaid","g":"f","born":2026,"died":null,"deceased":false,"parents":["p22"],"spouses":[],"bio":"","photo":null},
 {"id":"aaidah-jawad-6792","name":"Aaidah jawad","g":"f","born":2014,"died":null,"deceased":false,"parents":["p20"],"spouses":[],"bio":"","photo":null},
-{"id":"aamina-jawad-5xtu","name":"Aamina Jawad","g":"f","born":2018,"died":null,"deceased":false,"parents":["p20"],"spouses":[],"bio":"","photo":null}
+{"id":"aamina-jawad-5xtu","name":"Aamina Jawad","g":"f","born":2018,"died":null,"deceased":false,"parents":["p20"],"spouses":[],"bio":"","photo":null},
+{"id":"mohammad-yousuf-rather-ayb2","name":"Mohammad yousuf rather","g":"m","born":1973,"died":null,"deceased":false,"parents":[],"spouses":["p19"],"bio":"","photo":null}
 ]
 }

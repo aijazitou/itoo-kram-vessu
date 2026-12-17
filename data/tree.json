@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T17:51:09.828Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T18:17:31.878Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -7,7 +7,7 @@
 {"id":"p4","name":"Muzaffar Rasool Itoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["mehmooda-akhter-xjag"],"bio":"","photo":null},
 {"id":"p5","name":"Akhter Itoo","g":"m","born":1983,"died":1983,"deceased":true,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null},
 {"id":"p6","name":"Imtiyaz Rasool Yetoo","g":"m","born":1986,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["rafiya-kvle"],"bio":"Imtiyaz Rasool Yetoo (b. 1986) completed early education in Vessu, Anantnag, followed by nearly a decade of higher studies at Aligarh Muslim University. A banking career at J&K Bank began in 2013 as a Relationship Executive at the Vessu branch, with subsequent postings in Bangalore (2016) and Wanpoh (2020), followed by appointment as Branch Manager of the Wandevalgam branch (2023) and the Bulbul Nowgam branch (May 2026).","photo":null},
-{"id":"p7","name":"Mudasir Rasool Itoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["gousia-sb0e"],"bio":"","photo":null},
+{"id":"p7","name":"Mudasir Rasool Yetoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["gousia-sb0e"],"bio":"","photo":null},
 {"id":"p8","name":"Inunnoor Rasool Itoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["mohd-muneeb-dar-k26g"],"bio":"","photo":null},
 {"id":"p9","name":"Umar Rasool Itoo","g":"m","born":1997,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":[],"bio":"","photo":null},
 {"id":"p10","name":"Ab Ahad Itoo","g":"m","born":1905,"died":1956,"deceased":true,"parents":["p94"],"spouses":["p11"],"bio":"Born as Ahad Bhat in Khanyar Srinagar to parents Ghulam Ahmad Bhat and Saba Begum. He was adopted by his maternal aunt Khadim Ded. Khadim Ded was wife of Karim Itoo and sister of Saba Begum.","photo":null},

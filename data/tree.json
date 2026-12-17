@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T02:49:08.445Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T02:49:13.061Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -310,7 +310,7 @@
 {"id":"tariq-ah-itoo-walu","name":"Tariq Ah Itoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-know-i8u1","name":"Fazih Dedh","g":"f","born":1905,"died":null,"deceased":true,"parents":["p100"],"spouses":["ab-gaffar-bhat-jajs"],"bio":"","photo":null},
 {"id":"ab-gaffar-bhat-jajs","name":"Ab Gaffar Bhat","g":"m","born":1900,"died":null,"deceased":true,"parents":[],"spouses":["name-not-know-i8u1"],"bio":"","photo":null},
-{"id":"ab-razzaq-bhat-ygyl","name":"Ab Razzaq Bhat","g":"m","born":1945,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
+{"id":"ab-razzaq-bhat-ygyl","name":"Ab Razzaq Bhat","g":"m","born":1945,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":["saja-3z1f"],"bio":"","photo":null},
 {"id":"gull-mohd-bhat-dtv4","name":"Gull Mohd Bhat","g":"m","born":1950,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-rashid-bhat-w30k","name":"Ab Rashid Bhat","g":"m","born":1952,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":[],"bio":"","photo":null},
 {"id":"razzaq-khanday-a2di","name":"Razzaq Khanday","g":"m","born":1870,"died":null,"deceased":true,"parents":[],"spouses":["p102"],"bio":"","photo":null},
@@ -384,6 +384,7 @@
 {"id":"zahid-ahmad-aasc","name":"Zahid Ahmad","g":"m","born":1990,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null},
 {"id":"raihana-ali-jn3i","name":"Raihana Ali","g":"f","born":1973,"died":null,"deceased":false,"bio":"Born in Sofi family of Sofigund Wanpoh. Parents, Haji Ali Mohammad Sofi and Zaina Banoo","photo":null,"parents":[],"spouses":["p17"]},
 {"id":"bushra-batool-fqxy","name":"Bushra Batool","g":"f","born":2007,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p17"],"spouses":[]},
-{"id":"toyyibah-batool-57za","name":"Toyyibah Batool","g":"f","born":2012,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p17"],"spouses":[]}
+{"id":"toyyibah-batool-57za","name":"Toyyibah Batool","g":"f","born":2012,"died":null,"deceased":false,"bio":"","photo":null,"parents":["p17"],"spouses":[]},
+{"id":"saja-3z1f","name":"Saja","g":"f","born":1952,"died":null,"deceased":false,"bio":"She is from hablishi daughter of fateh bhat.\nHouse wife","photo":null,"parents":[],"spouses":["ab-razzaq-bhat-ygyl"]}
 ]
 }

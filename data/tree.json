@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:05:44.397Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T15:10:19.479Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -246,7 +246,7 @@
 {"id":"benazira-begum-uoy1","name":"Benazira Bano","g":"m","born":1970,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-hasan-itoo-bjur","name":"Gh Hasan Itoo","g":"m","born":1890,"died":null,"deceased":true,"parents":["p114"],"spouses":[],"bio":"Was married, but died soon after. His wife then remarried with her brother in-law Ab Samad Itoo (brother of her deseased husband Gh Hasan Itoo)","photo":null},
 {"id":"aqsa-aijaz-itoo-t7u8","name":"Aqsa Aijaz Itoo","g":"f","born":2016,"died":null,"deceased":false,"parents":["p1"],"spouses":[],"bio":"","photo":null},
-{"id":"zaid-muzafar-itoo-raga","name":"Zaid Muzafar Itoo","g":"m","born":2010,"died":null,"deceased":false,"parents":["p4"],"spouses":[],"bio":"","photo":null},
+{"id":"zaid-muzafar-itoo-raga","name":"Zaid Ibn Muzafar","g":"m","born":2010,"died":null,"deceased":false,"parents":["p4"],"spouses":[],"bio":"","photo":null},
 {"id":"sadia-rasool-08bk","name":"Sadia Rasool","g":"f","born":2012,"died":null,"deceased":false,"parents":["p4"],"spouses":[],"bio":"","photo":null},
 {"id":"hadia-muzafar-itoo-u595","name":"Hadia Muzafar Itoo","g":"f","born":2022,"died":null,"deceased":false,"parents":["p4"],"spouses":[],"bio":"","photo":null},
 {"id":"sumaya-akhter-fx0i","name":"Sumaya Akhter","g":"f","born":1984,"died":null,"deceased":false,"parents":[],"spouses":["p1"],"bio":"","photo":null},

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:48:20.507Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:48:24.202Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -388,6 +388,7 @@
 {"id":"saja-3z1f","name":"Saja","g":"f","born":1952,"died":null,"deceased":false,"parents":[],"spouses":["ab-razzaq-bhat-ygyl"],"bio":"She is from hablishi daughter of fateh bhat.\nHouse wife","photo":null},
 {"id":"misbah-batool-cm84","name":"Misbah Batool","g":"f","born":2008,"died":null,"deceased":false,"parents":["p17"],"spouses":[],"bio":"","photo":null},
 {"id":"bisma-jan-kxhz","name":"Bisma Jan","g":"f","born":1991,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null},
-{"id":"muzafar-ahmad-bhat-xe47","name":"Muzafar Ahmad bhat","g":"m","born":1968,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]}
+{"id":"muzafar-ahmad-bhat-xe47","name":"Muzafar Ahmad bhat","g":"m","born":1968,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]},
+{"id":"m-lateef-bhat-82n4","name":"M Lateef bhat","g":"m","born":1976,"died":null,"deceased":false,"bio":"","photo":null,"parents":["ab-razzaq-bhat-ygyl","saja-3z1f"],"spouses":[]}
 ]
 }

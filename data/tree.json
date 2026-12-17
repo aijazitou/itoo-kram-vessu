@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:51:02.689Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-17T05:57:51.826Z",
 "people":[
 {"id":"p1","name":"Aijaz Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -399,6 +399,7 @@
 {"id":"mohsina-gull-2970","name":"Mohsina gull","g":"f","born":1990,"died":null,"deceased":false,"parents":["gull-mohd-bhat-dtv4"],"spouses":[],"bio":"AEE PHE Division Qazigund","photo":null},
 {"id":"saleema-anto","name":"Saleema","g":"f","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["ab-rashid-bhat-w30k"],"bio":"","photo":null},
 {"id":"arsalan-gull-84gb","name":"Arsalan gull","g":"m","born":1992,"died":null,"deceased":false,"parents":["gull-mohd-bhat-dtv4"],"spouses":[],"bio":"","photo":null},
-{"id":"jozy-ara-ag4c","name":"Jozy ara","g":"f","born":1985,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k"],"spouses":[],"bio":"","photo":null}
+{"id":"jozy-ara-ag4c","name":"Jozy ara","g":"f","born":1985,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k"],"spouses":[],"bio":"","photo":null},
+{"id":"dilshada-banu-3s8t","name":"Dilshada Banu","g":"m","born":1968,"died":null,"deceased":false,"bio":"Married & Settled in Lambard Qazigund","photo":null,"parents":["mohd-maqbool-sheikh-h432","sara-begum-yxmd"],"spouses":[]}
 ]
 }

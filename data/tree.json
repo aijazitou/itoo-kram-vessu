@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T14:48:00.832Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T14:48:19.793Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -484,7 +484,7 @@
 {"id":"gh-rasul-bhat-nakw","name":"Gh Rasul Bhat","g":"m","born":1964,"died":null,"deceased":false,"parents":["p155"],"spouses":[],"bio":"","photo":null},
 {"id":"mehmooda-bano-kokt","name":"Mehmooda Bano","g":"f","born":1965,"died":null,"deceased":false,"parents":["p154"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-lbq2","name":"Rayees bano","g":"f","born":1966,"died":null,"deceased":false,"parents":["p154"],"spouses":[],"bio":"","photo":null},
-{"id":"name-not-known-dk8c","name":"Name_Not_Known","g":"f","born":1970,"died":null,"deceased":false,"parents":["p154"],"spouses":[],"bio":"","photo":null},
+{"id":"name-not-known-dk8c","name":"Nazeera Bano","g":"f","born":1970,"died":null,"deceased":false,"parents":["p154"],"spouses":[],"bio":"","photo":null},
 {"id":"fata-begum-3kuh","name":"Fata Begum","g":"f","born":1957,"died":null,"deceased":false,"parents":["p155"],"spouses":[],"bio":"","photo":null},
 {"id":"bashir-ah-mattoo-78xn","name":"Bashir Ah Mattoo","g":"m","born":1952,"died":null,"deceased":false,"parents":[],"spouses":["shazada-akhter-3pcx"],"bio":"","photo":null},
 {"id":"sami-jan-zypp","name":"Sami Jan","g":"m","born":1978,"died":null,"deceased":true,"parents":["farooq-ah-itoo-8vtn","kulsuma-bano-1opr"],"spouses":[],"bio":"","photo":null},

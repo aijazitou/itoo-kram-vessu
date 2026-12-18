@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T10:16:38.840Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T10:17:01.338Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -478,6 +478,7 @@
 {"id":"gul-mohamamd-bhat-e78l","name":"Gul Mohamamd Bhat","g":"m","born":1955,"died":null,"deceased":false,"parents":["p157"],"spouses":[],"bio":"Fondly called Gulih Kak","photo":null},
 {"id":"khursheed-ah-bhat-oqnq","name":"Khursheed Ah Bhat","g":"m","born":1980,"died":null,"deceased":false,"parents":["gul-mohamamd-bhat-e78l"],"spouses":[],"bio":"","photo":null},
 {"id":"gulzar-ah-bhat-h93i","name":"Gulzar Ah Bhat","g":"m","born":1964,"died":null,"deceased":false,"parents":["p156","p179"],"spouses":[],"bio":"","photo":null},
-{"id":"bashir-ah-bhat-tlh0","name":"Bashir Ah Bhat","g":"m","born":1968,"died":null,"deceased":false,"parents":["p156","p179"],"spouses":[],"bio":"","photo":null}
+{"id":"bashir-ah-bhat-tlh0","name":"Bashir Ah Bhat","g":"m","born":1968,"died":null,"deceased":false,"parents":["p156","p179"],"spouses":[],"bio":"","photo":null},
+{"id":"farooq-ah-bhat-v39v","name":"Farooq Ah Bhat","g":"m","born":1972,"died":null,"deceased":false,"parents":["p156","p179"],"spouses":[],"bio":"","photo":null}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:21:09.488Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:23:43.454Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -372,7 +372,7 @@
 {"id":"hajra-begum-j8k6","name":"Hajra Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":[],"spouses":["gh-mohideen-rather-oj10"],"bio":"","photo":null},
 {"id":"jana-begum-5hap","name":"Jana Begum","g":"f","born":1945,"died":null,"deceased":false,"parents":["ali-mohd-rather-m2ny","name-not-known-or2j"],"spouses":[],"bio":"","photo":null},
 {"id":"saleema-banu-brxu","name":"Saleema Banu","g":"f","born":1967,"died":null,"deceased":false,"parents":["gh-qadir-rather-otd1"],"spouses":[],"bio":"Married in Drien Qazigund.","photo":null},
-{"id":"amina-banu-6lc9","name":"Amina Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
+{"id":"amina-banu-6lc9","name":"Amina Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"Married into a distinct Khandy family in Gundijaffar","photo":null},
 {"id":"firdousa-banu-r2m1","name":"Firdousa Banu","g":"f","born":1964,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":["mohd-yoqub-goundu-rcc5"],"bio":"","photo":null},
 {"id":"riyaz-ahmad-khandy-apz5","name":"Riyaz Ahmad Khandy","g":"m","born":1968,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
 {"id":"shazada-akhter-3pcx","name":"Shazada Akhter","g":"f","born":1971,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":["bashir-ah-mattoo-78xn"],"bio":"Married into the Mattoo family in Vessu","photo":null},

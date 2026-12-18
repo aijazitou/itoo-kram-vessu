@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T08:59:26.932Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T09:00:27.854Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -465,6 +465,7 @@
 {"id":"jahangir-ahmad-itoo-aeye","name":"Jahangir Ahmad Itoo","g":"m","born":1985,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":["p54"],"bio":"","photo":null},
 {"id":"fancy-jan-litr","name":"Fancy Jan","g":"m","born":1990,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":[],"bio":"","photo":null},
 {"id":"jana-begum-a7pg","name":"Jana Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":["p143"],"spouses":["p146"],"bio":"Adoped daughter of Ghulam Muhammad Itoo. Jana Begum was originally from Brakpora Anantnag.","photo":null},
-{"id":"name-not-known-jqr8","name":"Name_Not_Known","g":"f","born":1905,"died":null,"deceased":true,"parents":["p197"],"spouses":[],"bio":"","photo":null}
+{"id":"name-not-known-jqr8","name":"Name_Not_Known","g":"f","born":1905,"died":null,"deceased":true,"parents":["p197"],"spouses":[],"bio":"","photo":null},
+{"id":"habeebullah-itoo-4tzq","name":"Habeebullah Itoo","g":"m","born":1900,"died":null,"deceased":true,"parents":["p196"],"spouses":[],"bio":"","photo":null}
 ]
 }

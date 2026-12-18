@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T09:15:44.920Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T09:17:55.462Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -195,7 +195,7 @@
 {"id":"p202","name":"Haseena Begum","g":"f","born":1960,"died":null,"deceased":true,"parents":["p200","p201"],"spouses":["mohd-yousuf-itoo-x4lk"],"bio":"She died young.","photo":null},
 {"id":"p203","name":"Sanaullah Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p195"],"spouses":[],"bio":"Known as Soni. Died childless.","photo":null},
 {"id":"p204","name":"Ismail Itoo","g":"m","born":1905,"died":null,"deceased":true,"parents":["p196"],"spouses":[],"bio":"Nambardar.","photo":null},
-{"id":"p205","name":"Zaina Begum","g":"f","born":1925,"died":null,"deceased":false,"parents":["p204"],"spouses":[],"bio":"","photo":null},
+{"id":"p205","name":"Zaina Begum","g":"f","born":1925,"died":null,"deceased":false,"parents":["p204"],"spouses":["gh-mohd-bhat-zdb1"],"bio":"","photo":null},
 {"id":"p206","name":"Khaliq Itoo","g":"m","born":1926,"died":null,"deceased":false,"parents":["p204"],"spouses":[],"bio":"Ab Khaliq Itoo, fondly known as Khaliq Kak, lived with a physical disability. Despite this, he was well-educated and pursued a profession in the traditional Kashmiri art of bread-making. \n\nHe was a respected and well-known personality in the community, remembered for his knowledge, skills and distinctive presence.","photo":null},
 {"id":"p207","name":"Ali Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p204"],"spouses":[],"bio":"","photo":null},
 {"id":"p208","name":"Qadir Itoo","g":"m","born":1910,"died":null,"deceased":true,"parents":["p197"],"spouses":["mukhti-begum-c3zg"],"bio":"","photo":null},
@@ -467,6 +467,7 @@
 {"id":"jana-begum-a7pg","name":"Jana Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":["p143"],"spouses":["p146"],"bio":"Adoped daughter of Ghulam Muhammad Itoo. Jana Begum was originally from Brakpora Anantnag.","photo":null},
 {"id":"name-not-known-jqr8","name":"Name_Not_Known","g":"f","born":1905,"died":null,"deceased":true,"parents":["p197"],"spouses":[],"bio":"","photo":null},
 {"id":"habeebullah-itoo-4tzq","name":"Habeebullah Itoo","g":"m","born":1908,"died":null,"deceased":true,"parents":["p196"],"spouses":[],"bio":"","photo":null},
-{"id":"mukhti-begum-c3zg","name":"Mukhti Begum","g":"f","born":1909,"died":null,"deceased":true,"parents":["p194"],"spouses":["p208"],"bio":"","photo":null}
+{"id":"mukhti-begum-c3zg","name":"Mukhti Begum","g":"f","born":1909,"died":null,"deceased":true,"parents":["p194"],"spouses":["p208"],"bio":"","photo":null},
+{"id":"gh-mohd-bhat-zdb1","name":"Gh Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p205"],"bio":"Fondly callde Momi Kak. He was the last of the Nambardars from Lasi clan.","photo":null}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:33:27.149Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:33:41.446Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -314,7 +314,6 @@
 {"id":"ab-rashid-bhat-w30k","name":"Ab Rashid Bhat","g":"m","born":1952,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":["saleema-anto"],"bio":"","photo":null},
 {"id":"razzaq-khanday-a2di","name":"Razzaq Khanday","g":"m","born":1870,"died":null,"deceased":true,"parents":[],"spouses":["p102"],"bio":"","photo":null},
 {"id":"sumaya-jan-l9kw","name":"Sumaya Jan","g":"f","born":1978,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":["p29"],"bio":"","photo":null},
-{"id":"haseena-banu-kzoz","name":"Haseena Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
 {"id":"ab-rashid-ganie-aanr","name":"Ab Rashid Ganie","g":"m","born":1961,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-or2j","name":"Bakhti Begum","g":"f","born":1922,"died":null,"deceased":true,"parents":["ab-gaffar-bhat-jajs","name-not-know-i8u1"],"spouses":["ali-mohd-rather-m2ny"],"bio":"","photo":null},
 {"id":"ali-mohd-rather-m2ny","name":"Ali Mohd Rather","g":"m","born":1910,"died":null,"deceased":true,"parents":[],"spouses":["name-not-known-or2j"],"bio":"Ghar Damad","photo":null},

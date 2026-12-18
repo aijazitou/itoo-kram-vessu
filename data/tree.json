@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T09:20:04.755Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T09:23:16.447Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -468,6 +468,6 @@
 {"id":"name-not-known-jqr8","name":"Name_Not_Known","g":"f","born":1905,"died":null,"deceased":true,"parents":["p197"],"spouses":[],"bio":"","photo":null},
 {"id":"habeebullah-itoo-4tzq","name":"Habeebullah Itoo","g":"m","born":1908,"died":null,"deceased":true,"parents":["p196"],"spouses":[],"bio":"","photo":null},
 {"id":"mukhti-begum-c3zg","name":"Mukhti Begum","g":"f","born":1909,"died":null,"deceased":true,"parents":["p194"],"spouses":["p208"],"bio":"","photo":null},
-{"id":"gh-mohd-bhat-zdb1","name":"Gh Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p205"],"bio":"Fondly callde Momi Kak. He was originally from Nipora.","photo":null}
+{"id":"gh-mohd-bhat-zdb1","name":"Gh Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p205"],"bio":"Fondly known as Momi Kak, he originally hailed from Nipora and settled in his in-laws’ home as a ghar damaad and resided with his wife’s family.","photo":null}
 ]
 }

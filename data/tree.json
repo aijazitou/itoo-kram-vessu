@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T14:39:08.042Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T14:39:26.788Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -508,6 +508,6 @@
 {"id":"zareefa-bano-rg2g","name":"Zareefa Bano","g":"f","born":1961,"died":null,"deceased":false,"parents":["ab-rehman-khandey-mcwh"],"spouses":[],"bio":"","photo":null},
 {"id":"nazir-ahmad-khandey-42fv","name":"Nazir Ahmad Khandey","g":"m","born":1968,"died":null,"deceased":true,"parents":["ab-rehman-khandey-mcwh"],"spouses":[],"bio":"","photo":null},
 {"id":"bisma-jan-61xu","name":"Bisma Jan","g":"f","born":1994,"died":null,"deceased":false,"parents":["farooq-ah-itoo-8vtn","fayaza-bano-g1vz"],"spouses":[],"bio":"","photo":null},
-{"id":"zoon-ded-f3oo","name":"Zoon Ded","g":"f","born":1900,"died":null,"deceased":false,"parents":[],"spouses":["p116"],"bio":"","photo":null}
+{"id":"zoon-ded-f3oo","name":"Zoon Ded","g":"f","born":1900,"died":null,"deceased":true,"parents":[],"spouses":["p116"],"bio":"","photo":null}
 ]
 }

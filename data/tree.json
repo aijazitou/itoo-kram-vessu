@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T08:49:22.493Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T08:49:47.621Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -136,7 +136,7 @@
 {"id":"p141","name":"Subhan Itoo","g":"m","born":1877,"died":null,"deceased":true,"parents":["ambir-itoo-n47x"],"spouses":[],"bio":"","photo":null},
 {"id":"p142","name":"Sultan Itoo","g":"m","born":1878,"died":null,"deceased":true,"parents":["ambir-itoo-n47x"],"spouses":[],"bio":"","photo":null},
 {"id":"p143","name":"Gh. Mohd Itoo","g":"m","born":1875,"died":null,"deceased":true,"parents":["ambir-itoo-n47x"],"spouses":[],"bio":"","photo":null},
-{"id":"p146","name":"Ahad Itoo","g":"m","born":1920,"died":null,"deceased":true,"parents":["p141"],"spouses":[],"bio":"","photo":null},
+{"id":"p146","name":"Ahad Itoo","g":"m","born":1920,"died":null,"deceased":true,"parents":["p141"],"spouses":["jana-begum-a7pg"],"bio":"","photo":null},
 {"id":"p147","name":"Mukhti Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p142"],"spouses":["p148"],"bio":"Married Oshur Bhat, who lived with his in-laws in Sultan's family.","photo":null},
 {"id":"p148","name":"Oshur Bhat","g":"m","born":1926,"died":null,"deceased":true,"parents":[],"spouses":["p147"],"bio":"Oshur Bhat was from Hablish. He was a ghar damaad, (redisent son-in-law). He lived with his in-laws family and started his own and distinct lineage.","photo":null},
 {"id":"p149","name":"Ali Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p111"],"spouses":[],"bio":"","photo":null},
@@ -464,6 +464,6 @@
 {"id":"imtiyaz-ahmad-itoo-dqnu","name":"Imtiyaz Ahmad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":[],"bio":"","photo":null},
 {"id":"jahangir-ahmad-itoo-aeye","name":"Jahangir Ahmad Itoo","g":"m","born":1985,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":["p54"],"bio":"","photo":null},
 {"id":"fancy-jan-litr","name":"Fancy Jan","g":"m","born":1990,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":[],"bio":"","photo":null},
-{"id":"jana-begum-a7pg","name":"Jana Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":["p143"],"spouses":[],"bio":"Adoped daughter of Ghulam Muhammad Itoo. Jana Begum was originally from Brakpora Anantnag.","photo":null}
+{"id":"jana-begum-a7pg","name":"Jana Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":["p143"],"spouses":["p146"],"bio":"Adoped daughter of Ghulam Muhammad Itoo. Jana Begum was originally from Brakpora Anantnag.","photo":null}
 ]
 }

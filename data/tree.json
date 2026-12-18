@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T07:13:34.218Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T07:13:48.614Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -58,7 +58,7 @@
 {"id":"p55","name":"Fukhr un Nisa Itoo","g":"f","born":1990,"died":null,"deceased":false,"parents":["p33","p52"],"spouses":[],"bio":"","photo":null},
 {"id":"p56","name":"Sameya Parvaz Itoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p33","p52"],"spouses":[],"bio":"","photo":null},
 {"id":"p57","name":"Irtiza Parvaiz Itoo","g":"f","born":1994,"died":null,"deceased":false,"parents":["p33","p52"],"spouses":[],"bio":"","photo":null},
-{"id":"p58","name":"Naseeba Parvaiz Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p33","p52"],"spouses":[],"bio":"","photo":null},
+{"id":"p58","name":"Naseeba Parvaiz Itoo","g":"f","born":1997,"died":null,"deceased":false,"parents":["p33","p52"],"spouses":[],"bio":"","photo":null},
 {"id":"p59","name":"Hannan Parvaiz Itoo","g":"m","born":2000,"died":2015,"deceased":true,"parents":["p33","p52"],"spouses":[],"bio":"","photo":null},
 {"id":"p60","name":"Abdul Hameed","g":"m","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p34"],"bio":"","photo":null},
 {"id":"p61","name":"Maida Shoaq","g":"f","born":null,"died":null,"deceased":false,"parents":["p60","p34"],"spouses":[],"bio":"","photo":null},

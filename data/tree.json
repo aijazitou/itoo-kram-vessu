@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T14:57:28.037Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T14:58:28.534Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -158,7 +158,7 @@
 {"id":"p165","name":"Gh Qadir Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null},
 {"id":"p166","name":"Gh. Ahmad Itoo","g":"m","born":1954,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null},
 {"id":"p167","name":"Shabir Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null},
-{"id":"p168","name":"Gafar Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p162"],"spouses":[],"bio":"","photo":null},
+{"id":"p168","name":"Gafar Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p162"],"spouses":["zeba-begum-7u3v"],"bio":"","photo":null},
 {"id":"p169","name":"Zaiba Itoo","g":"f","born":1950,"died":null,"deceased":false,"parents":["p162"],"spouses":["p170"],"bio":"","photo":null},
 {"id":"p170","name":"Ahad","g":"m","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p169"],"bio":"","photo":null},
 {"id":"p171","name":"Fayaz","g":"m","born":null,"died":null,"deceased":false,"parents":["p170","p169"],"spouses":[],"bio":"","photo":null},
@@ -510,6 +510,7 @@
 {"id":"bisma-jan-61xu","name":"Bisma Jan","g":"f","born":1994,"died":null,"deceased":false,"parents":["farooq-ah-itoo-8vtn","fayaza-bano-g1vz"],"spouses":[],"bio":"","photo":null},
 {"id":"zoon-ded-f3oo","name":"Zoon Ded","g":"f","born":1900,"died":null,"deceased":true,"parents":[],"spouses":["p116"],"bio":"","photo":null},
 {"id":"saidullah-mir-f389","name":"Saidullah Mir","g":"m","born":1968,"died":null,"deceased":false,"parents":[],"spouses":["name-not-known-lbq2"],"bio":"","photo":null},
-{"id":"name-not-known-01cr","name":"Khetij Begum","g":"f","born":1958,"died":null,"deceased":true,"parents":["p176"],"spouses":[],"bio":"Nowpora","photo":null}
+{"id":"name-not-known-01cr","name":"Khetij Begum","g":"f","born":1958,"died":null,"deceased":true,"parents":["p176"],"spouses":[],"bio":"Nowpora","photo":null},
+{"id":"zeba-begum-7u3v","name":"Zeba Begum","g":"f","born":1950,"died":null,"deceased":true,"parents":[],"spouses":["p168"],"bio":"","photo":null}
 ]
 }

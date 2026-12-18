@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T08:57:09.162Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T08:57:34.716Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -198,7 +198,7 @@
 {"id":"p205","name":"Zaina Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p204"],"spouses":[],"bio":"","photo":null},
 {"id":"p206","name":"Khaliq Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p204"],"spouses":[],"bio":"Handicapped.","photo":null},
 {"id":"p207","name":"Ali Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p204"],"spouses":[],"bio":"","photo":null},
-{"id":"p208","name":"Qadir Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p197"],"spouses":[],"bio":"","photo":null},
+{"id":"p208","name":"Qadir Itoo","g":"m","born":1910,"died":null,"deceased":true,"parents":["p197"],"spouses":[],"bio":"","photo":null},
 {"id":"p209","name":"Gh. Ahmad Itoo","g":"m","born":1905,"died":null,"deceased":true,"parents":["p197"],"spouses":["p219"],"bio":"","photo":null},
 {"id":"p210","name":"Gh. Hasan Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p197"],"spouses":[],"bio":"Died childless.","photo":null},
 {"id":"p211","name":"Afzal Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p208"],"spouses":[],"bio":"","photo":null},

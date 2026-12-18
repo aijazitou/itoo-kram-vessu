@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:40:29.057Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:41:07.115Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -501,6 +501,7 @@
 {"id":"name-not-known-5wxq","name":"Waheeda Bano","g":"f","born":1968,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Married to Mohd Yousuf in Tulinowpora Kulgam","photo":null},
 {"id":"shakeela-bano-r24k","name":"Shakeela Bano","g":"f","born":1970,"died":null,"deceased":false,"parents":["p90"],"spouses":[],"bio":"Married in Dialgam.","photo":null},
 {"id":"meema-akhter-qm8o","name":"Meema Akhter","g":"f","born":1974,"died":null,"deceased":false,"parents":["p90"],"spouses":[],"bio":"Married to Tariq Ahmad Itoo","photo":null},
-{"id":"name-not-known-ol5t","name":"Name_Not_Known","g":"f","born":1975,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null}
+{"id":"name-not-known-ol5t","name":"Name_Not_Known","g":"f","born":1975,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
+{"id":"aashiq-ah-ganie-w1ei","name":"Aashiq Ah Ganie","g":"m","born":1976,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Settled in Anantnag","photo":null}
 ]
 }

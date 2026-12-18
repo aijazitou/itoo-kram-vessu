@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T06:28:11.053Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T06:28:50.979Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -459,6 +459,7 @@
 {"id":"fayaz-ahmad-itoo-2tj7","name":"Fayaz Ahmad Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null},
 {"id":"shakeel-ahmad-itoo-x2cl","name":"Shakeel Ahmad Itoo","g":"m","born":1963,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null},
 {"id":"shabir-ahmad-itoo-wv6r","name":"Shabir Ahmad Itoo","g":"m","born":1986,"died":null,"deceased":false,"parents":[],"spouses":["p69"],"bio":"","photo":null},
-{"id":"mohd-suhaib-itoo-xejs","name":"Mohd Suhaib Itoo","g":"m","born":2022,"died":null,"deceased":false,"parents":["shabir-ahmad-itoo-wv6r","p69"],"spouses":[],"bio":"","photo":null}
+{"id":"mohd-suhaib-itoo-xejs","name":"Mohd Suhaib Itoo","g":"m","born":2022,"died":null,"deceased":false,"parents":["shabir-ahmad-itoo-wv6r","p69"],"spouses":[],"bio":"","photo":null},
+{"id":"mohd-zuhaib-itoo-5fbz","name":"Mohd Zuhaib Itoo","g":"m","born":2024,"died":null,"deceased":false,"parents":["shabir-ahmad-itoo-wv6r","p69"],"spouses":[],"bio":"","photo":null}
 ]
 }

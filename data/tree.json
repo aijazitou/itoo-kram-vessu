@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T06:40:33.307Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T07:00:49.636Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -33,7 +33,7 @@
 {"id":"p30","name":"Abdul Aziz Itoo","g":"m","born":1986,"died":null,"deceased":true,"parents":["p14","p23"],"spouses":[],"bio":"Abdul Aziz was a known cricketer in the locality. He died young in 1998, at around 22 year age. He died of an accident with a truck while riding on a bicycle. \n\nHe died almost one year after his father Ali Mohammed Itoo was killed by unknown gunmen.","photo":null},
 {"id":"p31","name":"Mubeena Shoaq","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p12"],"bio":"","photo":null},
 {"id":"p32","name":"Shoaq Nisar Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p47"],"bio":"","photo":null},
-{"id":"p33","name":"Shoaq Parvez Itoo","g":"m","born":1963,"died":null,"deceased":true,"parents":["p12","p31"],"spouses":["p52"],"bio":"","photo":null},
+{"id":"p33","name":"Shoaq Parvez Yetoo","g":"m","born":1963,"died":null,"deceased":true,"parents":["p12","p31"],"spouses":["p52"],"bio":"","photo":null},
 {"id":"p34","name":"Tahira Shoaq","g":"f","born":1965,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p60"],"bio":"","photo":null},
 {"id":"p35","name":"Shoaq Iftikhar Itoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p64"],"bio":"","photo":null},
 {"id":"p36","name":"Shoaq Sabzar Itoo","g":"m","born":1973,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p66"],"bio":"","photo":null},

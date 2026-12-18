@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T06:28:50.979Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T06:30:02.403Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -69,7 +69,7 @@
 {"id":"p66","name":"Waheeda Sabzar","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p36"],"bio":"","photo":null},
 {"id":"p67","name":"Seerat Shoaq","g":"f","born":null,"died":null,"deceased":false,"parents":["p36","p66"],"spouses":[],"bio":"","photo":null},
 {"id":"p68","name":"Mushatq Ahmad","g":"m","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p25"],"bio":"","photo":null},
-{"id":"p69","name":"Shani Akhtar","g":"f","born":1988,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":["shabir-ahmad-itoo-wv6r"],"bio":"","photo":null},
+{"id":"p69","name":"Shani Akhtar","g":"f","born":1988,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":["shabir-ahmad-itoo-wv6r"],"bio":"Married to a distinct Itoo family in sanigam Kulgam","photo":null},
 {"id":"p70","name":"Aneeq Ahmad Bhat","g":"m","born":1990,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null},
 {"id":"p72","name":"Amir Hussain Bhat","g":"m","born":1993,"died":null,"deceased":false,"parents":["p68","p25"],"spouses":[],"bio":"","photo":null},
 {"id":"p73","name":"Shameema Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p26"],"bio":"","photo":null},

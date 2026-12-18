@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:16:10.635Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:16:46.297Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -483,6 +483,7 @@
 {"id":"mubeena-bano-od76","name":"Mubeena Bano","g":"f","born":1975,"died":null,"deceased":false,"parents":["p156","p179"],"spouses":[],"bio":"Married in Gasipora Wanpoh.","photo":null},
 {"id":"fota-begum-cobz","name":"Fota Begum","g":"m","born":1961,"died":null,"deceased":false,"parents":["p156","p179"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-rasul-bhat-nakw","name":"Gh Rasul Bhat","g":"m","born":1964,"died":null,"deceased":false,"parents":["p155"],"spouses":[],"bio":"","photo":null},
-{"id":"mehmooda-bano-kokt","name":"Mehmooda Bano","g":"f","born":1965,"died":null,"deceased":false,"parents":["p154"],"spouses":[],"bio":"","photo":null}
+{"id":"mehmooda-bano-kokt","name":"Mehmooda Bano","g":"f","born":1965,"died":null,"deceased":false,"parents":["p154"],"spouses":[],"bio":"","photo":null},
+{"id":"name-not-known-lbq2","name":"Name_Not_Known","g":"m","born":1968,"died":null,"deceased":false,"parents":["p154"],"spouses":[],"bio":"","photo":null}
 ]
 }

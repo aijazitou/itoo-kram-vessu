@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:17:14.151Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:17:56.746Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -145,7 +145,7 @@
 {"id":"p152","name":"Ahmad Bhat","g":"m","born":1916,"died":null,"deceased":false,"parents":["p190","p151"],"spouses":[],"bio":"Commonly called Ami Bhat","photo":null},
 {"id":"p153","name":"Ab Rahim Bhat","g":"m","born":1915,"died":null,"deceased":true,"parents":["p190","p151"],"spouses":[],"bio":"","photo":null},
 {"id":"p154","name":"Gh. Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":["p152"],"spouses":[],"bio":"Known as Momi Kak","photo":null},
-{"id":"p155","name":"Khaliq Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p152"],"spouses":[],"bio":"","photo":null},
+{"id":"p155","name":"Khaliq Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":["p152"],"spouses":[],"bio":"","photo":null},
 {"id":"p156","name":"Ab Gani Bhat","g":"m","born":1936,"died":null,"deceased":true,"parents":["p153"],"spouses":["p179"],"bio":"","photo":null},
 {"id":"p157","name":"Gh. Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":["p153"],"spouses":[],"bio":"Known as Momi Kak. He was borned as Gh Muhammad Khan in Vessu Khan family. Adopted by Rahim and raised as Gh Muhammad Bhat.Ab Samad Khan from khan family was has brother by birth.","photo":null},
 {"id":"p158","name":"Khalil Itoo","g":"m","born":1860,"died":null,"deceased":true,"parents":["p106"],"spouses":[],"bio":"Known as Khalil-1.","photo":null},

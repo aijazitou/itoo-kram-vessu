@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:35:57.339Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:36:32.357Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -497,6 +497,7 @@
 {"id":"haseena-bano-6u2j","name":"Haseena Bano","g":"f","born":1957,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Married in Anantnag to Manzoor Ahmad Ganie","photo":null},
 {"id":"mansoora-bano-s8ew","name":"Mansoora Bano","g":"f","born":1963,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
 {"id":"nisar-ah-ganie-fz2o","name":"Nisar Ah Ganie","g":"m","born":1965,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
-{"id":"muneera-bano-qfi1","name":"Muneera Bano","g":"m","born":1967,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Married in Qaimoh Wanpoh","photo":null}
+{"id":"muneera-bano-qfi1","name":"Muneera Bano","g":"m","born":1967,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Married in Qaimoh Wanpoh","photo":null},
+{"id":"name-not-known-5wxq","name":"Name_Not_Known","g":"f","born":1968,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null}
 ]
 }

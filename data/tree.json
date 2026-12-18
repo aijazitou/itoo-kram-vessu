@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T17:27:20.852Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T18:00:46.163Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -38,7 +38,7 @@
 {"id":"p35","name":"Shoaq Iftikhar Itoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p64"],"bio":"","photo":null},
 {"id":"p36","name":"Shoaq Sabzar Itoo","g":"m","born":1973,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["p66"],"bio":"","photo":null},
 {"id":"p37","name":"Khalida Shoaq","g":"f","born":1974,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":[],"bio":"","photo":null},
-{"id":"p38","name":"Shoaq Zubair Itoo","g":"m","born":1976,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":[],"bio":"","photo":null},
+{"id":"p38","name":"Shoaq Zubair Itoo","g":"m","born":1976,"died":null,"deceased":false,"parents":["p12","p31"],"spouses":["iffat-jan-q4b7"],"bio":"","photo":null},
 {"id":"p39","name":"Habeebullah Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":[],"spouses":["p13"],"bio":"","photo":null},
 {"id":"p40","name":"Zainab Begum","g":"f","born":1950,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"Married in Hanji Pora.","photo":null},
 {"id":"p41","name":"Gh. Mohi-ud-din Itoo","g":"m","born":1956,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null},
@@ -521,6 +521,7 @@
 {"id":"zareefa-bano-7dxo","name":"Zareefa Bano","g":"f","born":1966,"died":null,"deceased":false,"parents":["p204","aziza-begum-109x"],"spouses":[],"bio":"","photo":null},
 {"id":"aziza-begum-109x","name":"Aziza Begum","g":"f","born":1910,"died":null,"deceased":true,"parents":[],"spouses":["p204"],"bio":"","photo":null},
 {"id":"iffam-majeed-itoo-qp6s","name":"Iffam Majeed Itoo","g":"m","born":2014,"died":null,"deceased":false,"parents":["p29","sumaya-jan-l9kw"],"spouses":[],"bio":"","photo":null},
-{"id":"mahnoor-l1oz","name":"Mahnoor","g":"f","born":2017,"died":null,"deceased":false,"parents":["p29","sumaya-jan-l9kw"],"spouses":[],"bio":"","photo":null}
+{"id":"mahnoor-l1oz","name":"Mahnoor","g":"f","born":2017,"died":null,"deceased":false,"parents":["p29","sumaya-jan-l9kw"],"spouses":[],"bio":"","photo":null},
+{"id":"iffat-jan-q4b7","name":"Iffat Jan","g":"f","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["p38"],"bio":"","photo":null,"added":"2026-12-18"}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T08:53:00.658Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T08:53:13.696Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -185,7 +185,7 @@
 {"id":"p192","name":"Gh. Mohd Bhat","g":"m","born":1940,"died":null,"deceased":false,"parents":["p191"],"spouses":[],"bio":"","photo":null},
 {"id":"p193","name":"Ramzan Itoo","g":"m","born":1855,"died":null,"deceased":true,"parents":["p106"],"spouses":[],"bio":"Son of Lassu.","photo":null},
 {"id":"p194","name":"Mohi-ud-din Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p193"],"spouses":[],"bio":"","photo":null},
-{"id":"p195","name":"Gafar Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p193"],"spouses":[],"bio":"","photo":null},
+{"id":"p195","name":"Gafar Itoo","g":"m","born":1882,"died":null,"deceased":false,"parents":["p193"],"spouses":[],"bio":"","photo":null},
 {"id":"p196","name":"Kud Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p193"],"spouses":[],"bio":"","photo":null},
 {"id":"p197","name":"Aziz Itoo","g":"m","born":1980,"died":null,"deceased":true,"parents":["p193"],"spouses":[],"bio":"Nambardar.","photo":null},
 {"id":"p198","name":"Ahad Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p194"],"spouses":[],"bio":"Died young. He was a patwari.","photo":null},

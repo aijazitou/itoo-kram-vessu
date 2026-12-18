@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T08:49:47.621Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T08:51:31.145Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -183,7 +183,7 @@
 {"id":"p190","name":"Mohd Shaban Bhat","g":"m","born":1820,"died":null,"deceased":false,"parents":[],"spouses":["p151"],"bio":"Mohd Shaban Bhat was from Sesman Qazigund. \n\nHe was a ghar damaad in the home of Mohd Ali Itoo.","photo":null},
 {"id":"p191","name":"Mohd Sultan Bhat","g":"m","born":1915,"died":null,"deceased":true,"parents":["p190","p151"],"spouses":[],"bio":"","photo":null},
 {"id":"p192","name":"Gh. Mohd Bhat","g":"m","born":1940,"died":null,"deceased":false,"parents":["p191"],"spouses":[],"bio":"","photo":null},
-{"id":"p193","name":"Ramzan Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p106"],"spouses":[],"bio":"Son of Lassu.","photo":null},
+{"id":"p193","name":"Ramzan Itoo","g":"m","born":1855,"died":null,"deceased":true,"parents":["p106"],"spouses":[],"bio":"Son of Lassu.","photo":null},
 {"id":"p194","name":"Mohi-ud-din Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p193"],"spouses":[],"bio":"","photo":null},
 {"id":"p195","name":"Gafar Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p193"],"spouses":[],"bio":"","photo":null},
 {"id":"p196","name":"Kud Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p193"],"spouses":[],"bio":"","photo":null},

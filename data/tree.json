@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T15:01:20.355Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T15:01:57.847Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -197,7 +197,7 @@
 {"id":"p204","name":"Ismail Itoo","g":"m","born":1905,"died":null,"deceased":true,"parents":["p196"],"spouses":[],"bio":"Nambardar.","photo":null},
 {"id":"p205","name":"Zaina Begum","g":"f","born":1925,"died":null,"deceased":true,"parents":["p204"],"spouses":["gh-mohd-bhat-zdb1"],"bio":"","photo":null},
 {"id":"p206","name":"Khaliq Itoo","g":"m","born":1926,"died":null,"deceased":true,"parents":["p204"],"spouses":[],"bio":"Ab Khaliq Itoo, fondly known as Khaliq Kak, lived with a physical disability. Despite this, he was well-educated and pursued a profession in the traditional Kashmiri art of bread-making. \n\nHe was a respected and well-known personality in the community, remembered for his knowledge, skills and distinctive presence.","photo":null},
-{"id":"p207","name":"Ali Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p204"],"spouses":[],"bio":"","photo":null},
+{"id":"p207","name":"Ali Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p204"],"spouses":["ateeqa-bano-yo0h"],"bio":"","photo":null},
 {"id":"p208","name":"Qadir Itoo","g":"m","born":1910,"died":null,"deceased":true,"parents":["p197"],"spouses":["mukhti-begum-c3zg"],"bio":"","photo":null},
 {"id":"p209","name":"Gh. Ahmad Itoo","g":"m","born":1906,"died":null,"deceased":true,"parents":["p197"],"spouses":["p219"],"bio":"Ami Kak","photo":null},
 {"id":"p210","name":"Gh. Hasan Itoo","g":"m","born":1912,"died":null,"deceased":true,"parents":["p197"],"spouses":[],"bio":"Died childless.","photo":null},
@@ -513,7 +513,7 @@
 {"id":"name-not-known-01cr","name":"Khetij Begum","g":"f","born":1958,"died":null,"deceased":true,"parents":["p176"],"spouses":[],"bio":"Nowpora","photo":null},
 {"id":"zeba-begum-7u3v","name":"Zeba Begum","g":"f","born":1950,"died":null,"deceased":true,"parents":[],"spouses":["p168"],"bio":"","photo":null},
 {"id":"ayoob-ah-itoo-skzw","name":"Ayoob Ah Itoo","g":"m","born":1965,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":[],"bio":"","photo":null},
-{"id":"ateeqa-bano-yo0h","name":"Ateeqa Bano","g":"f","born":1964,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":[],"bio":"","photo":null},
+{"id":"ateeqa-bano-yo0h","name":"Ateeqa Bano","g":"f","born":1964,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":["p207"],"bio":"","photo":null},
 {"id":"zakir-ah-itoo-21wz","name":"Zakir Ah Itoo","g":"m","born":1968,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":[],"bio":"","photo":null},
 {"id":"riyaz-ah-itoo-wtxj","name":"Riyaz Ah Itoo","g":"m","born":1969,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-bm9u","name":"Name_Not_Known","g":"m","born":1975,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":[],"bio":"","photo":null}

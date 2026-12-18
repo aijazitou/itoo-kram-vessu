@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:33:41.446Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:34:25.787Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -494,6 +494,7 @@
 {"id":"hilal-ul-fayaz-x7g4","name":"Hilal ul Fayaz","g":"m","born":1987,"died":null,"deceased":false,"parents":["farooq-ah-itoo-8vtn","kulsuma-bano-1opr"],"spouses":[],"bio":"","photo":null},
 {"id":"fayaza-bano-g1vz","name":"Fayaza Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":[],"spouses":["farooq-ah-itoo-8vtn"],"bio":"","photo":null},
 {"id":"sayir-abdullah-itoo-ux51","name":"Sayir Abdullah Itoo","g":"m","born":1996,"died":null,"deceased":false,"parents":["farooq-ah-itoo-8vtn","fayaza-bano-g1vz"],"spouses":[],"bio":"","photo":null},
-{"id":"haseena-bano-6u2j","name":"Haseena Bano","g":"f","born":1957,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Married in Anantnag to Manzoor Ahmad Ganie","photo":null}
+{"id":"haseena-bano-6u2j","name":"Haseena Bano","g":"f","born":1957,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Married in Anantnag to Manzoor Ahmad Ganie","photo":null},
+{"id":"mansoora-bano-s8ew","name":"Mansoora Bano","g":"f","born":1963,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null}
 ]
 }

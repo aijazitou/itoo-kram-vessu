@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T10:13:34.016Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T10:14:43.119Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -474,6 +474,7 @@
 {"id":"name-not-known-enm7","name":"Name_Not_Known","g":"f","born":1968,"died":null,"deceased":false,"parents":["gh-mohd-bhat-zdb1","p205"],"spouses":[],"bio":"Married in Sholi.","photo":null},
 {"id":"ab-hameed-bhat-4p1j","name":"Ab Hameed Bhat","g":"m","born":1967,"died":null,"deceased":false,"parents":["gh-mohd-bhat-zdb1","p205"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-yousuf-g8za","name":"Mohd Yousuf","g":"m","born":1950,"died":null,"deceased":false,"parents":["gh-mohd-bhat-y1me","saba-eo83"],"spouses":[],"bio":"","photo":null},
-{"id":"zeba-begum-4n8c","name":"Zeba Begum","g":"f","born":1922,"died":null,"deceased":true,"parents":["p191"],"spouses":[],"bio":"Married in Bumthan","photo":null}
+{"id":"zeba-begum-4n8c","name":"Zeba Begum","g":"f","born":1922,"died":null,"deceased":true,"parents":["p191"],"spouses":[],"bio":"Married in Bumthan","photo":null},
+{"id":"gul-mohamamd-bhat-e78l","name":"Gul Mohamamd Bhat","g":"m","born":1955,"died":null,"deceased":false,"parents":["p157"],"spouses":[],"bio":"Fondly called Gulih Kak","photo":null}
 ]
 }

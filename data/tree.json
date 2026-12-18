@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T06:39:44.389Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T06:40:15.362Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -463,6 +463,7 @@
 {"id":"mohd-zuhaib-itoo-5fbz","name":"Mohd Zuhaib Itoo","g":"m","born":2024,"died":null,"deceased":false,"parents":["shabir-ahmad-itoo-wv6r","p69"],"spouses":[],"bio":"","photo":null},
 {"id":"nasreena-jan-rfoj","name":"Nasreena Jan","g":"f","born":1975,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":[],"bio":"","photo":null},
 {"id":"imtiyaz-ahmad-itoo-dqnu","name":"Imtiyaz Ahmad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":[],"bio":"","photo":null},
-{"id":"jahangir-ahmad-itoo-aeye","name":"Jahangir Ahmad Itoo","g":"m","born":1985,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":[],"bio":"","photo":null}
+{"id":"jahangir-ahmad-itoo-aeye","name":"Jahangir Ahmad Itoo","g":"m","born":1985,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":[],"bio":"","photo":null},
+{"id":"fancy-jan-litr","name":"Fancy Jan","g":"m","born":1990,"died":null,"deceased":false,"parents":["gh-hassan-itoo-of6w"],"spouses":[],"bio":"","photo":null}
 ]
 }

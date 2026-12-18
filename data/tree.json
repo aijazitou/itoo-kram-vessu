@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T10:15:07.910Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T10:15:43.536Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -146,7 +146,7 @@
 {"id":"p153","name":"Ab Rahim Bhat","g":"m","born":1915,"died":null,"deceased":true,"parents":["p190","p151"],"spouses":[],"bio":"","photo":null},
 {"id":"p154","name":"Gh. Mohd Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p152"],"spouses":[],"bio":"Known as Momi.","photo":null},
 {"id":"p155","name":"Khaliq Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p152"],"spouses":[],"bio":"","photo":null},
-{"id":"p156","name":"Ab Gani Bhat","g":"m","born":1936,"died":null,"deceased":true,"parents":["p153"],"spouses":[],"bio":"","photo":null},
+{"id":"p156","name":"Ab Gani Bhat","g":"m","born":1936,"died":null,"deceased":true,"parents":["p153"],"spouses":["p179"],"bio":"","photo":null},
 {"id":"p157","name":"Gh. Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":["p153"],"spouses":[],"bio":"Known as Momi Kak. He was borned as Gh Muhammad Khan in Vessu Khan family. Adopted by Rahim and raised as Gh Muhammad Bhat.","photo":null},
 {"id":"p158","name":"Khalil Itoo","g":"m","born":1860,"died":null,"deceased":true,"parents":["p106"],"spouses":[],"bio":"Known as Khalil-1.","photo":null},
 {"id":"p159","name":"Wali Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p158"],"spouses":[],"bio":"","photo":null},
@@ -169,7 +169,7 @@
 {"id":"p176","name":"Akbar Itoo","g":"m","born":1920,"died":null,"deceased":false,"parents":["p160"],"spouses":[],"bio":"Born as Akbar Bhat in Nowpora Kulgam. Adopted son of Gh. Rasool Itoo. Brother by adoption of Kud Itoo (birth name Kud Dar).","photo":null},
 {"id":"p177","name":"Kud Itoo","g":"m","born":1920,"died":null,"deceased":false,"parents":["p160"],"spouses":[],"bio":"Born as Qud Dar in Ashmuji. Adopted son of Gh. Rasool Itoo. Brother by adoption of Akbar Itoo (Birth name Akbar Bhat)","photo":null},
 {"id":"p178","name":"Gh. Qadir Itoo","g":"m","born":1946,"died":null,"deceased":false,"parents":["p176"],"spouses":["zaina-begum-9odk"],"bio":"Gh Qadir Itoo married into the Wombar clan through his marriage to daughter of Ab Ahad Itoo, thereby becoming affiliated with the Wombar lineage by matrimonial alliance.","photo":null},
-{"id":"p179","name":"Saja Begum Itoo","g":"f","born":1950,"died":null,"deceased":false,"parents":["p176"],"spouses":[],"bio":"","photo":null},
+{"id":"p179","name":"Saja Begum Itoo","g":"f","born":1950,"died":null,"deceased":false,"parents":["p176"],"spouses":["p156"],"bio":"","photo":null},
 {"id":"p180","name":"Khalil Itoo","g":"m","born":1950,"died":null,"deceased":true,"parents":["p176"],"spouses":[],"bio":"","photo":null},
 {"id":"p181","name":"Rusul Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p182","name":"Maqbool Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},

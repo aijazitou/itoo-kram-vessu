@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T16:06:58.118Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T16:54:54.444Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -374,7 +374,7 @@
 {"id":"amina-banu-6lc9","name":"Amina Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"Married into a distinct Khandy family in Gundijaffar","photo":null},
 {"id":"firdousa-banu-r2m1","name":"Firdousa Banu","g":"f","born":1964,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":["mohd-yoqub-goundu-rcc5"],"bio":"","photo":null},
 {"id":"riyaz-ahmad-khandy-apz5","name":"Riyaz Ahmad Khandy","g":"m","born":1968,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
-{"id":"shazada-akhter-3pcx","name":"Shazada Akhter","g":"f","born":1971,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":["bashir-ah-mattoo-78xn"],"bio":"Married into the Mattoo family in Vessu","photo":null},
+{"id":"shazada-akhter-3pcx","name":"Shazada Akhter","g":"f","born":1971,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":["bashir-ah-mattoo-78xn"],"bio":"Married into a Mattoo family in Vessu","photo":null},
 {"id":"tariq-ahmad-khandy-hhwe","name":"Tariq Ahmad Khandy","g":"m","born":1973,"died":null,"deceased":false,"parents":["gh-mohi-ud-din-khandey-ynga","saja-begum-4xjf"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-yoqub-goundu-rcc5","name":"Mohd Yoqub Goundu","g":"m","born":1964,"died":null,"deceased":false,"parents":[],"spouses":["firdousa-banu-r2m1"],"bio":"","photo":null},
 {"id":"mohd-aamir-goundu-6a3c","name":"Mohd Aamir Goundu","g":"m","born":1988,"died":null,"deceased":false,"parents":["mohd-yoqub-goundu-rcc5","firdousa-banu-r2m1"],"spouses":[],"bio":"","photo":null},

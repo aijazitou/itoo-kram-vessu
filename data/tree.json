@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T10:11:30.722Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T10:13:01.828Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -147,7 +147,7 @@
 {"id":"p154","name":"Gh. Mohd Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p152"],"spouses":[],"bio":"Known as Momi.","photo":null},
 {"id":"p155","name":"Khaliq Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p152"],"spouses":[],"bio":"","photo":null},
 {"id":"p156","name":"Gani Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p153"],"spouses":[],"bio":"","photo":null},
-{"id":"p157","name":"Gh. Mohd Bhat","g":"m","born":null,"died":null,"deceased":false,"parents":["p153"],"spouses":[],"bio":"Known as Momi. Adopted by Rahim.","photo":null},
+{"id":"p157","name":"Gh. Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":["p153"],"spouses":[],"bio":"Known as Momi Kak. He was borned as Gh Muhammad Khan in Vessu Khan family. Adopted by Rahim and raised as Gh Muhammad Bhat.","photo":null},
 {"id":"p158","name":"Khalil Itoo","g":"m","born":1860,"died":null,"deceased":true,"parents":["p106"],"spouses":[],"bio":"Known as Khalil-1.","photo":null},
 {"id":"p159","name":"Wali Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p158"],"spouses":[],"bio":"","photo":null},
 {"id":"p160","name":"Gh. Rasool Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p158"],"spouses":[],"bio":"Adopted two sons, Akbar Bhat and Kud Dar.","photo":null},

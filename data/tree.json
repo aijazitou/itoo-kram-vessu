@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:25:58.687Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:26:27.179Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -262,7 +262,7 @@
 {"id":"ariana-rasool-gyd5","name":"Ariana Rasool Yetoo","g":"f","born":2026,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null},
 {"id":"zaina-begum-mi0e","name":"Zaina Begum","g":"m","born":1948,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
 {"id":"sara-begum-is4g","name":"Sara Begum","g":"m","born":1950,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
-{"id":"farooq-ah-itoo-8vtn","name":"Farooq Ah Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
+{"id":"farooq-ah-itoo-8vtn","name":"Farooq Ah Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p132"],"spouses":["kulsuma-bano-1opr"],"bio":"","photo":null},
 {"id":"raja-begum-alvp","name":"Raja Begum","g":"m","born":1957,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
 {"id":"naseema-begum-s2r6","name":"Naseema Begum","g":"m","born":1958,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-ali-itoo-r440","name":"Mohd Ali Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p133"],"spouses":[],"bio":"","photo":null},
@@ -488,6 +488,7 @@
 {"id":"name-not-known-dk8c","name":"Name_Not_Known","g":"f","born":1970,"died":null,"deceased":false,"parents":["p154"],"spouses":[],"bio":"","photo":null},
 {"id":"fata-begum-3kuh","name":"Fata Begum","g":"f","born":1957,"died":null,"deceased":false,"parents":["p155"],"spouses":[],"bio":"","photo":null},
 {"id":"bashir-ah-mattoo-78xn","name":"Bashir Ah Mattoo","g":"m","born":1952,"died":null,"deceased":false,"parents":[],"spouses":["shazada-akhter-3pcx"],"bio":"","photo":null},
-{"id":"sami-jan-zypp","name":"Sami Jan","g":"m","born":1978,"died":null,"deceased":true,"parents":["farooq-ah-itoo-8vtn"],"spouses":[],"bio":"","photo":null}
+{"id":"sami-jan-zypp","name":"Sami Jan","g":"m","born":1978,"died":null,"deceased":true,"parents":["farooq-ah-itoo-8vtn"],"spouses":[],"bio":"","photo":null},
+{"id":"kulsuma-bano-1opr","name":"Kulsuma Bano","g":"f","born":1957,"died":null,"deceased":true,"parents":[],"spouses":["farooq-ah-itoo-8vtn"],"bio":"","photo":null}
 ]
 }

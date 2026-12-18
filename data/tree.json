@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:48:02.236Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-18T13:48:57.419Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -306,7 +306,7 @@
 {"id":"masood-ah-itoo-m334","name":"Masood Ah Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null},
 {"id":"sartaj-ah-itoo-1a5y","name":"Sartaj Ah Itoo","g":"m","born":1980,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":["sheema-bhat-0fr8"],"bio":"","photo":null},
 {"id":"sayar-ah-itoo-kd5m","name":"Sayar Ah Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null},
-{"id":"tariq-ah-itoo-walu","name":"Tariq Ah Itoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null},
+{"id":"tariq-ah-itoo-walu","name":"Tariq Ah Itoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":["meema-akhter-qm8o"],"bio":"","photo":null},
 {"id":"name-not-know-i8u1","name":"Fazih Dedh","g":"f","born":1905,"died":null,"deceased":true,"parents":["p100"],"spouses":["ab-gaffar-bhat-jajs"],"bio":"","photo":null},
 {"id":"ab-gaffar-bhat-jajs","name":"Ab Gaffar Bhat","g":"m","born":1900,"died":null,"deceased":true,"parents":[],"spouses":["name-not-know-i8u1"],"bio":"","photo":null},
 {"id":"ab-razzaq-bhat-ygyl","name":"Ab Razzaq Bhat","g":"m","born":1945,"died":null,"deceased":false,"parents":["p148","p147"],"spouses":["saja-3z1f"],"bio":"","photo":null},
@@ -500,7 +500,7 @@
 {"id":"muneera-bano-qfi1","name":"Muneera Bano","g":"f","born":1967,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Married in Qaimoh Wanpoh","photo":null},
 {"id":"name-not-known-5wxq","name":"Waheeda Bano","g":"f","born":1968,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Married to Mohd Yousuf in Tulinowpora Kulgam","photo":null},
 {"id":"shakeela-bano-r24k","name":"Shakeela Bano","g":"f","born":1970,"died":null,"deceased":false,"parents":["p90"],"spouses":[],"bio":"Married in Dialgam.","photo":null},
-{"id":"meema-akhter-qm8o","name":"Meema Akhter","g":"f","born":1974,"died":null,"deceased":false,"parents":["p90"],"spouses":[],"bio":"Married to Tariq Ahmad Itoo","photo":null},
+{"id":"meema-akhter-qm8o","name":"Meema Akhter","g":"f","born":1974,"died":null,"deceased":false,"parents":["p90"],"spouses":["tariq-ah-itoo-walu"],"bio":"Married to Tariq Ahmad Itoo","photo":null},
 {"id":"name-not-known-ol5t","name":"Name_Not_Known","g":"f","born":1975,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
 {"id":"aashiq-ah-ganie-w1ei","name":"Aashiq Ah Ganie","g":"m","born":1976,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Settled in Anantnag","photo":null}
 ]

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:32:05.147Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:33:14.837Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -528,6 +528,6 @@
 {"id":"javaid-ahmad-khandey-xlci","name":"Javaid Ahmad Khandey","g":"m","born":1976,"died":null,"deceased":false,"parents":["gh-nabi-khandey-jvu4","taja-begum-ynkq"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"tasleema-jan-w2wl","name":"Tasleema Jan","g":"f","born":1970,"died":null,"deceased":false,"parents":["gh-nabi-khandey-jvu4","taja-begum-ynkq"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"shabroza-jan-iq61","name":"Shabroza Jan","g":"f","born":1978,"died":null,"deceased":false,"parents":["gh-nabi-khandey-jvu4","taja-begum-ynkq"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
-{"id":"haleema-bano-y4l7","name":"Haleema Bano","g":"m","born":1969,"died":null,"deceased":false,"parents":["p188","aziza-begum-bgcd"],"spouses":[],"bio":"Married in Kulgam","photo":null,"added":"2026-12-19"}
+{"id":"haleema-bano-y4l7","name":"Haleema Bano","g":"m","born":1958,"died":null,"deceased":false,"parents":["p188","aziza-begum-bgcd"],"spouses":[],"bio":"Married in Kulgam","photo":null,"added":"2026-12-19"}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T16:02:45.691Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T16:03:50.184Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -550,6 +550,7 @@
 {"id":"sitara-bano-ampk","name":"Sitara Bano","g":"f","born":1954,"died":null,"deceased":false,"parents":["p124","p122"],"spouses":[],"bio":"Married in Fatehpora","photo":null,"added":"2026-12-19"},
 {"id":"haseena-bano-yrh3","name":"Haseena Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":["p124","p122"],"spouses":[],"bio":"Married in Hablishi.","photo":null,"added":"2026-12-19"},
 {"id":"name-not-known-1-8sxv","name":"name_not_known-1","g":"f","born":1890,"died":null,"deceased":true,"parents":[],"spouses":["p189"],"bio":"","photo":null,"added":"2026-12-19"},
-{"id":"rehmat-name-to-be-confirmed-5vcv","name":"Rehmat (Name to be confirmed)","g":"f","born":1895,"died":null,"deceased":true,"parents":[],"spouses":["p189"],"bio":"","photo":null,"added":"2026-12-19"}
+{"id":"rehmat-name-to-be-confirmed-5vcv","name":"Rehmat (Name to be confirmed)","g":"f","born":1895,"died":null,"deceased":true,"parents":[],"spouses":["p189"],"bio":"","photo":null,"added":"2026-12-19"},
+{"id":"sakeena-akhter-jg7h","name":"Sakeena Akhter","g":"f","born":1967,"died":null,"deceased":false,"parents":["p124","p122"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"}
 ]
 }

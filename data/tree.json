@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:59:10.260Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:59:21.260Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -547,7 +547,7 @@
 {"id":"sumaya-akhter-ta35","name":"Sumaya Akhter","g":"f","born":1990,"died":null,"deceased":false,"parents":["p131"],"spouses":["sayir-abdullah-itoo-ux51"],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"name-not-known-ccwv","name":"Name_Not_Known","g":"f","born":1992,"died":null,"deceased":false,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"sara-begum-5f83","name":"Sara Begum","g":"f","born":1944,"died":2020,"deceased":true,"parents":["p124"],"spouses":[],"bio":"Married in Tonjili. Her brother Ab Ahad Itoo adoped her son Manzoor Ah Itoo","photo":null,"added":"2026-12-19"},
-{"id":"sitara-bano-ampk","name":"Sitara Bano","g":"f","born":1954,"died":null,"deceased":true,"parents":["p124","p122"],"spouses":[],"bio":"Married in Fatehpora","photo":null,"added":"2026-12-19"},
+{"id":"sitara-bano-ampk","name":"Sitara Bano","g":"f","born":1954,"died":null,"deceased":false,"parents":["p124","p122"],"spouses":[],"bio":"Married in Fatehpora","photo":null,"added":"2026-12-19"},
 {"id":"haseena-bano-yrh3","name":"Haseena Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":["p124","p122"],"spouses":[],"bio":"Married in Hablishi.","photo":null,"added":"2026-12-19"}
 ]
 }

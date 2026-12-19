@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:45:53.226Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:46:53.601Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -544,7 +544,6 @@
 {"id":"mubashir-ah-itoo-kvy0","name":"Mubashir Ah Itoo","g":"m","born":1981,"died":null,"deceased":false,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"mudasir-ah-itoo-fl85","name":"Mudasir Ah Itoo","g":"m","born":1985,"died":null,"deceased":true,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"muzamil-ah-itoo-kd35","name":"Muzamil Ah Itoo","g":"m","born":1987,"died":null,"deceased":false,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
-{"id":"sumaya-akhter-ta35","name":"Sumaya Akhter","g":"f","born":1990,"died":null,"deceased":false,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
-{"id":"name-not-known-0vgp","name":"Name_Not_Known","g":"f","born":1992,"died":null,"deceased":false,"parents":["sumaya-akhter-ta35"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"}
+{"id":"sumaya-akhter-ta35","name":"Sumaya Akhter","g":"f","born":1990,"died":null,"deceased":false,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"}
 ]
 }

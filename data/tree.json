@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T10:12:03.384Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T10:12:32.817Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -470,7 +470,7 @@
 {"id":"gh-mohd-bhat-zdb1","name":"Gh Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["p205"],"bio":"Fondly known as Momi Kak, he originally hailed from Nipora and settled in his in-laws’ home as a ghar damaad and resided with his wife’s family.","photo":null},
 {"id":"ab-majeed-bhat-dlwi","name":"Ab Majeed Bhat","g":"m","born":1963,"died":null,"deceased":false,"parents":["gh-mohd-bhat-zdb1","p205"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-39oz","name":"Gulshana Bano","g":"f","born":1965,"died":null,"deceased":false,"parents":["gh-mohd-bhat-zdb1","p205"],"spouses":[],"bio":"Married in Fatehpora.","photo":null},
-{"id":"name-not-known-enm7","name":"Name_Not_Known","g":"f","born":1968,"died":null,"deceased":false,"parents":["gh-mohd-bhat-zdb1","p205"],"spouses":[],"bio":"Married in Sholi.","photo":null},
+{"id":"name-not-known-enm7","name":"Ateeqa Bano","g":"f","born":1968,"died":null,"deceased":false,"parents":["gh-mohd-bhat-zdb1","p205"],"spouses":[],"bio":"Married in Sholi.","photo":null},
 {"id":"ab-hameed-bhat-4p1j","name":"Ab Hameed Bhat","g":"m","born":1967,"died":null,"deceased":false,"parents":["gh-mohd-bhat-zdb1","p205"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-yousuf-g8za","name":"Mohd Yousuf","g":"m","born":1950,"died":null,"deceased":false,"parents":["saba-eo83"],"spouses":[],"bio":"","photo":null},
 {"id":"zeba-begum-4n8c","name":"Zeba Begum","g":"f","born":1922,"died":null,"deceased":true,"parents":["p191"],"spouses":[],"bio":"Married in Bumthan","photo":null},

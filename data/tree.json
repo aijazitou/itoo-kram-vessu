@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T16:01:46.343Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T16:02:37.062Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -179,7 +179,7 @@
 {"id":"p186","name":"Gani Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p187","name":"Khala Itoo","g":"m","born":1956,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"Ghar damaad: married into a family in Bumthan and lives with his in-laws.","photo":null},
 {"id":"p188","name":"Ab Aziz Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":["aziza-begum-bgcd"],"bio":"","photo":null},
-{"id":"p189","name":"Mohd Sanaulla Itoo","g":"m","born":1885,"died":null,"deceased":true,"parents":["p113","zeenat-dedh-51lr"],"spouses":["name-not-known-1-8sxv"],"bio":"Known as Sonih Kak.","photo":null},
+{"id":"p189","name":"Mohd Sanaulla Itoo","g":"m","born":1885,"died":null,"deceased":true,"parents":["p113","zeenat-dedh-51lr"],"spouses":["name-not-known-1-8sxv","rehmat-name-to-be-confirmed-5vcv"],"bio":"Known as Sonih Kak.","photo":null},
 {"id":"p190","name":"Mohd Shaban Bhat","g":"m","born":1820,"died":null,"deceased":true,"parents":[],"spouses":["p151"],"bio":"Mohd Shaban Bhat was from Sesman Qazigund. \n\nHe was a ghar damaad in the home of Mohd Ali Itoo.","photo":null},
 {"id":"p191","name":"Mohd Sultan Bhat","g":"m","born":1915,"died":null,"deceased":true,"parents":["p190","p151"],"spouses":[],"bio":"","photo":null},
 {"id":"p192","name":"Gh. Mohd Bhat","g":"m","born":1935,"died":null,"deceased":true,"parents":["p191"],"spouses":[],"bio":"","photo":null},
@@ -549,6 +549,7 @@
 {"id":"sara-begum-5f83","name":"Sara Begum","g":"f","born":1944,"died":2020,"deceased":true,"parents":["p124"],"spouses":[],"bio":"Married in Tonjili. Her brother Ab Ahad Itoo adoped her son Manzoor Ah Itoo","photo":null,"added":"2026-12-19"},
 {"id":"sitara-bano-ampk","name":"Sitara Bano","g":"f","born":1954,"died":null,"deceased":false,"parents":["p124","p122"],"spouses":[],"bio":"Married in Fatehpora","photo":null,"added":"2026-12-19"},
 {"id":"haseena-bano-yrh3","name":"Haseena Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":["p124","p122"],"spouses":[],"bio":"Married in Hablishi.","photo":null,"added":"2026-12-19"},
-{"id":"name-not-known-1-8sxv","name":"name_not_known-1","g":"f","born":1890,"died":null,"deceased":true,"parents":[],"spouses":["p189"],"bio":"","photo":null,"added":"2026-12-19"}
+{"id":"name-not-known-1-8sxv","name":"name_not_known-1","g":"f","born":1890,"died":null,"deceased":true,"parents":[],"spouses":["p189"],"bio":"","photo":null,"added":"2026-12-19"},
+{"id":"rehmat-name-to-be-confirmed-5vcv","name":"Rehmat (Name to be confirmed)","g":"f","born":1895,"died":null,"deceased":true,"parents":[],"spouses":["p189"],"bio":"","photo":null,"added":"2026-12-19"}
 ]
 }

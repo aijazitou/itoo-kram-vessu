@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T16:23:06.319Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T16:26:30.063Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -267,7 +267,7 @@
 {"id":"naseema-begum-s2r6","name":"Naseema Begum","g":"m","born":1958,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-ali-itoo-r440","name":"Mohd Ali Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p133"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-rafeeq-itoo-h8e6","name":"Mohd Rafeeq Itoo","g":"m","born":1960,"died":null,"deceased":false,"parents":["p133"],"spouses":[],"bio":"","photo":null},
-{"id":"mateena-bano-mf2w","name":"Mateena Bano","g":"m","born":1968,"died":null,"deceased":false,"parents":["p133"],"spouses":[],"bio":"Mateena Bano died young, a few months before her mariage.","photo":null},
+{"id":"mateena-bano-mf2w","name":"Mateena Bano","g":"m","born":1968,"died":null,"deceased":true,"parents":["p133"],"spouses":[],"bio":"Mateena Bano died young, a few months before her mariage.","photo":null},
 {"id":"daughter-uiny","name":"Daughter","g":"m","born":1970,"died":null,"deceased":false,"parents":["p133"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-tanveer-itoo-dfqk","name":"Mohd Tanveer Itoo","g":"m","born":1974,"died":null,"deceased":false,"parents":["p133"],"spouses":[],"bio":"","photo":null},
 {"id":"rozi-jan-o8jr","name":"Rozi Jan","g":"m","born":1975,"died":null,"deceased":false,"parents":["gh-mohd-itoo-6sp5"],"spouses":[],"bio":"","photo":null},

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:38:43.638Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:39:14.783Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -536,6 +536,7 @@
 {"id":"manzoor-ahmad-itoo-2ujt","name":"Manzoor Ahmad Itoo","g":"m","born":1967,"died":2015,"deceased":true,"parents":["p188","aziza-begum-bgcd"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"shareefa-bano-ciwp","name":"Shareefa Bano","g":"f","born":1961,"died":2010,"deceased":true,"parents":["p129","p139"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"mubarak-ah-itoo-dwnq","name":"Mubarak Ah Itoo","g":"m","born":1967,"died":null,"deceased":false,"parents":["p129","p139"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
-{"id":"masooda-bano-gh8i","name":"Masooda Bano","g":"f","born":1970,"died":null,"deceased":false,"parents":["p129","p139"],"spouses":[],"bio":"Married in Tonjili Dooru.","photo":null,"added":"2026-12-19"}
+{"id":"masooda-bano-gh8i","name":"Masooda Bano","g":"f","born":1970,"died":null,"deceased":false,"parents":["p129","p139"],"spouses":[],"bio":"Married in Tonjili Dooru.","photo":null,"added":"2026-12-19"},
+{"id":"nasreena-bano-sgj1","name":"Nasreena Bano","g":"f","born":1975,"died":null,"deceased":false,"parents":["p129","p139"],"spouses":[],"bio":"Married in Dialgam.","photo":null,"added":"2026-12-19"}
 ]
 }

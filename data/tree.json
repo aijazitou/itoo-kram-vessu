@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:39:35.356Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:39:49.519Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -119,7 +119,7 @@
 {"id":"p122","name":"Saja Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":["p124"],"bio":"","photo":null},
 {"id":"p123","name":"Sara Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":["p128"],"bio":"","photo":null},
 {"id":"p124","name":"Gh Ahmad Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p189"],"spouses":["p122"],"bio":"Known as Ami Kak.\nAmi Kak married is his cousin Saja Begum D/O Gh Nabi Itoo, S/O of Anwar Itoo.","photo":null},
-{"id":"p125","name":"Mohd Yaqoob Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
+{"id":"p125","name":"Mohd Yaqoob Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":["shareefa-bano-ciwp"],"bio":"","photo":null},
 {"id":"p126","name":"Mohd Amin Itoo","g":"m","born":1959,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p127","name":"Gul Mohd Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p128","name":"Gh. Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":["p123","mala-begum-noe5"],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
@@ -534,7 +534,7 @@
 {"id":"khurshid-ahmad-itoo-1189","name":"Khurshid Ahmad Itoo","g":"m","born":1964,"died":null,"deceased":false,"parents":["p188","aziza-begum-bgcd"],"spouses":[],"bio":"Vessu","photo":null,"added":"2026-12-19"},
 {"id":"mehmooda-bano-gyde","name":"Mehmooda Bano","g":"f","born":1966,"died":null,"deceased":false,"parents":["p188","aziza-begum-bgcd"],"spouses":[],"bio":"Lives in Srinagar","photo":null,"added":"2026-12-19"},
 {"id":"manzoor-ahmad-itoo-2ujt","name":"Manzoor Ahmad Itoo","g":"m","born":1967,"died":2015,"deceased":true,"parents":["p188","aziza-begum-bgcd"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
-{"id":"shareefa-bano-ciwp","name":"Shareefa Bano","g":"f","born":1961,"died":2010,"deceased":true,"parents":["p129","p139"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
+{"id":"shareefa-bano-ciwp","name":"Shareefa Bano","g":"f","born":1961,"died":2010,"deceased":true,"parents":["p129","p139"],"spouses":["p125"],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"mubarak-ah-itoo-dwnq","name":"Mubarak Ah Itoo","g":"m","born":1967,"died":null,"deceased":false,"parents":["p129","p139"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"masooda-bano-gh8i","name":"Masooda Bano","g":"f","born":1970,"died":null,"deceased":false,"parents":["p129","p139"],"spouses":[],"bio":"Married in Tonjili Dooru.","photo":null,"added":"2026-12-19"},
 {"id":"nasreena-bano-sgj1","name":"Nasreena Bano","g":"f","born":1975,"died":null,"deceased":false,"parents":["p129","p139"],"spouses":[],"bio":"Married in Dialgam.","photo":null,"added":"2026-12-19"},

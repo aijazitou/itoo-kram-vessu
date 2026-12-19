@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T09:36:11.597Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T09:37:53.187Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -523,6 +523,7 @@
 {"id":"iffam-majeed-itoo-qp6s","name":"Iffam Majeed Itoo","g":"m","born":2014,"died":null,"deceased":false,"parents":["p29","sumaya-jan-l9kw"],"spouses":[],"bio":"","photo":null},
 {"id":"mahnoor-l1oz","name":"Mahnoor","g":"f","born":2017,"died":null,"deceased":false,"parents":["p29","sumaya-jan-l9kw"],"spouses":[],"bio":"","photo":null},
 {"id":"iffat-jan-q4b7","name":"Iffat Jan","g":"f","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["p38"],"bio":"","photo":null,"added":"2026-12-18"},
-{"id":"gulzar-ahmad-khandey-xuu4","name":"Gulzar Ahmad Khandey","g":"m","born":1958,"died":null,"deceased":false,"parents":["gh-nabi-khandey-jvu4","taja-begum-ynkq"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"}
+{"id":"gulzar-ahmad-khandey-xuu4","name":"Gulzar Ahmad Khandey","g":"m","born":1958,"died":null,"deceased":false,"parents":["gh-nabi-khandey-jvu4","taja-begum-ynkq"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
+{"id":"zakir-ahmad-khandey-5quo","name":"Zakir Ahmad Khandey","g":"m","born":1964,"died":null,"deceased":false,"parents":["gh-nabi-khandey-jvu4","taja-begum-ynkq"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"}
 ]
 }

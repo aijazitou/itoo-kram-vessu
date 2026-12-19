@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:47:33.767Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:49:15.340Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -493,7 +493,7 @@
 {"id":"rumi-jan-l3ye","name":"Rumi Jan","g":"m","born":1984,"died":null,"deceased":false,"parents":["farooq-ah-itoo-8vtn","kulsuma-bano-1opr"],"spouses":[],"bio":"","photo":null},
 {"id":"hilal-ul-fayaz-x7g4","name":"Hilal ul Fayaz","g":"m","born":1987,"died":null,"deceased":false,"parents":["farooq-ah-itoo-8vtn","kulsuma-bano-1opr"],"spouses":[],"bio":"","photo":null},
 {"id":"fayaza-bano-g1vz","name":"Fayaza Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":[],"spouses":["farooq-ah-itoo-8vtn"],"bio":"","photo":null},
-{"id":"sayir-abdullah-itoo-ux51","name":"Sayir Abdullah Itoo","g":"m","born":1996,"died":null,"deceased":false,"parents":["farooq-ah-itoo-8vtn","fayaza-bano-g1vz"],"spouses":[],"bio":"","photo":null},
+{"id":"sayir-abdullah-itoo-ux51","name":"Sayir Abdullah Itoo","g":"m","born":1996,"died":null,"deceased":false,"parents":["farooq-ah-itoo-8vtn","fayaza-bano-g1vz"],"spouses":["sumaya-akhter-ta35"],"bio":"","photo":null},
 {"id":"haseena-bano-6u2j","name":"Haseena Bano","g":"f","born":1957,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"Married in Anantnag to Manzoor Ahmad Ganie","photo":null},
 {"id":"mansoora-bano-s8ew","name":"Mansoora Bano","g":"f","born":1963,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
 {"id":"nisar-ah-ganie-fz2o","name":"Nisar Ah Ganie","g":"m","born":1965,"died":null,"deceased":false,"parents":["ab-kabir-ganie-ouxb","p90"],"spouses":[],"bio":"","photo":null},
@@ -544,7 +544,7 @@
 {"id":"mubashir-ah-itoo-kvy0","name":"Mubashir Ah Itoo","g":"m","born":1981,"died":null,"deceased":false,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"mudasir-ah-itoo-fl85","name":"Mudasir Ah Itoo","g":"m","born":1985,"died":null,"deceased":true,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"muzamil-ah-itoo-kd35","name":"Muzamil Ah Itoo","g":"m","born":1987,"died":null,"deceased":false,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
-{"id":"sumaya-akhter-ta35","name":"Sumaya Akhter","g":"f","born":1990,"died":null,"deceased":false,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
+{"id":"sumaya-akhter-ta35","name":"Sumaya Akhter","g":"f","born":1990,"died":null,"deceased":false,"parents":["p131"],"spouses":["sayir-abdullah-itoo-ux51"],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"name-not-known-ccwv","name":"Name_Not_Known","g":"f","born":1992,"died":null,"deceased":false,"parents":["p131"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"}
 ]
 }

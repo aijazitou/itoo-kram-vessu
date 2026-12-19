@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:37:36.397Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-19T15:38:00.647Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -534,6 +534,7 @@
 {"id":"khurshid-ahmad-itoo-1189","name":"Khurshid Ahmad Itoo","g":"m","born":1964,"died":null,"deceased":false,"parents":["p188","aziza-begum-bgcd"],"spouses":[],"bio":"Vessu","photo":null,"added":"2026-12-19"},
 {"id":"mehmooda-bano-gyde","name":"Mehmooda Bano","g":"f","born":1966,"died":null,"deceased":false,"parents":["p188","aziza-begum-bgcd"],"spouses":[],"bio":"Lives in Srinagar","photo":null,"added":"2026-12-19"},
 {"id":"manzoor-ahmad-itoo-2ujt","name":"Manzoor Ahmad Itoo","g":"m","born":1967,"died":2015,"deceased":true,"parents":["p188","aziza-begum-bgcd"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
-{"id":"shareefa-bano-ciwp","name":"Shareefa Bano","g":"f","born":1961,"died":2010,"deceased":true,"parents":["p129","p139"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"}
+{"id":"shareefa-bano-ciwp","name":"Shareefa Bano","g":"f","born":1961,"died":2010,"deceased":true,"parents":["p129","p139"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
+{"id":"mubarak-ah-itoo-dwnq","name":"Mubarak Ah Itoo","g":"m","born":1967,"died":null,"deceased":false,"parents":["p129","p139"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"}
 ]
 }

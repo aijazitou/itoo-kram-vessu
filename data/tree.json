@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:20:07.481Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:20:21.569Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -571,6 +571,6 @@
 {"id":"afroza-bano-2pms","name":"Afroza Bano","g":"m","born":1971,"died":null,"deceased":false,"parents":["p137"],"spouses":[],"bio":"Married in Dialgam","photo":null,"added":"2026-12-20"},
 {"id":"princy-jan-t3yu","name":"Princy Jan","g":"f","born":1980,"died":null,"deceased":false,"parents":["abdul-majeed-itoo-txuv"],"spouses":[],"bio":"Married in Bijbehara","photo":null,"added":"2026-12-20"},
 {"id":"amir-ahmad-itoo-cea6","name":"Amir Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["abdul-majeed-itoo-txuv"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
-{"id":"umar-ahmad-itoo-zulfi-ro30","name":"Umar Ahmad Itoo (Zulfi)","g":"m","born":1986,"died":null,"deceased":false,"parents":["abdul-majeed-itoo-txuv"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"}
+{"id":"umar-ahmad-itoo-zulfi-ro30","name":"Umar Ahmad Itoo (Zulfi)","g":"m","born":1985,"died":null,"deceased":false,"parents":["abdul-majeed-itoo-txuv"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"}
 ]
 }

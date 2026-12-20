@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:25:58.057Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-20T20:18:51.682Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -335,9 +335,9 @@
 {"id":"shokey-jan-4txr","name":"Shokey Jan","g":"f","born":1987,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
 {"id":"aasif-mohideen-rather-yigt","name":"Aasif Mohideen Rather","g":"m","born":1989,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":["ishrat-yaqoob-f63j"],"bio":"Asif Mohiuddin Rather studied Horticulture and pursued his Doctorate in the field from SKUAST-Kashmir before joining the Department of Horticulture as a Horticulture Development Officer.","photo":null},
 {"id":"rumaisa-jan-0g6m","name":"Rumaisa Jan","g":"f","born":1992,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
-{"id":"kaiser-ah-itoo-okza","name":"Kaiser Ah Itoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p125"],"spouses":[],"bio":"","photo":null},
-{"id":"ruqayia-jan-ykie","name":"Ruqayia Jan","g":"f","born":1987,"died":null,"deceased":false,"parents":["p125"],"spouses":[],"bio":"","photo":null},
-{"id":"ishrat-yaqoob-f63j","name":"Ishrat Yaqoob","g":"f","born":1990,"died":null,"deceased":false,"parents":["p125"],"spouses":["aasif-mohideen-rather-yigt"],"bio":"","photo":null},
+{"id":"kaiser-ah-itoo-okza","name":"Kaiser Ah Itoo","g":"m","born":1984,"died":null,"deceased":false,"parents":["p125","shareefa-bano-ciwp"],"spouses":[],"bio":"","photo":null},
+{"id":"ruqayia-jan-ykie","name":"Ruqayia Jan","g":"f","born":1987,"died":null,"deceased":false,"parents":["p125","shareefa-bano-ciwp"],"spouses":[],"bio":"","photo":null},
+{"id":"ishrat-yaqoob-f63j","name":"Ishrat Yaqoob","g":"f","born":1990,"died":null,"deceased":false,"parents":["p125","shareefa-bano-ciwp"],"spouses":["aasif-mohideen-rather-yigt"],"bio":"","photo":null},
 {"id":"ambir-itoo-n47x","name":"Ambir Itoo","g":"m","born":1850,"died":null,"deceased":true,"parents":["p107"],"spouses":[],"bio":"Founder of Wombar Khandan.","photo":null},
 {"id":"gh-qadir-khandey-az0n","name":"Gh Qadir Khandey","g":"m","born":1880,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},
 {"id":"gh-khezir-khandey-9d8h","name":"Gh Khezir Khandey","g":"m","born":1882,"died":null,"deceased":true,"parents":["razzaq-khanday-a2di","p102"],"spouses":[],"bio":"","photo":null},

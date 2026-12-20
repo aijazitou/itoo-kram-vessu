@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:14:37.593Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:15:15.087Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -177,7 +177,7 @@
 {"id":"p184","name":"Taja Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p185","name":"Gh. Mohd Itoo","g":"m","born":1949,"died":2020,"deceased":true,"parents":["p177"],"spouses":[],"bio":"Ghar damaad: married into a family in Badragund and lives with his in-laws.","photo":null},
 {"id":"p186","name":"Gani Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
-{"id":"p187","name":"Abdul Khaliq Itoo","g":"m","born":1956,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"Ghar damaad: married into a family in Bumthan and lives with his in-laws.","photo":null},
+{"id":"p187","name":"Abdul Khaliq Itoo","g":"m","born":1956,"died":2016,"deceased":true,"parents":["p177"],"spouses":[],"bio":"Ghar damaad: married into a family in Bumthan and lives with his in-laws.","photo":null},
 {"id":"p188","name":"Ab Aziz Itoo","g":"m","born":1940,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":["aziza-begum-bgcd"],"bio":"","photo":null},
 {"id":"p189","name":"Mohd Sanaulla Itoo","g":"m","born":1885,"died":null,"deceased":true,"parents":["p113","zeenat-dedh-51lr"],"spouses":["name-not-known-1-8sxv","rehmat-name-to-be-confirmed-5vcv"],"bio":"Known as Sonih Kak.","photo":null},
 {"id":"p190","name":"Mohd Shaban Bhat","g":"m","born":1820,"died":null,"deceased":true,"parents":[],"spouses":["p151"],"bio":"Mohd Shaban Bhat was from Sesman Qazigund. \n\nHe was a ghar damaad in the home of Mohd Ali Itoo.","photo":null},

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-20T20:21:52.499Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-20T20:22:27.773Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -578,6 +578,7 @@
 {"id":"hafeeza-bano-91pw","name":"Hafeeza Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":["hameedullah-tantrey-g7s6","p140"],"spouses":["abdul-majeed-itoo-txuv"],"bio":"","photo":null,"added":"2026-12-20"},
 {"id":"ghulam-mohi-ud-din-tantrey-llm3","name":"Ghulam Mohi-ud-din Tantrey","g":"m","born":1963,"died":null,"deceased":false,"parents":["hameedullah-tantrey-g7s6","p140"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
 {"id":"haseena-bano-7cin","name":"Haseena Bano","g":"f","born":1967,"died":null,"deceased":false,"parents":["hameedullah-tantrey-g7s6","p140"],"spouses":["mubarak-ah-itoo-dwnq"],"bio":"","photo":null,"added":"2026-12-20"},
-{"id":"mohd-yousuf-shah-21hq","name":"Mohd Yousuf Shah","g":"m","born":1957,"died":null,"deceased":false,"parents":[],"spouses":["shareefa-bano-0x67"],"bio":"","photo":null,"added":"2026-12-21"}
+{"id":"mohd-yousuf-shah-21hq","name":"Mohd Yousuf Shah","g":"m","born":1957,"died":null,"deceased":false,"parents":[],"spouses":["shareefa-bano-0x67"],"bio":"","photo":null,"added":"2026-12-21"},
+{"id":"aasiya-jan-w65n","name":"Aasiya Jan","g":"f","born":1987,"died":null,"deceased":false,"parents":["mohd-yousuf-shah-21hq","shareefa-bano-0x67"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:08:21.870Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:08:52.508Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -562,6 +562,7 @@
 {"id":"showkat-ahmad-itoo-nqy6","name":"Showkat Ahmad Itoo","g":"m","born":1978,"died":null,"deceased":false,"parents":["p119","hajra-begum-rhp5"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
 {"id":"nayeem-ahmad-itoo-vc9t","name":"Nayeem Ahmad Itoo","g":"m","born":1979,"died":null,"deceased":false,"parents":["p119","hajra-begum-rhp5"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
 {"id":"saima-akhter-ezqd","name":"Saima Akhter","g":"f","born":1983,"died":null,"deceased":false,"parents":["p119","hajra-begum-rhp5"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
-{"id":"nisar-ahmad-shah-wyaa","name":"Nisar Ahmad Shah","g":"m","born":1974,"died":null,"deceased":false,"parents":["saida-bano-omzt"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"}
+{"id":"nisar-ahmad-shah-wyaa","name":"Nisar Ahmad Shah","g":"m","born":1974,"died":null,"deceased":false,"parents":["saida-bano-omzt"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
+{"id":"bilal-ahmad-shah-p2dv","name":"Bilal Ahmad Shah","g":"m","born":1982,"died":null,"deceased":false,"parents":["saida-bano-omzt"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"}
 ]
 }

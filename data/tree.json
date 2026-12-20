@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:03:06.561Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:03:30.103Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -556,6 +556,7 @@
 {"id":"hajra-begum-rhp5","name":"Hajra Begum","g":"f","born":1943,"died":null,"deceased":false,"parents":[],"spouses":["p119"],"bio":"From Nowpora.","photo":null,"added":"2026-12-19"},
 {"id":"arshid-ah-85oo","name":"Arshid Ah","g":"m","born":1980,"died":null,"deceased":false,"parents":["haleema-bano-y4l7"],"spouses":[],"bio":"","photo":null,"added":"2026-12-19"},
 {"id":"roshni-bano-83sm","name":"Roshni Bano","g":"f","born":1970,"died":null,"deceased":false,"parents":["p119","hajra-begum-rhp5"],"spouses":[],"bio":"Married in Brakpora","photo":null,"added":"2026-12-20"},
-{"id":"mushtaq-ahmad-itoo-knsm","name":"Mushtaq Ahmad Itoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p119","hajra-begum-rhp5"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"}
+{"id":"mushtaq-ahmad-itoo-knsm","name":"Mushtaq Ahmad Itoo","g":"m","born":1972,"died":null,"deceased":false,"parents":["p119","hajra-begum-rhp5"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
+{"id":"altaf-ahmad-itoo-6amc","name":"Altaf Ahmad Itoo","g":"m","born":1975,"died":null,"deceased":false,"parents":["p119","hajra-begum-rhp5"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"}
 ]
 }

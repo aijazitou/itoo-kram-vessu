@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:12:06.702Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-20T15:12:21.905Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -168,7 +168,7 @@
 {"id":"p175","name":"Shakeel Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"","photo":null},
 {"id":"p176","name":"Akbar Itoo","g":"m","born":1920,"died":null,"deceased":false,"parents":["p160"],"spouses":[],"bio":"Born as Akbar Bhat in Nowpora Kulgam. Adopted son of Gh. Rasool Itoo. Brother by adoption of Kud Itoo (birth name Kud Dar).","photo":null},
 {"id":"p177","name":"Kud Itoo","g":"m","born":1920,"died":null,"deceased":false,"parents":["p160"],"spouses":[],"bio":"Born as Qud Dar in Ashmuji. Adopted son of Gh. Rasool Itoo. Brother by adoption of Akbar Itoo (Birth name Akbar Bhat)","photo":null},
-{"id":"p178","name":"Gh. Qadir Itoo","g":"m","born":1946,"died":null,"deceased":false,"parents":["p176"],"spouses":["zaina-begum-9odk"],"bio":"Gh Qadir Itoo married into the Wombar clan through his marriage to daughter of Ab Ahad Itoo, thereby becoming affiliated with the Wombar lineage by matrimonial alliance.","photo":null},
+{"id":"p178","name":"Gh. Qadir Itoo","g":"m","born":1944,"died":null,"deceased":false,"parents":["p176"],"spouses":["zaina-begum-9odk"],"bio":"Gh Qadir Itoo married into the Wombar clan through his marriage to daughter of Ab Ahad Itoo, thereby becoming affiliated with the Wombar lineage by matrimonial alliance.","photo":null},
 {"id":"p179","name":"Saja Begum Itoo","g":"f","born":1940,"died":null,"deceased":true,"parents":["p176"],"spouses":["p156"],"bio":"","photo":null},
 {"id":"p180","name":"Khalil Itoo","g":"m","born":1950,"died":null,"deceased":true,"parents":["p176"],"spouses":[],"bio":"","photo":null},
 {"id":"p181","name":"Rusul Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},

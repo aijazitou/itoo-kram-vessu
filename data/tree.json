@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-20T20:18:51.682Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-20T20:21:52.499Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -451,7 +451,7 @@
 {"id":"taja-begum-su3p","name":"Taja Begum","g":"m","born":1958,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-zzwa","name":"Name-Not-Known","g":"f","born":1940,"died":null,"deceased":true,"parents":[],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
 {"id":"mukhti-begum-khandey-tkgn","name":"Mukhti Begum Khandey","g":"f","born":1950,"died":null,"deceased":true,"parents":[],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
-{"id":"shareefa-bano-0x67","name":"Shareefa Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null},
+{"id":"shareefa-bano-0x67","name":"Shareefa Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":["mohd-yousuf-shah-21hq"],"bio":"","photo":null},
 {"id":"haleema-bano-r6ro","name":"Haleema Bano","g":"f","born":1960,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"Nowpora Kulgam","photo":null},
 {"id":"qadseema-bano-5yfv","name":"Qadseema Bano","g":"f","born":1965,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"Sadura","photo":null},
 {"id":"fayaz-ahmad-itoo-2tj7","name":"Fayaz Ahmad Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null},
@@ -577,6 +577,7 @@
 {"id":"mansoor-ahmad-tanrey-ywug","name":"Mansoor Ahmad Tanrey","g":"m","born":1957,"died":null,"deceased":false,"parents":["hameedullah-tantrey-g7s6","p140"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
 {"id":"hafeeza-bano-91pw","name":"Hafeeza Bano","g":"f","born":1959,"died":null,"deceased":false,"parents":["hameedullah-tantrey-g7s6","p140"],"spouses":["abdul-majeed-itoo-txuv"],"bio":"","photo":null,"added":"2026-12-20"},
 {"id":"ghulam-mohi-ud-din-tantrey-llm3","name":"Ghulam Mohi-ud-din Tantrey","g":"m","born":1963,"died":null,"deceased":false,"parents":["hameedullah-tantrey-g7s6","p140"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
-{"id":"haseena-bano-7cin","name":"Haseena Bano","g":"f","born":1967,"died":null,"deceased":false,"parents":["hameedullah-tantrey-g7s6","p140"],"spouses":["mubarak-ah-itoo-dwnq"],"bio":"","photo":null,"added":"2026-12-20"}
+{"id":"haseena-bano-7cin","name":"Haseena Bano","g":"f","born":1967,"died":null,"deceased":false,"parents":["hameedullah-tantrey-g7s6","p140"],"spouses":["mubarak-ah-itoo-dwnq"],"bio":"","photo":null,"added":"2026-12-20"},
+{"id":"mohd-yousuf-shah-21hq","name":"Mohd Yousuf Shah","g":"m","born":1957,"died":null,"deceased":false,"parents":[],"spouses":["shareefa-bano-0x67"],"bio":"","photo":null,"added":"2026-12-21"}
 ]
 }

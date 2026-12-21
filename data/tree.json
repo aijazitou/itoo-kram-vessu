@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:27:07.474Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:27:21.097Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -597,6 +597,7 @@
 {"id":"shaheen-akhter-mau9","name":"Shaheen Akhter","g":"f","born":1974,"died":null,"deceased":false,"parents":["mohd-jabar-parray-q09i","haneeba-bano-exh1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"shabir-ahmad-parray-g9nc","name":"Shabir Ahmad Parray","g":"m","born":1973,"died":null,"deceased":false,"parents":["mohd-jabar-parray-q09i","haneeba-bano-exh1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"shugufta-jan-2rxn","name":"Shugufta Jan","g":"m","born":1976,"died":null,"deceased":false,"parents":["mohd-jabar-parray-q09i","haneeba-bano-exh1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
-{"id":"reena-jan-1ecc","name":"Reena Jan","g":"f","born":1977,"died":null,"deceased":false,"parents":["mohd-jabar-parray-q09i","haneeba-bano-exh1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"}
+{"id":"reena-jan-1ecc","name":"Reena Jan","g":"f","born":1977,"died":null,"deceased":false,"parents":["mohd-jabar-parray-q09i","haneeba-bano-exh1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
+{"id":"ulfat-jan-m815","name":"Ulfat Jan","g":"f","born":1978,"died":null,"deceased":false,"parents":["mohd-jabar-parray-q09i","haneeba-bano-exh1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"}
 ]
 }

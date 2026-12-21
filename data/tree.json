@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:19:45.325Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:20:40.023Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -584,6 +584,7 @@
 {"id":"abdul-rashid-px0k","name":"Abdul Rashid","g":"m","born":1953,"died":null,"deceased":false,"parents":[],"spouses":["sitara-bano-ampk"],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"qurat-ul-aien-2as1","name":"Sheikh Qurat-Ul-Aien","g":"f","born":1995,"died":null,"deceased":false,"parents":[],"spouses":["p48"],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"zahoor-ahmad-mir-vkbr","name":"Zahoor Ahmad Mir","g":"m","born":1994,"died":null,"deceased":false,"parents":[],"spouses":["p51"],"bio":"","photo":null,"added":"2026-12-21"},
-{"id":"mehmooda-akhter-mir-qgso","name":"Mehmooda Akhter Mir","g":"f","born":1974,"died":null,"deceased":false,"parents":[],"spouses":["fayaz-ahmad-itoo-2tj7"],"bio":"","photo":null,"added":"2026-12-21"}
+{"id":"mehmooda-akhter-mir-qgso","name":"Mehmooda Akhter Mir","g":"f","born":1974,"died":null,"deceased":false,"parents":[],"spouses":["fayaz-ahmad-itoo-2tj7"],"bio":"","photo":null,"added":"2026-12-21"},
+{"id":"fahad-ahmad-itoo-xhu4","name":"Fahad Ahmad itoo","g":"m","born":2000,"died":null,"deceased":false,"parents":["fayaz-ahmad-itoo-2tj7","mehmooda-akhter-mir-qgso"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"}
 ]
 }

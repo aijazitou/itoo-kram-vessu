@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:28:55.894Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:29:23.755Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -452,7 +452,7 @@
 {"id":"name-not-known-zzwa","name":"Name-Not-Known","g":"f","born":1940,"died":null,"deceased":true,"parents":[],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
 {"id":"mukhti-begum-khandey-tkgn","name":"Mukhti Begum Khandey","g":"f","born":1950,"died":null,"deceased":true,"parents":[],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
 {"id":"shareefa-bano-0x67","name":"Shareefa Banu","g":"f","born":1959,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":["mohd-yousuf-shah-21hq"],"bio":"","photo":null},
-{"id":"haleema-bano-r6ro","name":"Haleema Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"Nowpora Kulgam","photo":null},
+{"id":"haleema-bano-r6ro","name":"Haleema Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":["riyaz-ahmad-7qdo"],"bio":"Nowpora Kulgam","photo":null},
 {"id":"qadseema-bano-5yfv","name":"Qadseema Banu","g":"f","born":1965,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":["nisar-ahmad-mir-nswy"],"bio":"Sadura","photo":null},
 {"id":"fayaz-ahmad-itoo-2tj7","name":"Fayaz Ahmad Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":["mehmooda-akhter-mir-qgso"],"bio":"","photo":null},
 {"id":"shakeel-ahmad-itoo-x2cl","name":"Shakeel Ahmad Itoo","g":"m","born":1963,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":["shameema-akhter-r6kt"],"bio":"","photo":null},
@@ -600,6 +600,7 @@
 {"id":"reena-jan-1ecc","name":"Reena Jan","g":"f","born":1977,"died":null,"deceased":false,"parents":["mohd-jabar-parray-q09i","haneeba-bano-exh1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"ulfat-jan-m815","name":"Ulfat Jan","g":"f","born":1978,"died":null,"deceased":false,"parents":["mohd-jabar-parray-q09i","haneeba-bano-exh1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"abdul-mirak-shah-zz6x","name":"Abdul Mirak Shah","g":"m","born":1950,"died":null,"deceased":false,"parents":[],"spouses":["saida-bano-omzt"],"bio":"","photo":null,"added":"2026-12-21"},
-{"id":"suhail-ahmad-shah-vawu","name":"Suhail Ahmad Shah","g":"m","born":1986,"died":null,"deceased":false,"parents":["mohd-yousuf-shah-21hq","shareefa-bano-0x67"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"}
+{"id":"suhail-ahmad-shah-vawu","name":"Suhail Ahmad Shah","g":"m","born":1986,"died":null,"deceased":false,"parents":["mohd-yousuf-shah-21hq","shareefa-bano-0x67"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
+{"id":"riyaz-ahmad-7qdo","name":"Riyaz Ahmad","g":"m","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["haleema-bano-r6ro"],"bio":"","photo":null,"added":"2026-12-21"}
 ]
 }

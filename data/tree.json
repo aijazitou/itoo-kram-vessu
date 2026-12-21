@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:30:31.307Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-21T14:15:13.291Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -604,6 +604,7 @@
 {"id":"riyaz-ahmad-7qdo","name":"Riyaz Ahmad","g":"m","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["haleema-bano-r6ro"],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"ubaid-ahmad-8yx1","name":"Ubaid Ahmad","g":"m","born":1984,"died":null,"deceased":false,"parents":["riyaz-ahmad-7qdo","haleema-bano-r6ro"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"daanish-ahmad-ibhh","name":"Daanish Ahmad","g":"m","born":1985,"died":null,"deceased":false,"parents":["riyaz-ahmad-7qdo","haleema-bano-r6ro"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
-{"id":"ifrah-jan-14db","name":"Ifrah Jan","g":"f","born":1990,"died":null,"deceased":false,"parents":["riyaz-ahmad-7qdo","haleema-bano-r6ro"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"}
+{"id":"ifrah-jan-14db","name":"Ifrah Jan","g":"f","born":1990,"died":null,"deceased":false,"parents":["riyaz-ahmad-7qdo","haleema-bano-r6ro"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
+{"id":"afeem-czx3","name":"Afeem","g":"m","born":2010,"died":null,"deceased":false,"parents":["afroza-jan-sv4m"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"}
 ]
 }

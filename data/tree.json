@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:21:26.735Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:21:57.995Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -455,7 +455,7 @@
 {"id":"haleema-bano-r6ro","name":"Haleema Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"Nowpora Kulgam","photo":null},
 {"id":"qadseema-bano-5yfv","name":"Qadseema Banu","g":"f","born":1965,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"Sadura","photo":null},
 {"id":"fayaz-ahmad-itoo-2tj7","name":"Fayaz Ahmad Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":["mehmooda-akhter-mir-qgso"],"bio":"","photo":null},
-{"id":"shakeel-ahmad-itoo-x2cl","name":"Shakeel Ahmad Itoo","g":"m","born":1963,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":[],"bio":"","photo":null},
+{"id":"shakeel-ahmad-itoo-x2cl","name":"Shakeel Ahmad Itoo","g":"m","born":1963,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","mukhti-begum-khandey-tkgn"],"spouses":["shameema-akhter-r6kt"],"bio":"","photo":null},
 {"id":"shabir-ahmad-itoo-wv6r","name":"Shabir Ahmad Itoo","g":"m","born":1986,"died":null,"deceased":false,"parents":[],"spouses":["p69"],"bio":"","photo":null},
 {"id":"mohd-suhaib-itoo-xejs","name":"Mohd Suhaib Itoo","g":"m","born":2022,"died":null,"deceased":false,"parents":["shabir-ahmad-itoo-wv6r","p69"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-zuhaib-itoo-5fbz","name":"Mohd Zuhaib Itoo","g":"m","born":2024,"died":null,"deceased":false,"parents":["shabir-ahmad-itoo-wv6r","p69"],"spouses":[],"bio":"","photo":null},
@@ -586,6 +586,7 @@
 {"id":"zahoor-ahmad-mir-vkbr","name":"Zahoor Ahmad Mir","g":"m","born":1994,"died":null,"deceased":false,"parents":[],"spouses":["p51"],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"mehmooda-akhter-mir-qgso","name":"Mehmooda Akhter Mir","g":"f","born":1974,"died":null,"deceased":false,"parents":[],"spouses":["fayaz-ahmad-itoo-2tj7"],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"fahad-ahmad-itoo-xhu4","name":"Fahad Ahmad itoo","g":"m","born":2000,"died":null,"deceased":false,"parents":["fayaz-ahmad-itoo-2tj7","mehmooda-akhter-mir-qgso"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
-{"id":"zia-fayaz-v6xa","name":"Zia Fayaz","g":"f","born":2011,"died":null,"deceased":false,"parents":["fayaz-ahmad-itoo-2tj7","mehmooda-akhter-mir-qgso"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"}
+{"id":"zia-fayaz-v6xa","name":"Zia Fayaz","g":"f","born":2011,"died":null,"deceased":false,"parents":["fayaz-ahmad-itoo-2tj7","mehmooda-akhter-mir-qgso"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
+{"id":"shameema-akhter-r6kt","name":"Shameema Akhter","g":"f","born":1975,"died":null,"deceased":false,"parents":[],"spouses":["shakeel-ahmad-itoo-x2cl"],"bio":"","photo":null,"added":"2026-12-21"}
 ]
 }

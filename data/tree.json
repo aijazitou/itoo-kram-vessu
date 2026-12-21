@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:25:24.937Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-21T13:25:51.265Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -446,7 +446,7 @@
 {"id":"mohd-imran-shan-v34l","name":"Mohd Imran Shan","g":"m","born":1985,"died":null,"deceased":false,"parents":[],"spouses":["jozy-ara-ag4c"],"bio":"Kilam","photo":null},
 {"id":"gh-mohd-bhat-y1me","name":"Ghulam Mohd Bhat","g":"m","born":1930,"died":null,"deceased":true,"parents":[],"spouses":["saba-eo83"],"bio":"","photo":null},
 {"id":"mohd-amin-bhat-e13u","name":"Mohd Amin Bhat","g":"m","born":1960,"died":null,"deceased":false,"parents":["gh-mohd-bhat-y1me","saba-eo83"],"spouses":[],"bio":"","photo":null},
-{"id":"haneeba-bano-exh1","name":"Haneefa Banu","g":"f","born":1956,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":[],"bio":"","photo":null},
+{"id":"haneeba-bano-exh1","name":"Haneefa Banu","g":"f","born":1956,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":["mohd-jabar-parray-q09i"],"bio":"","photo":null},
 {"id":"saida-bano-omzt","name":"Saida Banu","g":"f","born":1957,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":[],"bio":"","photo":null},
 {"id":"taja-begum-su3p","name":"Taja Begum","g":"f","born":1958,"died":null,"deceased":false,"parents":["qadir-itoo-5smq","zeba-begum-ugl4"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-zzwa","name":"Name-Not-Known","g":"f","born":1940,"died":null,"deceased":true,"parents":[],"spouses":["qadir-itoo-5smq"],"bio":"","photo":null},
@@ -592,6 +592,7 @@
 {"id":"name-not-known-dih0","name":"Suzain Shakeel","g":"f","born":2015,"died":null,"deceased":false,"parents":["shakeel-ahmad-itoo-x2cl","shameema-akhter-r6kt"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"uzair-ahmad-mir-nxm9","name":"Uzair Ahmad Mir","g":"m","born":2012,"died":null,"deceased":false,"parents":["qadseema-bano-5yfv"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"munazza-jan-cmbp","name":"Munazza Jan","g":"f","born":2011,"died":null,"deceased":false,"parents":["qadseema-bano-5yfv"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
-{"id":"nisar-ahmad-mir-nswy","name":"Nisar Ahmad Mir","g":"m","born":1975,"died":null,"deceased":false,"parents":[],"spouses":["qadseema-bano-5yfv"],"bio":"","photo":null,"added":"2026-12-21"}
+{"id":"nisar-ahmad-mir-nswy","name":"Nisar Ahmad Mir","g":"m","born":1975,"died":null,"deceased":false,"parents":[],"spouses":["qadseema-bano-5yfv"],"bio":"","photo":null,"added":"2026-12-21"},
+{"id":"mohd-jabar-parray-q09i","name":"Mohd Jabar Parray","g":"m","born":1950,"died":null,"deceased":false,"parents":[],"spouses":["haneeba-bano-exh1"],"bio":"","photo":null,"added":"2026-12-21"}
 ]
 }

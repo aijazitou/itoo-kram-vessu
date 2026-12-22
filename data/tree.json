@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:43:06.894Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:43:43.914Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -515,7 +515,7 @@
 {"id":"ateeqa-bano-yo0h","name":"Ateeqa Banu","g":"f","born":1964,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":["p207"],"bio":"","photo":null},
 {"id":"zakir-ah-itoo-21wz","name":"Zakir Ahmad Itoo","g":"m","born":1968,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":[],"bio":"","photo":null},
 {"id":"riyaz-ah-itoo-wtxj","name":"Riyaz Ahmad Itoo","g":"m","born":1969,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":[],"bio":"","photo":null},
-{"id":"name-not-known-bm9u","name":"Name-Not-Known","g":"m","born":1975,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":[],"bio":"","photo":null},
+{"id":"name-not-known-bm9u","name":"Name-Not-Known","g":"f","born":1975,"died":null,"deceased":false,"parents":["p168","zeba-begum-7u3v"],"spouses":[],"bio":"","photo":null},
 {"id":"hafeeza-bano-txrt","name":"Hafeeza Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["p204","aziza-begum-109x"],"spouses":[],"bio":"","photo":null},
 {"id":"zareefa-bano-7dxo","name":"Zareefa Banu","g":"f","born":1966,"died":null,"deceased":false,"parents":["p204","aziza-begum-109x"],"spouses":[],"bio":"","photo":null},
 {"id":"aziza-begum-109x","name":"Aziza Begum","g":"f","born":1910,"died":null,"deceased":true,"parents":[],"spouses":["p204"],"bio":"","photo":null},

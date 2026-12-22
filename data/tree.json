@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:09:06.687Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:09:25.427Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -275,7 +275,7 @@
 {"id":"rifat-bano-aq01","name":"Rifat Banu","g":"f","born":1976,"died":null,"deceased":false,"parents":["gh-mohd-itoo-6sp5"],"spouses":[],"bio":"","photo":null},
 {"id":"shamshada-begum-yk1s","name":"Shamshada Begum","g":"f","born":1950,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
 {"id":"bashir-ah-itoo-y2it","name":"Bashir Ahmad Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
-{"id":"shahjahan-itoo-jj2k","name":"Shahjahan Itoo","g":"m","born":1960,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
+{"id":"shahjahan-itoo-jj2k","name":"Shahjahan Itoo","g":"m","born":1964,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-iqbal-itoo-fmgx","name":"Mohd Iqbal Itoo","g":"m","born":1959,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
 {"id":"name-not-known-c8yj","name":"Fayaz Ahmad Itoo","g":"m","born":1961,"died":null,"deceased":false,"parents":["p118"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-ibrahim-itoo-hdgs","name":"Mohd Ibrahim Itoo","g":"m","born":1936,"died":null,"deceased":true,"parents":["p10","p11"],"spouses":[],"bio":"Ibrahim Itoo died at 7 years of age.","photo":null},

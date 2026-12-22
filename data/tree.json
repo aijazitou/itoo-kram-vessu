@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T10:06:23.438Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T10:17:23.927Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -632,6 +632,7 @@
 {"id":"ghulam-rasool-malik-a71a","name":"Ghulam Rasool Malik","g":"m","born":1931,"died":null,"deceased":true,"parents":["ghulam-mohd-malik-fxcr"],"spouses":["taja-begum-ah51"],"bio":"","photo":null,"added":"2026-12-22"},
 {"id":"rehat-begum-lus1","name":"Rehat Begum","g":"f","born":1933,"died":null,"deceased":true,"parents":["ghulam-mohd-malik-fxcr"],"spouses":["p137"],"bio":"","photo":null,"added":"2026-12-22"},
 {"id":"mohd-ibrahim-malik-28p2","name":"Mohd Ibrahim Malik","g":"m","born":1937,"died":null,"deceased":true,"parents":["ghulam-mohd-malik-fxcr"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
-{"id":"taja-begum-ah51","name":"Taja Begum","g":"f","born":1940,"died":null,"deceased":false,"parents":[],"spouses":["ghulam-rasool-malik-a71a"],"bio":"","photo":null,"added":"2026-12-22"}
+{"id":"taja-begum-ah51","name":"Taja Begum","g":"f","born":1940,"died":null,"deceased":false,"parents":[],"spouses":["ghulam-rasool-malik-a71a"],"bio":"","photo":null,"added":"2026-12-22"},
+{"id":"write-name-nsk4","name":"Write Name","g":"f","born":1986,"died":null,"deceased":false,"parents":["ab-khaliq-itoo-93n5","taja-begum-pguo"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"}
 ]
 }

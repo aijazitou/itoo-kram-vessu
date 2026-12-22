@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:20:11.545Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:21:18.406Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -120,7 +120,7 @@
 {"id":"p123","name":"Sara Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":["p128"],"bio":"","photo":null},
 {"id":"p124","name":"Ghulam Ahmad Itoo","g":"m","born":1918,"died":null,"deceased":true,"parents":["p189","name-not-known-1-8sxv"],"spouses":["p122"],"bio":"Known as Ami Kak.\nAmi Kak married is his cousin Saja Begum D/O Gh Nabi Itoo, S/O of Anwar Itoo.","photo":null},
 {"id":"p125","name":"Mohd Yaqoob Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":["shareefa-bano-ciwp"],"bio":"","photo":null},
-{"id":"p126","name":"Mohd Amin Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
+{"id":"p126","name":"Mohd Amin Itoo","g":"m","born":1962,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":["waheeda-banu-h892"],"bio":"","photo":null},
 {"id":"p127","name":"Gul Mohd Itoo","g":"m","born":1965,"died":null,"deceased":false,"parents":["p121","p138"],"spouses":[],"bio":"","photo":null},
 {"id":"p128","name":"Ghulam Mohd Itoo","g":"m","born":null,"died":null,"deceased":true,"parents":["p115"],"spouses":["p123","mala-begum-noe5"],"bio":"Also called Momi Kak. Wife: Sara.","photo":null},
 {"id":"p129","name":"Mohd Yousuf Itoo","g":"m","born":1942,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":["p139"],"bio":"","photo":null},
@@ -612,6 +612,7 @@
 {"id":"sarva-bano-wbsj","name":"Sarva Bano","g":"f","born":1958,"died":null,"deceased":false,"parents":["ghulam-hassan-dar-7lti","p120"],"spouses":[],"bio":"Sronsu Shampora","photo":null,"added":"2026-12-22"},
 {"id":"memooda-banu-fhfb","name":"Memooda Banu","g":"f","born":1962,"died":null,"deceased":false,"parents":["ghulam-hassan-dar-7lti","p120"],"spouses":[],"bio":"Mattan","photo":null,"added":"2026-12-22"},
 {"id":"abdul-gani-bhat-chey","name":"Abdul Gani Bhat","g":"m","born":1955,"died":null,"deceased":false,"parents":[],"spouses":["saida-begum-4yxj"],"bio":"Qaimoh","photo":null,"added":"2026-12-22"},
-{"id":"manzoor-ahmad-tantrey-dlhm","name":"Manzoor Ahmad Tantrey","g":"m","born":1957,"died":null,"deceased":false,"parents":[],"spouses":["mubeena-begum-4vla"],"bio":"Shampora","photo":null,"added":"2026-12-22"}
+{"id":"manzoor-ahmad-tantrey-dlhm","name":"Manzoor Ahmad Tantrey","g":"m","born":1957,"died":null,"deceased":false,"parents":[],"spouses":["mubeena-begum-4vla"],"bio":"Shampora","photo":null,"added":"2026-12-22"},
+{"id":"waheeda-banu-h892","name":"Waheeda Banu","g":"f","born":1965,"died":null,"deceased":false,"parents":[],"spouses":["p126"],"bio":"","photo":null,"added":"2026-12-22"}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:41:04.026Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:42:15.871Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -160,7 +160,7 @@
 {"id":"p167","name":"Shabir Itoo","g":"m","born":1968,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null},
 {"id":"p168","name":"Abdul Gafar Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p162"],"spouses":["zeba-begum-7u3v"],"bio":"","photo":null},
 {"id":"p169","name":"Zaiba Itoo","g":"f","born":1950,"died":null,"deceased":false,"parents":["p162"],"spouses":["p170"],"bio":"","photo":null},
-{"id":"p170","name":"Abdul Ahad","g":"m","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p169"],"bio":"","photo":null},
+{"id":"p170","name":"Abdul Ahad Lone","g":"m","born":1940,"died":null,"deceased":false,"parents":[],"spouses":["p169"],"bio":"","photo":null},
 {"id":"p171","name":"Fayaz Ahmad","g":"m","born":null,"died":null,"deceased":false,"parents":["p170","p169"],"spouses":[],"bio":"","photo":null},
 {"id":"p172","name":"Ghulam Mohd Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"Written Gulan on the page.","photo":null},
 {"id":"p173","name":"Jawahira Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"","photo":null},

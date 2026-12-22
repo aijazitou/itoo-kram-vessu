@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:37:10.280Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:38:01.901Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -622,7 +622,6 @@
 {"id":"abdul-rashid-wani-s3tf","name":"Abdul Rashid Wani","g":"m","born":1959,"died":null,"deceased":false,"parents":[],"spouses":["naseema-begum-s2r6"],"bio":"Birgami","photo":null,"added":"2026-12-22"},
 {"id":"gh-mohi-ud-din-mir-6wmv","name":"Gh Mohi-ud-din Mir","g":"m","born":1955,"died":null,"deceased":false,"parents":[],"spouses":["naseema-begum-s2r6"],"bio":"Iqbal Aabad Sarnal. Originally Sadura","photo":null,"added":"2026-12-22"},
 {"id":"raja-bano-bvqe","name":"Raja Bano","g":"m","born":1948,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"Married in Kamad","photo":null,"added":"2026-12-22"},
-{"id":"nigeena-banu-kn08","name":"Nigeena Banu","g":"f","born":1950,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
-{"id":"hafeeza-banu-rtep","name":"Hafeeza Banu","g":"f","born":1956,"died":null,"deceased":true,"parents":["p167"],"spouses":[],"bio":"Married in Mir Dantar","photo":null,"added":"2026-12-22"}
+{"id":"nigeena-banu-kn08","name":"Nigeena Banu","g":"f","born":1950,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"}
 ]
 }

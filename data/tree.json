@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:50:12.547Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:50:50.311Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -626,6 +626,7 @@
 {"id":"hafeeza-banu-t2lr","name":"Hafeeza Banu","g":"f","born":1956,"died":null,"deceased":true,"parents":["p164"],"spouses":[],"bio":"Married in Mir Dantar","photo":null,"added":"2026-12-22"},
 {"id":"dilshada-banu-4ray","name":"Dilshada Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"Married in Odar Seepan","photo":null,"added":"2026-12-22"},
 {"id":"kulsuma-banu-8qdw","name":"Kulsuma banu","g":"f","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["p172"],"bio":"","photo":null,"added":"2026-12-22"},
-{"id":"daughter-oid3","name":"Daughter","g":"f","born":1890,"died":null,"deceased":true,"parents":["p193"],"spouses":[],"bio":"Malik Clan.\n\nSon Mumi Malik","photo":null,"added":"2026-12-22"}
+{"id":"daughter-oid3","name":"Daughter","g":"f","born":1890,"died":null,"deceased":true,"parents":["p193"],"spouses":[],"bio":"Malik Clan.\n\nSon Mumi Malik","photo":null,"added":"2026-12-22"},
+{"id":"ghulam-mohd-malik-fxcr","name":"Ghulam Mohd Malik","g":"m","born":1900,"died":null,"deceased":true,"parents":["daughter-oid3"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"}
 ]
 }

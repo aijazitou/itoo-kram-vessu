@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:30:06.881Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:30:21.556Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -618,7 +618,7 @@
 {"id":"nazir-ahmad-shah-ptyk","name":"Nazir Ahmad Shah","g":"m","born":1946,"died":null,"deceased":false,"parents":[],"spouses":["sara-begum-is4g"],"bio":"Dialgam","photo":null,"added":"2026-12-22"},
 {"id":"mohd-maqbool-bhat-pkag","name":"Mohd Maqbool Bhat","g":"m","born":1958,"died":null,"deceased":false,"parents":[],"spouses":["raja-begum-alvp"],"bio":"Deetho Nagnara","photo":null,"added":"2026-12-22"},
 {"id":"anam-rasheed-qchw","name":"Anam Rasheed","g":"f","born":1994,"died":null,"deceased":false,"parents":["naseema-begum-s2r6","abdul-rashid-wani-s3tf"],"spouses":["p49"],"bio":"","photo":null,"added":"2026-12-22"},
-{"id":"haroon-rashid-vdbz","name":"Haroon Rashid","g":"m","born":1991,"died":null,"deceased":false,"parents":["naseema-begum-s2r6","abdul-rashid-wani-s3tf"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
+{"id":"haroon-rashid-vdbz","name":"Haroon Rashid","g":"m","born":1991,"died":null,"deceased":false,"parents":["abdul-rashid-wani-s3tf","naseema-begum-s2r6"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
 {"id":"abdul-rashid-wani-s3tf","name":"Abdul Rashid Wani","g":"m","born":1959,"died":null,"deceased":false,"parents":[],"spouses":["naseema-begum-s2r6"],"bio":"Birgami","photo":null,"added":"2026-12-22"}
 ]
 }

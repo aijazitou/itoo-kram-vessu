@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:12:43.611Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:13:10.475Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -610,6 +610,7 @@
 {"id":"ghulam-hassan-dar-7lti","name":"Ghulam Hassan Dar","g":"m","born":1931,"died":null,"deceased":true,"parents":[],"spouses":["p120"],"bio":"Fateh Pora","photo":null,"added":"2026-12-22"},
 {"id":"ateeqa-banu-xmz3","name":"Ateeqa Banu","g":"f","born":1950,"died":null,"deceased":false,"parents":["ghulam-hassan-dar-7lti","p120"],"spouses":[],"bio":"Panzat Wanpora","photo":null,"added":"2026-12-22"},
 {"id":"abdul-rashid-dar-w7n9","name":"Abdul Rashid Dar","g":"m","born":1954,"died":null,"deceased":false,"parents":["ghulam-hassan-dar-7lti","p120"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
-{"id":"sarva-bano-wbsj","name":"Sarva Bano","g":"f","born":1958,"died":null,"deceased":false,"parents":["ghulam-hassan-dar-7lti","p120"],"spouses":[],"bio":"Sronsu Shampora","photo":null,"added":"2026-12-22"}
+{"id":"sarva-bano-wbsj","name":"Sarva Bano","g":"f","born":1958,"died":null,"deceased":false,"parents":["ghulam-hassan-dar-7lti","p120"],"spouses":[],"bio":"Sronsu Shampora","photo":null,"added":"2026-12-22"},
+{"id":"memooda-banu-fhfb","name":"Memooda Banu","g":"f","born":1962,"died":null,"deceased":false,"parents":["ghulam-hassan-dar-7lti","p120"],"spouses":[],"bio":"Mattan","photo":null,"added":"2026-12-22"}
 ]
 }

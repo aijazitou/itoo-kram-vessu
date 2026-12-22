@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:24:54.118Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:26:02.160Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -260,7 +260,7 @@
 {"id":"liza-rasool-nhgm","name":"Liza Rasool Yetoo","g":"f","born":2024,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null},
 {"id":"ariana-rasool-gyd5","name":"Ariana Rasool Yetoo","g":"f","born":2026,"died":null,"deceased":false,"parents":["p6","rafiya-kvle"],"spouses":[],"bio":"","photo":null},
 {"id":"zaina-begum-mi0e","name":"Zaina Begum","g":"f","born":1948,"died":null,"deceased":false,"parents":["p132"],"spouses":["mohd-sanaulla-allai-8dft"],"bio":"","photo":null},
-{"id":"sara-begum-is4g","name":"Sara Begum","g":"f","born":1950,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
+{"id":"sara-begum-is4g","name":"Sara Begum","g":"f","born":1950,"died":null,"deceased":false,"parents":["p132"],"spouses":["nazir-ahmad-shah-ptyk"],"bio":"","photo":null},
 {"id":"farooq-ah-itoo-8vtn","name":"Farooq Ahmad Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p132"],"spouses":["kulsuma-bano-1opr","fayaza-bano-g1vz"],"bio":"","photo":null},
 {"id":"raja-begum-alvp","name":"Raja Begum","g":"f","born":1957,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
 {"id":"naseema-begum-s2r6","name":"Naseema Begum","g":"f","born":1958,"died":null,"deceased":false,"parents":["p132"],"spouses":[],"bio":"","photo":null},
@@ -614,6 +614,7 @@
 {"id":"abdul-gani-bhat-chey","name":"Abdul Gani Bhat","g":"m","born":1955,"died":null,"deceased":false,"parents":[],"spouses":["saida-begum-4yxj"],"bio":"Qaimoh","photo":null,"added":"2026-12-22"},
 {"id":"manzoor-ahmad-tantrey-dlhm","name":"Manzoor Ahmad Tantrey","g":"m","born":1957,"died":null,"deceased":false,"parents":[],"spouses":["mubeena-begum-4vla"],"bio":"Shampora","photo":null,"added":"2026-12-22"},
 {"id":"waheeda-banu-h892","name":"Waheeda Banu","g":"f","born":1965,"died":null,"deceased":false,"parents":[],"spouses":["p126"],"bio":"","photo":null,"added":"2026-12-22"},
-{"id":"mohd-sanaulla-allai-8dft","name":"Mohd Sanaulla Allai","g":"m","born":1941,"died":null,"deceased":false,"parents":[],"spouses":["zaina-begum-mi0e"],"bio":"Khondpahari","photo":null,"added":"2026-12-22"}
+{"id":"mohd-sanaulla-allai-8dft","name":"Mohd Sanaulla Allai","g":"m","born":1941,"died":null,"deceased":false,"parents":[],"spouses":["zaina-begum-mi0e"],"bio":"Khondpahari","photo":null,"added":"2026-12-22"},
+{"id":"nazir-ahmad-shah-ptyk","name":"Nazir Ahmad Shah","g":"m","born":1946,"died":null,"deceased":false,"parents":[],"spouses":["sara-begum-is4g"],"bio":"Dialgam","photo":null,"added":"2026-12-22"}
 ]
 }

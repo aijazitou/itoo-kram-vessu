@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:09:37.159Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:10:43.731Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -114,7 +114,7 @@
 {"id":"p117","name":"Abdul Khaliq Itoo","g":"m","born":1887,"died":null,"deceased":true,"parents":["p113","zeenat-dedh-51lr"],"spouses":[],"bio":"","photo":null},
 {"id":"p118","name":"Abdul Salam Itoo","g":"m","born":1924,"died":null,"deceased":true,"parents":["p189","rehmat-name-to-be-confirmed-5vcv"],"spouses":["raja-begum-4xyk"],"bio":"Abdul Salaam Itoo, fondly remembered as Salam Kak, was known for his gentle nature. Today, his descendants reside along the link road to Cheki Rajawali.","photo":null},
 {"id":"p119","name":"Mohd Kamal Itoo","g":"m","born":1927,"died":null,"deceased":true,"parents":["p189","rehmat-name-to-be-confirmed-5vcv"],"spouses":["hajra-begum-rhp5"],"bio":"Kamal Kak","photo":null},
-{"id":"p120","name":"Taja Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":["p189","rehmat-name-to-be-confirmed-5vcv"],"spouses":[],"bio":"Fateh Pora","photo":null},
+{"id":"p120","name":"Taja Begum","g":"f","born":1930,"died":null,"deceased":true,"parents":["p189","rehmat-name-to-be-confirmed-5vcv"],"spouses":["ghulam-hassan-dar-7lti"],"bio":"Fateh Pora","photo":null},
 {"id":"p121","name":"Abdul Samad Itoo","g":"m","born":1930,"died":null,"deceased":true,"parents":["p114"],"spouses":["p138"],"bio":"","photo":null},
 {"id":"p122","name":"Saja Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":["p124"],"bio":"","photo":null},
 {"id":"p123","name":"Sara Begam","g":"f","born":null,"died":null,"deceased":true,"parents":["p114"],"spouses":["p128"],"bio":"","photo":null},
@@ -606,6 +606,7 @@
 {"id":"daanish-ahmad-ibhh","name":"Daanish Ahmad","g":"m","born":1985,"died":null,"deceased":false,"parents":["riyaz-ahmad-7qdo","haleema-bano-r6ro"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"ifrah-jan-14db","name":"Ifrah Jan","g":"f","born":1990,"died":null,"deceased":false,"parents":["riyaz-ahmad-7qdo","haleema-bano-r6ro"],"spouses":[],"bio":"","photo":null,"added":"2026-12-21"},
 {"id":"mohammed-azam-ut6s","name":"Mohammed Azam","g":"m","born":2022,"died":null,"deceased":false,"parents":["p48","qurat-ul-aien-2as1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
-{"id":"hareem-binti-abid-vyhw","name":"Hareem Binti Abid","g":"f","born":2025,"died":null,"deceased":false,"parents":["p48","qurat-ul-aien-2as1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"}
+{"id":"hareem-binti-abid-vyhw","name":"Hareem Binti Abid","g":"f","born":2025,"died":null,"deceased":false,"parents":["p48","qurat-ul-aien-2as1"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
+{"id":"ghulam-hassan-dar-7lti","name":"Ghulam Hassan Dar","g":"m","born":1931,"died":null,"deceased":true,"parents":[],"spouses":["p120"],"bio":"Fateh Pora","photo":null,"added":"2026-12-22"}
 ]
 }

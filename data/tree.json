@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:31:58.928Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:35:16.768Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -620,6 +620,7 @@
 {"id":"anam-rasheed-qchw","name":"Anam Rasheed","g":"f","born":1994,"died":null,"deceased":false,"parents":["abdul-rashid-wani-s3tf","naseema-begum-s2r6"],"spouses":["p49"],"bio":"","photo":null,"added":"2026-12-22"},
 {"id":"haroon-rashid-vdbz","name":"Haroon Rashid","g":"m","born":1991,"died":null,"deceased":false,"parents":["abdul-rashid-wani-s3tf","naseema-begum-s2r6"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
 {"id":"abdul-rashid-wani-s3tf","name":"Abdul Rashid Wani","g":"m","born":1959,"died":null,"deceased":false,"parents":[],"spouses":["naseema-begum-s2r6"],"bio":"Birgami","photo":null,"added":"2026-12-22"},
-{"id":"gh-mohi-ud-din-mir-6wmv","name":"Gh Mohi-ud-din Mir","g":"m","born":1955,"died":null,"deceased":false,"parents":[],"spouses":["naseema-begum-s2r6"],"bio":"Iqbal Aabad Sarnal. Originally Sadura","photo":null,"added":"2026-12-22"}
+{"id":"gh-mohi-ud-din-mir-6wmv","name":"Gh Mohi-ud-din Mir","g":"m","born":1955,"died":null,"deceased":false,"parents":[],"spouses":["naseema-begum-s2r6"],"bio":"Iqbal Aabad Sarnal. Originally Sadura","photo":null,"added":"2026-12-22"},
+{"id":"raja-bano-bvqe","name":"Raja Bano","g":"m","born":1948,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"Married in Kamad","photo":null,"added":"2026-12-22"}
 ]
 }

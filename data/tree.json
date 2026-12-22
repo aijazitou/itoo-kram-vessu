@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:53:22.129Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:54:01.437Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -629,6 +629,7 @@
 {"id":"daughter-oid3","name":"Daughter","g":"f","born":1890,"died":null,"deceased":true,"parents":["p193"],"spouses":[],"bio":"Malik Clan.\n\nSon Mumi Malik","photo":null,"added":"2026-12-22"},
 {"id":"ghulam-mohd-malik-fxcr","name":"Ghulam Mohd Malik","g":"m","born":1900,"died":null,"deceased":true,"parents":["daughter-oid3"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
 {"id":"khetij-begum-egok","name":"Khetij Begum","g":"m","born":1926,"died":null,"deceased":true,"parents":["ghulam-mohd-malik-fxcr"],"spouses":[],"bio":"First married to Habeebullah Itoo S/O Khalil Itoo. She then divorved and married in Fatehpora.\n\nHabeebullah Itoo remarried with Saja Begum daughter of Abdul Ahad Itoo and Mukhti Begum.","photo":null,"added":"2026-12-22"},
-{"id":"ghulam-rasool-malik-a71a","name":"Ghulam Rasool Malik","g":"m","born":1931,"died":null,"deceased":true,"parents":["ghulam-mohd-malik-fxcr"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"}
+{"id":"ghulam-rasool-malik-a71a","name":"Ghulam Rasool Malik","g":"m","born":1931,"died":null,"deceased":true,"parents":["ghulam-mohd-malik-fxcr"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
+{"id":"rehat-begum-lus1","name":"Rehat Begum","g":"f","born":1933,"died":null,"deceased":true,"parents":["ghulam-mohd-malik-fxcr"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"}
 ]
 }

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:21:18.406Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:23:43.462Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -127,7 +127,7 @@
 {"id":"p130","name":"Mohd Maqbool Itoo","g":"m","born":1944,"died":null,"deceased":true,"parents":["p128","p123"],"spouses":[],"bio":"","photo":null},
 {"id":"p131","name":"Ghulam Rasool Itoo","g":"m","born":1950,"died":null,"deceased":false,"parents":["p128","mala-begum-noe5"],"spouses":[],"bio":"Ghulam Rasool Itoo worked in education department.","photo":null},
 {"id":"p132","name":"Mohd Abdullah Itoo","g":"m","born":1921,"died":1999,"deceased":true,"parents":["p116"],"spouses":[],"bio":"Mohammad Abdullah Itoo, fondly called Obikak, served in the Indian Postal Service. He is remembered for his strong, commanding personality.","photo":null},
-{"id":"p133","name":"Abdul Kabir Itoo","g":"m","born":1938,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
+{"id":"p133","name":"Abdul Kabir Itoo","g":"m","born":1936,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"","photo":null},
 {"id":"p134","name":"Abdul Ahad Itoo","g":"m","born":1935,"died":null,"deceased":true,"parents":["p116"],"spouses":[],"bio":"Abdul Ahad Itoo died childless.","photo":null},
 {"id":"p137","name":"Ghulam Qadir Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p117"],"spouses":[],"bio":"","photo":null},
 {"id":"p138","name":"Jana Begum","g":"f","born":1920,"died":null,"deceased":true,"parents":["p117"],"spouses":["p121"],"bio":"","photo":null},

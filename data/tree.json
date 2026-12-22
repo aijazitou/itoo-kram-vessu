@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:43:43.914Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-22T09:46:10.853Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -162,7 +162,7 @@
 {"id":"p169","name":"Zaiba Itoo","g":"f","born":1950,"died":null,"deceased":false,"parents":["p162"],"spouses":["p170"],"bio":"","photo":null},
 {"id":"p170","name":"Abdul Ahad Lone","g":"m","born":1940,"died":null,"deceased":false,"parents":[],"spouses":["p169"],"bio":"","photo":null},
 {"id":"p171","name":"Fayaz Ahmad","g":"m","born":null,"died":null,"deceased":false,"parents":["p170","p169"],"spouses":[],"bio":"","photo":null},
-{"id":"p172","name":"Ghulam Mohd Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"Written Gulan on the page.","photo":null},
+{"id":"p172","name":"Ghulam Mohd Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":["kulsuma-banu-8qdw"],"bio":"Written Gulan on the page.","photo":null},
 {"id":"p173","name":"Jawahira Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"","photo":null},
 {"id":"p174","name":"Kulsum Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"","photo":null},
 {"id":"p175","name":"Shakeel Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p163"],"spouses":[],"bio":"","photo":null},
@@ -624,6 +624,7 @@
 {"id":"raja-bano-bvqe","name":"Raja Bano","g":"m","born":1948,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"Married in Kamad","photo":null,"added":"2026-12-22"},
 {"id":"nigeena-banu-kn08","name":"Nigeena Banu","g":"f","born":1950,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"","photo":null,"added":"2026-12-22"},
 {"id":"hafeeza-banu-t2lr","name":"Hafeeza Banu","g":"f","born":1956,"died":null,"deceased":true,"parents":["p164"],"spouses":[],"bio":"Married in Mir Dantar","photo":null,"added":"2026-12-22"},
-{"id":"dilshada-banu-4ray","name":"Dilshada Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"Married in Odar Seepan","photo":null,"added":"2026-12-22"}
+{"id":"dilshada-banu-4ray","name":"Dilshada Banu","g":"f","born":1960,"died":null,"deceased":false,"parents":["p164"],"spouses":[],"bio":"Married in Odar Seepan","photo":null,"added":"2026-12-22"},
+{"id":"kulsuma-banu-8qdw","name":"Kulsuma banu","g":"f","born":1960,"died":null,"deceased":false,"parents":[],"spouses":["p172"],"bio":"","photo":null,"added":"2026-12-22"}
 ]
 }

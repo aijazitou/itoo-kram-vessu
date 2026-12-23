@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-23T16:57:43.083Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-23T19:00:11.596Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -171,7 +171,7 @@
 {"id":"p178","name":"Ghulam Qadir Itoo","g":"m","born":1944,"died":null,"deceased":false,"parents":["p176"],"spouses":["zaina-begum-9odk"],"bio":"Gh Qadir Itoo married into the Wombar clan through his marriage to daughter of Ab Ahad Itoo, thereby becoming affiliated with the Wombar lineage by matrimonial alliance.","photo":null},
 {"id":"p179","name":"Saja Begum Itoo","g":"f","born":1940,"died":null,"deceased":true,"parents":["p176"],"spouses":["p156"],"bio":"","photo":null},
 {"id":"p180","name":"Abdul Khalil Itoo","g":"m","born":1950,"died":null,"deceased":true,"parents":["p176"],"spouses":[],"bio":"","photo":null},
-{"id":"p181","name":"Rusul Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
+{"id":"p181","name":"Ghulam Rasool Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p182","name":"Mohd Maqbool Itoo","g":"m","born":1958,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},
 {"id":"p183","name":"Sara Begum","g":"f","born":1948,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"Married in Haiblishi","photo":null},
 {"id":"p184","name":"Taja Begum","g":"f","born":null,"died":null,"deceased":false,"parents":["p177"],"spouses":[],"bio":"","photo":null},

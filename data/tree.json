@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-23T19:00:11.596Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-23T19:00:30.883Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -651,6 +651,6 @@
 {"id":"zubair-gulzar-bhat-3bpa","name":"Write name","g":"f","born":1995,"died":null,"deceased":false,"parents":["gulzar-ah-bhat-h93i","shaheena-banoo-kaco"],"spouses":["nayeem-khrushid-sofi-a18n"],"bio":"","photo":null,"added":"2026-12-23"},
 {"id":"hanan-farooq-bhat-jztm","name":"Hanan farooq bhat","g":"m","born":2009,"died":null,"deceased":false,"parents":["farooq-ah-bhat-v39v","zubaida-banoo-o1gg"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"},
 {"id":"zubair-gulzar-bhat-b8k8","name":"Zubair gulzar bhat","g":"m","born":1990,"died":null,"deceased":false,"parents":["gulzar-ah-bhat-h93i","shaheena-banoo-kaco"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"},
-{"id":"umer-farooq-bhat-mqf0","name":"Umer farooq bhat","g":"m","born":1998,"died":null,"deceased":false,"parents":["farooq-ah-bhat-v39v","zubaida-banoo-o1gg"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"}
+{"id":"umer-farooq-bhat-mqf0","name":"Umer Farooq Bhat","g":"m","born":1998,"died":null,"deceased":false,"parents":["farooq-ah-bhat-v39v","zubaida-banoo-o1gg"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"}
 ]
 }

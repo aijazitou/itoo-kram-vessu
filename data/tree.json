@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-23T08:17:58.223Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-23T09:46:07.008Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -565,9 +565,9 @@
 {"id":"bilal-ahmad-shah-p2dv","name":"Bilal Ahmad Shah","g":"m","born":1982,"died":null,"deceased":false,"parents":["saida-bano-omzt"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
 {"id":"imtiyaz-ahmad-shah-c2ek","name":"Imtiyaz Ahmad Shah","g":"m","born":1986,"died":null,"deceased":false,"parents":["saida-bano-omzt"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
 {"id":"josi-jan-7vp0","name":"Josi Jan","g":"f","born":1986,"died":null,"deceased":false,"parents":["saida-bano-omzt"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
-{"id":"abdul-majeed-itoo-txuv","name":"Abdul Majeed Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p137"],"spouses":["hafeeza-bano-91pw"],"bio":"","photo":null,"added":"2026-12-20"},
-{"id":"waheeda-bano-ez48","name":"Waheeda Banu","g":"f","born":1967,"died":null,"deceased":false,"parents":["p137"],"spouses":[],"bio":"Married in YoriKoshpora (Kuchpora)","photo":null,"added":"2026-12-20"},
-{"id":"afroza-bano-2pms","name":"Afroza Banu","g":"f","born":1971,"died":null,"deceased":false,"parents":["p137"],"spouses":[],"bio":"Married in Dialgam","photo":null,"added":"2026-12-20"},
+{"id":"abdul-majeed-itoo-txuv","name":"Abdul Majeed Itoo","g":"m","born":1957,"died":null,"deceased":false,"parents":["p137","rehat-begum-lus1"],"spouses":["hafeeza-bano-91pw"],"bio":"","photo":null,"added":"2026-12-20"},
+{"id":"waheeda-bano-ez48","name":"Waheeda Banu","g":"f","born":1967,"died":null,"deceased":false,"parents":["p137","rehat-begum-lus1"],"spouses":[],"bio":"Married in YoriKoshpora (Kuchpora)","photo":null,"added":"2026-12-20"},
+{"id":"afroza-bano-2pms","name":"Afroza Banu","g":"f","born":1971,"died":null,"deceased":false,"parents":["p137","rehat-begum-lus1"],"spouses":[],"bio":"Married in Dialgam","photo":null,"added":"2026-12-20"},
 {"id":"princy-jan-t3yu","name":"Princy Jan","g":"f","born":1980,"died":null,"deceased":false,"parents":["abdul-majeed-itoo-txuv"],"spouses":[],"bio":"Married in Bijbehara","photo":null,"added":"2026-12-20"},
 {"id":"amir-ahmad-itoo-cea6","name":"Amir Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["abdul-majeed-itoo-txuv"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},
 {"id":"umar-ahmad-itoo-zulfi-ro30","name":"Umar Ahmad Itoo (Zulfi)","g":"m","born":1985,"died":null,"deceased":false,"parents":["abdul-majeed-itoo-txuv"],"spouses":[],"bio":"","photo":null,"added":"2026-12-20"},

@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-23T16:16:53.317Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-23T16:17:13.045Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -326,7 +326,7 @@
 {"id":"mahmooda-akhtar-he5p","name":"Mahmooda Akhtar","g":"f","born":1972,"died":null,"deceased":false,"parents":["gh-qadir-rather-otd1"],"spouses":["khrushid-ahmad-rather-cuys"],"bio":"She was married at Khudwini, Anantnag. Following the untimely and tragic death of her husband in an unfortunate crossfire incident, while she was still very young, she returned to her ancestral place at Vessu, where she settled with her children.","photo":null},
 {"id":"khrushid-ahmad-rather-cuys","name":"Khrushid Ahmad Rather","g":"m","born":1968,"died":null,"deceased":true,"parents":[],"spouses":["mahmooda-akhtar-he5p"],"bio":"He hailed from Khudwani, Anantnag. He passed away untimely in an unfortunate crossfire incident, leaving behind his wife and children. His wife, still very young at the time, subsequently settled at Vessu along with their children. He is fondly remembered by his children, who continue to cherish his memory with love and affection.","photo":null},
 {"id":"arjumand-khrushid-3lpm","name":"Arjumand Khrushid","g":"f","born":1987,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[],"bio":"","photo":null},
-{"id":"nayeem-khrushid-sofi-a18n","name":"Nayeem Khrushid Sofi","g":"m","born":1989,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[],"bio":"","photo":null},
+{"id":"nayeem-khrushid-sofi-a18n","name":"Nayeem Khrushid Sofi","g":"m","born":1989,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":["zubair-gulzar-bhat-3bpa"],"bio":"","photo":null},
 {"id":"nadeem-khrushid-sofi-kegc","name":"Nadeem Khrushid Sofi","g":"m","born":1991,"died":null,"deceased":false,"parents":["khrushid-ahmad-rather-cuys","mahmooda-akhtar-he5p"],"spouses":[],"bio":"","photo":null},
 {"id":"nazir-ahmad-rather-ue0n","name":"Nazir Ahmad Rather","g":"m","born":1978,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":["saima-jan-8zcj"],"bio":"","photo":null},
 {"id":"shiraza-akhtar-cdiu","name":"Shiraza Akhtar","g":"f","born":1974,"died":null,"deceased":false,"parents":["gh-mohideen-rather-oj10"],"spouses":[],"bio":"","photo":null},
@@ -648,7 +648,7 @@
 {"id":"shaheena-banoo-kaco","name":"Shaheena banoo","g":"f","born":1970,"died":null,"deceased":false,"parents":[],"spouses":["gulzar-ah-bhat-h93i"],"bio":"","photo":null,"added":"2026-12-23"},
 {"id":"humaira-farooq-bhat-zmac","name":"Humaira Farooq Bhat","g":"f","born":1996,"died":null,"deceased":false,"parents":["farooq-ah-bhat-v39v","zubaida-banoo-o1gg"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"},
 {"id":"umer-gulzar-bhat-xahx","name":"Umer gulzar bhat","g":"m","born":1992,"died":null,"deceased":false,"parents":["gulzar-ah-bhat-h93i"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"},
-{"id":"zubair-gulzar-bhat-3bpa","name":"Write name","g":"f","born":1995,"died":null,"deceased":false,"parents":["gulzar-ah-bhat-h93i"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"},
+{"id":"zubair-gulzar-bhat-3bpa","name":"Write name","g":"f","born":1995,"died":null,"deceased":false,"parents":["gulzar-ah-bhat-h93i"],"spouses":["nayeem-khrushid-sofi-a18n"],"bio":"","photo":null,"added":"2026-12-23"},
 {"id":"hanan-farooq-bhat-jztm","name":"Hanan farooq bhat","g":"m","born":2009,"died":null,"deceased":false,"parents":["farooq-ah-bhat-v39v","zubaida-banoo-o1gg"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"},
 {"id":"zubair-gulzar-bhat-b8k8","name":"Zubair gulzar bhat","g":"m","born":1990,"died":null,"deceased":false,"parents":["gulzar-ah-bhat-h93i"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"},
 {"id":"umer-farooq-bhat-mqf0","name":"Umer farooq bhat","g":"m","born":1998,"died":null,"deceased":false,"parents":["farooq-ah-bhat-v39v","zubaida-banoo-o1gg"],"spouses":[],"bio":"","photo":null,"added":"2026-12-23"}

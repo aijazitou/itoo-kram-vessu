@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-24T15:54:40.036Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-24T15:55:30.984Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -413,7 +413,7 @@
 {"id":"mohammad-yousuf-rather-ayb2","name":"Mohammad Yousuf Rather","g":"m","born":1973,"died":null,"deceased":false,"parents":[],"spouses":["p19"],"bio":"","photo":null},
 {"id":"najm-u-saqib-rather-vpqm","name":"NAJMU SAQIB RATHER","g":"m","born":2005,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null},
 {"id":"mohammad-asif-sheikh-4b3q","name":"Mohammad Asif Sheikh","g":"m","born":1986,"died":null,"deceased":false,"parents":[],"spouses":["p21"],"bio":"","photo":null},
-{"id":"najm-u-saqib-rather-cvyb","name":"FARHAN YOUSUF RATHER","g":"m","born":2008,"died":null,"deceased":false,"parents":["mohammad-yousuf-rather-ayb2","p19"],"spouses":[],"bio":"Currently in 11th class","photo":null},
+{"id":"najm-u-saqib-rather-cvyb","name":"Farhan Yousuf Rather","g":"m","born":2008,"died":null,"deceased":false,"parents":["mohammad-yousuf-rather-ayb2","p19"],"spouses":[],"bio":"Currently in 11th class","photo":null},
 {"id":"ayaan-yousuf-drq4","name":"Ayaan Yousuf","g":"m","born":2015,"died":null,"deceased":false,"parents":["p19"],"spouses":[],"bio":"","photo":null},
 {"id":"abdul-aleem-sheikh-dzm9","name":"Abdul Aleem Sheikh","g":"m","born":2017,"died":null,"deceased":false,"parents":["p21"],"spouses":[],"bio":"","photo":null},
 {"id":"mohammad-umair-sheikh-old5","name":"Mohammad Umair Sheikh","g":"m","born":2020,"died":null,"deceased":false,"parents":["p21"],"spouses":[],"bio":"","photo":null},

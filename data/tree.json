@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-24T16:37:10.991Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-24T19:33:19.061Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -439,7 +439,7 @@
 {"id":"ruqia-rashid-sso5","name":"Ruqia Rashid","g":"f","born":1988,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":["rifat-ul-islam-bxod"],"bio":"Damhal wife of Rifatul islam shan","photo":null},
 {"id":"rifat-ul-islam-bxod","name":"Rifat Ul Islam","g":"m","born":1986,"died":null,"deceased":false,"parents":[],"spouses":["ruqia-rashid-sso5"],"bio":"","photo":null},
 {"id":"romi-rashid-u7ex","name":"Romi Rashid","g":"f","born":1993,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":["farhat-ul-islam-km3x"],"bio":"Damhal wife of farhatul islam shan","photo":null},
-{"id":"farhat-ul-islam-km3x","name":"Farhat Ul Islam","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["romi-rashid-u7ex"],"bio":"","photo":null},
+{"id":"farhat-ul-islam-km3x","name":"Farhat ul Islam","g":"m","born":1988,"died":null,"deceased":false,"parents":[],"spouses":["romi-rashid-u7ex"],"bio":"","photo":null},
 {"id":"omer-rashid-nuw9","name":"Omer Rashid","g":"m","born":1994,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"","photo":null},
 {"id":"burhan-rashid-a2fm","name":"Burhan Rashid","g":"m","born":1999,"died":null,"deceased":false,"parents":["ab-rashid-bhat-w30k","saleema-anto"],"spouses":[],"bio":"","photo":null},
 {"id":"mohd-imran-shan-v34l","name":"Mohd Imran Shan","g":"m","born":1985,"died":null,"deceased":false,"parents":[],"spouses":["jozy-ara-ag4c"],"bio":"Kilam","photo":null},

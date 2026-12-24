@@ -1,5 +1,5 @@
 {
-"app":"itoo-family-tree","version":1,"updated":"2026-12-24T15:55:30.984Z",
+"app":"itoo-family-tree","version":1,"updated":"2026-12-24T16:20:28.837Z",
 "people":[
 {"id":"p1","name":"Aijaz Ahmad Itoo","g":"m","born":1982,"died":null,"deceased":false,"parents":["p2","p3"],"spouses":["sumaya-akhter-fx0i"],"bio":"Aijaz Ahmad Itoo is a Networking Engineer and currently lives in Brest France with his spouse and daughter.","photo":null},
 {"id":"p2","name":"Ghulam Rasool Itoo","g":"m","born":1955,"died":null,"deceased":false,"parents":["p10","p11"],"spouses":["p3"],"bio":"An active social worker.","photo":null},
@@ -49,7 +49,7 @@
 {"id":"p46","name":"Sarvar A Itoo","g":"m","born":null,"died":null,"deceased":false,"parents":["p39","p13"],"spouses":[],"bio":"","photo":null},
 {"id":"p47","name":"Parveena Itoo","g":"f","born":1967,"died":null,"deceased":false,"parents":[],"spouses":["p32"],"bio":"Khanabal Nathpora","photo":null},
 {"id":"p48","name":"Abid Nisar Itoo","g":"m","born":1987,"died":null,"deceased":false,"parents":["p32","p47"],"spouses":["qurat-ul-aien-2as1"],"bio":"","photo":null},
-{"id":"p49","name":"Amir Nisar Itoo","g":"m","born":1988,"died":null,"deceased":false,"parents":["p32","p47"],"spouses":["anam-rasheed-qchw"],"bio":"","photo":null},
+{"id":"p49","name":"Amir Nisar Itoo","g":"m","born":1989,"died":null,"deceased":false,"parents":["p32","p47"],"spouses":["anam-rasheed-qchw"],"bio":"","photo":null},
 {"id":"p50","name":"Shafia Nisar Itoo","g":"f","born":1990,"died":null,"deceased":false,"parents":["p32","p47"],"spouses":["aijaz-ahmad-dar-ichw"],"bio":"","photo":null},
 {"id":"p51","name":"Rasia Nisar Itoo","g":"f","born":1992,"died":null,"deceased":false,"parents":["p32","p47"],"spouses":["zahoor-ahmad-mir-vkbr"],"bio":"","photo":null},
 {"id":"p52","name":"Kulsooma Parvaiz Itoo","g":"f","born":null,"died":null,"deceased":false,"parents":[],"spouses":["p33"],"bio":"","photo":null},

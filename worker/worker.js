@@ -30,7 +30,7 @@ const cors = (env, req) => {
   const o = req.headers.get('Origin');
   return {
     'Access-Control-Allow-Origin': o && o === env.SITE_ORIGIN ? o : (env.SITE_ORIGIN || 'null'),
-    'Access-Control-Allow-Headers': 'Content-Type, X-Admin-Key',
+    'Access-Control-Allow-Headers': 'Content-Type, X-Admin-Key, Authorization',
     'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
     'Access-Control-Max-Age': '86400',
     'Vary': 'Origin'
@@ -150,19 +150,20 @@ function norm(p){
     spouses:Array.isArray(p.spouses)?p.spouses.filter(Boolean):(p.spouse?[p.spouse]:[]),
     bio:String(p.bio||''), photo:p.photo||null,
     ...(Array.isArray(p.birth)&&p.birth.length?{birth:p.birth.filter(Boolean).slice(0,2)}:{}),   /* birth parents of an adopted child */
+    ...(p.adopted===true?{adopted:true}:{}),   /* older mark, turned into adoptedBy on load */
+    ...(Array.isArray(p.adoptedBy)&&p.adoptedBy.length?{adoptedBy:p.adoptedBy.filter(Boolean).slice(0,2)}:{}),   /* which parents adopted this person */
     ...(Array.isArray(p.ex)&&p.ex.length?{ex:p.ex.filter(Boolean)}:{}),   /* former husbands or wives (divorced) */
     ...(p.apart===true?{apart:true}:{}),   /* both parents are listed but are no longer married */
     ...(/^\d{4}-\d{2}-\d{2}$/.test(p.added||'')?{added:p.added}:{})};   /* the day a person was added: only for people added from now on */
 }
 const isEx=(a,b)=>!!a&&!!b&&!!(a.ex||[]).includes(b.id);
 const isApart=p=>p.parents.length===2&&isEx(BY[p.parents[0]],BY[p.parents[1]]);
-const TOKEN_KEY='itoo-admin-token', OLD_KEY='itoo-family-tree-v2', KEY_KEY='itoo-admin-key', MEMBER_KEY='itoo-member';
+const TOKEN_KEY='itoo-dev-admin-token', OLD_KEY='itoo-family-tree-v2', KEY_KEY='itoo-dev-admin-key', MEMBER_KEY='itoo-dev-member';
 /* Address of the suggestions Worker on Cloudflare (see worker/SETUP.md). Leave empty to switch suggestions off. */
 let token='';try{token=localStorage.getItem(TOKEN_KEY)||''}catch(e){}
 let member=null;try{const m=JSON.parse(localStorage.getItem(MEMBER_KEY)||'null');if(m&&m.code)member=m}catch(e){}
 const isAdmin=()=>!!token;
 let dirty=false, chain=Promise.resolve();
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const kids=id=>P.filter(c=>c.parents.includes(id));
 const gone=p=>p.deceased;
 const first=p=>p.name.split(' ')[0];
@@ -186,7 +187,7 @@ const rootId=()=>{if(!P.length)return null;const g=genMap();return [...P].sort((
 const adminYears=p=>isAdmin()?[p.born!=null?'Born '+p.born:'',p.died!=null?'Died '+p.died:''].filter(Boolean).join(' · '):'';
 const sub=p=>[gone(p)?'Passed away':'',adminYears(p)].filter(Boolean).join(' · ');
 const when=iso=>{const d=new Date(iso);return isNaN(d)?'':d.toLocaleDateString(undefined,{day:'numeric',month:'short'})};
-const ancestors=ids=>{const out=new Set(),q=[...ids];while(q.length){const c=BY[q.pop()];if(!c)continue;c.parents.forEach(x=>{if(!out.has(x)){out.add(x);q.push(x)}})}return out};
+const names=list=>list.slice(0,3).map(p=>p.name).join(', ')+(list.length>3?' and '+(list.length-3)+' more':'');
 const sexed=(p,m,f)=>p.g==='f'?f:m;
 const greats=n=>'great-'.repeat(Math.max(0,n));
 const ordinal=n=>['','first','second','third','fourth','fifth','sixth','seventh','eighth','ninth','tenth'][n]||n+'th';
@@ -372,6 +373,8 @@ function qzPrep(sec){
     rel(a){let m=memo.get(a);if(!m){m=[];for(const b of P)if(b.id!==a){const r=blood(a,b.id);if(r)m.push({b,r})}memo.set(a,m)}return m}};
 }
 const qzPar=p=>{const n=p.parents.filter(i=>BY[i]).map(i=>BY[i].name);return n.length?(n.length>1?'Parents: ':'Parent: ')+n.join(' and '):''};
+
+/* three wrong people: same sex as the right one, about the same generation (span), not the right answer, and not like each other by name */
 function qzDistract(c,bad,n=3,span=1){
   const g=QZ.gen[c.id];
   const pool=qzShuffle(QZ.pool.filter(d=>d.id!==c.id&&d.g===c.g&&Math.abs(QZ.gen[d.id]-g)<=span));
@@ -565,6 +568,7 @@ function qzBuild(have=[],upto=QUIZ_LEN,pid=''){   /* the Daily quiz Worker makes
 }
 
 /* ---- the window ---- */
+/* ---- Daily quiz: the Worker picks, times and marks it ---- */
 P=people.map(norm);BY=Object.fromEntries(P.map(p=>[p.id,p]));
 return {make:(have,pid)=>({qs:qzBuild(have,have.length+1,pid),errors:QZ_ERRORS}),about:qzAbout};
 }
@@ -579,9 +583,7 @@ const dayOf = t => new Date(t - 2.5 * 3600000).toISOString().slice(0, 10);   /* 
 let ready = false, tree = null, treeAt = 0;
 async function people(env) {
   if (!tree || Date.now() - treeAt > 60000) {
-    const r = await fetch(env.TREE_URL + '?v=' + Date.now());
-    if (!r.ok) throw new Error('tree');
-    tree = (await r.json()).people; treeAt = Date.now();
+    tree = JSON.parse((await treeRow(env)).data); treeAt = Date.now();
   }
   return tree;
 }
@@ -650,6 +652,107 @@ async function quiz(env, req, path, body) {
   return say({ error: 'Not found.' }, 404);
 }
 
+/* ---------- the family tree, kept in D1 ---------- */
+async function treeRow(env) {
+  await env.DB.batch([
+    q(env, 'CREATE TABLE IF NOT EXISTS trees (id TEXT PRIMARY KEY, ver INTEGER, data TEXT, at TEXT)'),
+    q(env, 'CREATE TABLE IF NOT EXISTS tree_old (id TEXT, ver INTEGER, data TEXT, at TEXT)')
+  ]);
+  const read = () => q(env, "SELECT ver, data FROM trees WHERE id='itoo'").first();
+  let row = await read();
+  if (!row) {                                  /* first use: copy data/tree.json in */
+    const r = await fetch(env.TREE_URL + '?v=' + Date.now());
+    if (!r.ok) throw new Error('no tree');
+    const j = await r.json();
+    await q(env, "INSERT OR IGNORE INTO trees VALUES ('itoo', 1, ?, ?)", JSON.stringify(j.people || j), new Date().toISOString()).run();
+    row = await read();
+  }
+  return row;
+}
+async function saveTree(env, req, body) {
+  const list = body.people;
+  if (!Array.isArray(list) || !list.length || !list.every(p => p && ID.test(p.id))) return reply(env, req, { error: 'That is not a family tree.' }, 400);
+  const row = await treeRow(env), old = JSON.parse(row.data);
+  if (old.length >= 20 && list.length < old.length / 2) return reply(env, req, { error: 'This would remove more than half of the people, so it was stopped.' }, 400);
+  const done = await env.DB.batch([
+    q(env, "INSERT INTO tree_old SELECT id, ver, data, at FROM trees WHERE id='itoo' AND ver=?", body.ver),
+    q(env, "UPDATE trees SET ver=ver+1, data=?, at=? WHERE id='itoo' AND ver=?", JSON.stringify(list), new Date().toISOString(), body.ver)
+  ]);
+  if (!done[1].meta.changes) return reply(env, req, { error: 'The tree changed. Try again.' }, 409);
+  await q(env, "DELETE FROM tree_old WHERE id='itoo' AND ver<=?", body.ver - 100).run();
+  return reply(env, req, { ok: true, ver: body.ver + 1 });
+}
+
+/* ---------- Google sign-in (owner and admins) and photos, in D1 ---------- */
+const CLIENT_ID = '396629349659-csbvj1b1o4dlmojj0u4c252jo0gogdcr.apps.googleusercontent.com';
+const DAYS30 = 30 * 86400000;
+const hex = async s => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s))), x => x.toString(16).padStart(2, '0')).join('');
+const unb64 = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+async function authSetup(env) {
+  await env.DB.batch([
+    q(env, 'CREATE TABLE IF NOT EXISTS tree_admins (email TEXT PRIMARY KEY)'),
+    q(env, 'CREATE TABLE IF NOT EXISTS tree_sessions (hash TEXT PRIMARY KEY, email TEXT, exp INTEGER)'),
+    q(env, 'CREATE TABLE IF NOT EXISTS tree_photos (name TEXT PRIMARY KEY, data TEXT)')
+  ]);
+}
+/* returns the verified email address, or null */
+async function googleEmail(token) {
+  try {
+    const [h, p, sig] = String(token).split('.');
+    const read = x => JSON.parse(new TextDecoder().decode(unb64(x)));
+    const head = read(h), c = read(p);
+    const { keys } = await (await fetch('https://www.googleapis.com/oauth2/v3/certs')).json();
+    const jwk = keys.find(k => k.kid === head.kid);
+    if (!jwk || head.alg !== 'RS256') return null;
+    const key = await crypto.subtle.importKey('jwk', jwk, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
+    if (!await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, unb64(sig), new TextEncoder().encode(h + '.' + p))) return null;
+    if (c.aud !== CLIENT_ID || !['accounts.google.com', 'https://accounts.google.com'].includes(c.iss)) return null;
+    if (!(c.exp * 1000 > Date.now()) || !(c.email_verified === true || c.email_verified === 'true')) return null;
+    return String(c.email).toLowerCase();
+  } catch (e) { return null; }
+}
+/* the role is looked up on every request, so removing an admin takes effect at once */
+async function roleOf(env, email) {
+  if (email === String(env.OWNER_EMAIL || '').trim().toLowerCase()) return 'owner';
+  return (await q(env, 'SELECT email FROM tree_admins WHERE email=?', email).first()) ? 'admin' : null;
+}
+const bearer = req => (req.headers.get('Authorization') || '').replace(/^Bearer /, '');
+async function who(env, req) {
+  if (isAdmin(env, req)) return { role: 'owner', email: '' };   /* emergency key: remove after one release */
+  if (!env.DB) return { why: 'the database is not connected' };
+  if (!bearer(req)) return { why: 'no sign-in was received' };
+  await authSetup(env);
+  const s = await q(env, 'SELECT email FROM tree_sessions WHERE hash=? AND exp>?', await hex(bearer(req)), Date.now()).first();
+  if (!s) return { why: 'this sign-in was not found' };
+  const role = await roleOf(env, s.email);
+  return role ? { role, email: s.email } : { why: 'this email is not the owner or an admin' };
+}
+async function signIn(env, req, body) {
+  if (!env.DB) return reply(env, req, { error: 'Sign-in is not set up yet.' }, 500);
+  await authSetup(env);
+  const email = await googleEmail(body.credential);
+  if (!email) return reply(env, req, { error: 'Google sign-in failed. Please try again.' }, 401);
+  const role = await roleOf(env, email);
+  if (!role) return reply(env, req, { error: email + ' is not an admin of this tree.' }, 403);
+  const session = Array.from(crypto.getRandomValues(new Uint8Array(32)), x => x.toString(16).padStart(2, '0')).join('');
+  await q(env, 'DELETE FROM tree_sessions WHERE exp<=?', Date.now()).run();
+  await q(env, 'INSERT INTO tree_sessions VALUES (?, ?, ?)', await hex(session), email, Date.now() + DAYS30).run();
+  return reply(env, req, { ok: true, session, role, email });
+}
+async function admins(env, req, body, me) {
+  if (me.role !== 'owner') return reply(env, req, { error: 'Only the owner can manage admins.' }, 403);
+  await authSetup(env);
+  if (req.method === 'POST') {
+    const email = str(body.email, 120).toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return reply(env, req, { error: 'Enter an email address.' }, 400);
+    if (body.remove) {
+      await q(env, 'DELETE FROM tree_admins WHERE email=?', email).run();
+      await q(env, 'DELETE FROM tree_sessions WHERE email=?', email).run();
+    } else await q(env, 'INSERT OR IGNORE INTO tree_admins VALUES (?)', email).run();
+  }
+  return reply(env, req, { ok: true, admins: (await q(env, 'SELECT email FROM tree_admins ORDER BY email').all()).results.map(r => r.email) });
+}
+
 /* ---------- the Worker ---------- */
 export default {
   async fetch(req, env) {
@@ -661,7 +764,7 @@ export default {
     let body = {};
     if (req.method === 'POST') {
       const text = await req.text();
-      if (text.length > MAX_BODY) return reply(env, req, { error: 'That is too large to send.' }, 413);
+      if (text.length > (path === '/admin/tree' || path === '/admin/photo' ? 1800000 : MAX_BODY)) return reply(env, req, { error: 'That is too large to send.' }, 413);
       try { body = text ? JSON.parse(text) : {}; } catch (e) { return reply(env, req, { error: 'Unreadable request.' }, 400); }
     }
 
@@ -669,6 +772,11 @@ export default {
 
     if (path.startsWith('/quiz/') && req.method === 'POST') {
       try { return await quiz(env, req, path, body); } catch (e) { return reply(env, req, { error: 'The daily quiz had a problem. Please try again.' }, 500); }
+    }
+
+    if (path === '/tree' && req.method === 'GET') {
+      try { const row = await treeRow(env); return reply(env, req, { ver: row.ver, people: JSON.parse(row.data) }); }
+      catch (e) { return reply(env, req, { error: 'The family tree is not available.' }, 500); }
     }
 
     /* ----- members ----- */
@@ -744,9 +852,33 @@ export default {
       return reply(env, req, { ok: true });
     }
 
+    if (path === '/auth/google' && req.method === 'POST') return signIn(env, req, body);
+    if (path === '/auth/out' && req.method === 'POST') {
+      if (env.DB) { await authSetup(env); await q(env, 'DELETE FROM tree_sessions WHERE hash=?', await hex(bearer(req))).run(); }
+      return reply(env, req, { ok: true });
+    }
+    if (path.startsWith('/photo/') && req.method === 'GET' && env.DB) {
+      await authSetup(env);
+      const r = await q(env, 'SELECT data FROM tree_photos WHERE name=?', path.slice(7)).first();
+      if (!r) return reply(env, req, { error: 'No such photo.' }, 404);
+      return new Response(unb64(r.data), { headers: { 'Content-Type': 'image/jpeg', 'Cache-Control': 'public, max-age=31536000, immutable', ...cors(env, req) } });
+    }
+
     /* ----- admin ----- */
     if (path.startsWith('/admin')) {
-      if (!isAdmin(env, req)) return reply(env, req, { error: 'Not allowed.' }, 401);
+      const me = await who(env, req);
+      if (!me.role) return reply(env, req, { error: 'Please sign in again: ' + me.why + '.' }, 401);
+      if (path === '/admin/me') return reply(env, req, { ok: true, role: me.role, email: me.email });
+      if (path === '/admin/admins') return admins(env, req, body, me);
+      if (path === '/admin/photo' && req.method === 'POST') {
+        const name = str(body.name, 100), data = typeof body.data === 'string' ? body.data : '';
+        if (!env.DB || !/^[\w-]+\.jpg$/.test(name) || !data || data.length > 1500000) return reply(env, req, { error: 'That photo could not be saved.' }, 400);
+        await authSetup(env);
+        await q(env, 'INSERT OR IGNORE INTO tree_photos VALUES (?, ?)', name, data).run();
+        return reply(env, req, { ok: true });
+      }
+
+      if (path === '/admin/tree' && req.method === 'POST') return saveTree(env, req, body);
 
       if (path === '/admin/quiz' && env.DB) {
         await setup(env);
